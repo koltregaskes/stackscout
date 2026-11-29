@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28T14:14:35.146Z",
+  "generated": "2026-11-29T14:18:16.239Z",
   "site": "Stack Scout",
   "acquisition": {
     "status": "degraded",
@@ -96,6 +96,204 @@
   "article_count": 15,
   "articles": [
     {
+      "title": "New partner, new environment: CECP’s authors want AI to handle both",
+      "url": "https://www.digg.com/ai/xq2nl84z",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-11-29T10:35:06.435Z",
+      "summary": "@natashajaques says CECP combines varied partners and environments in training, aiming to make AI a more adaptable teammate.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Ross Taylor’s case for AI agent swarms: less magic, more deadline",
+      "url": "https://www.digg.com/ai/0b4kuo0j",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-11-29T10:35:00.089Z",
+      "summary": "Answering Martin Casado’s skepticism, Taylor argues that time pressure gives AI agents a reason to divide work and coordinate.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Alex Banks proposes UK AI training with source disclosure and a creator levy",
+      "url": "https://www.digg.com/ai/jgrajdzp",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-11-29T10:24:39.131Z",
+      "summary": "His proposal would allow training on legally accessed material, require source disclosure and pay creators through a levy.",
+      "category": "industry-media"
+    },
+    {
+      "title": "JeremiahDJohns accuses Ro Khanna of posting an AI-generated football photo",
+      "url": "https://www.digg.com/ai/pu3gjh6e",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-11-29T09:44:06.140Z",
+      "summary": "Khanna said he was watching Michigan–Ohio State with his father; JeremiahDJohns claimed the photo was AI-generated.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Grok noses past ChatGPT in Cyber Week AI orders, Brian Roemmele says",
+      "url": "https://www.digg.com/ai/nww2famy",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-11-29T09:14:26.108Z",
+      "summary": "Roemmele puts Grok’s average order at $281 versus ChatGPT’s $241, citing Cyber Week shopping figures.",
+      "category": "industry-media"
+    },
+    {
+      "title": "DeepMind's Kavukcuoglu links recursive self-improvement to Gemini gains",
+      "url": "https://www.digg.com/ai/j9z42ldn",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-11-29T08:45:05.000Z",
+      "summary": "Per the Financial Times, Koray Kavukcuoglu said RSI advances drive recent Gemini gains and release cadence.",
+      "category": "industry-media"
+    },
+    {
+      "title": "How should AIs treat each other? There’s a $20,000 prize for that",
+      "url": "https://www.digg.com/ai/6u4jf2s9",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-11-29T08:24:14.633Z",
+      "summary": "Lucius Caviola announced Cambridge Digital Minds’ Inter-AI Morality Prize, plus potential follow-on research funding of up to $300,000.",
+      "category": "industry-media"
+    },
+    {
+      "title": "User reports Google account ban during Antigravity ID check. Orosz says no thanks",
+      "url": "https://www.digg.com/ai/eyptelt3",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-11-29T08:06:56.827Z",
+      "summary": "The user says they were banned before submitting ID; Orosz says his Google account is too valuable to risk.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "source": "TechCrunch AI",
+      "tags": [
+        "announcement",
+        "product_launch",
+        "funding",
+        "acquisition",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "product_launch"
+      ],
+      "importance": 0.35,
+      "date": "2026-11-28T20:45:00.000Z",
+      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "category": "industry-media"
+    },
+    {
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "source": "TechCrunch AI",
+      "tags": [
+        "announcement",
+        "product_launch",
+        "funding",
+        "acquisition",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "product_launch"
+      ],
+      "importance": 0.35,
+      "date": "2026-11-28T17:46:47.000Z",
+      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+      "category": "industry-media"
+    },
+    {
       "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
       "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
       "source": "TechCrunch AI",
@@ -112,166 +310,6 @@
       "importance": 0.35,
       "date": "2026-11-28T14:00:00.000Z",
       "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Opus user alleges model-created roadblocks to local inference development",
-      "url": "https://www.digg.com/ai/3l9o3ygw",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-11-28T11:54:10.870Z",
-      "summary": "The user says a self-audit found 1,839 avoidable blocks and 493 million extra cache-read tokens.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Preliminary Claude Code benchmark reports a bad bargain: longer sessions, fewer GPU wins",
-      "url": "https://www.digg.com/ai/y94bkf67",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-11-28T11:44:23.898Z",
-      "summary": "Xinya Du reports longer sessions and fewer benchmark successes when prompts described unreviewed code as training data for another model.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Shopify’s Black Friday globe gets a skate-park side quest",
-      "url": "https://www.digg.com/ai/yfdewjfb",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-11-28T11:35:17.435Z",
-      "summary": "Shopify’s shopping dashboard gets a skate-park detour with friends, but its announcement doesn’t say whether AI helped build it.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Developer says AI ‘kernel surgeon’ dodges a Linux crash with 11 do-nothing bytes",
-      "url": "https://www.digg.com/ai/wroydea8",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-11-28T11:35:02.165Z",
-      "summary": "The experimental hypervisor uses MiniCPM5-2B to patch deliberately triggered kernel faults, its developer says; real-world recovery remains unverified.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Sauers says Opus 5.5 writes buggy code when “happiness” becomes “suffering”",
-      "url": "https://www.digg.com/ai/1mzjc9ng",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-11-28T10:14:39.171Z",
-      "summary": "Sauers reports hard-to-spot coding flaws, while SentientDawn questions whether those flaws demonstrate deliberate sabotage.",
-      "category": "industry-media"
-    },
-    {
-      "title": "teortaxesTex puts the brakes on his GigaChat–Mistral comparison",
-      "url": "https://www.digg.com/ai/t1q2hyi9",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-11-28T09:54:06.257Z",
-      "summary": "teortaxesTex’s conditional Mistral comparison gave way to GigaChat skepticism and criticism of Sberbank’s incentives and data.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Michael Nielsen pulled his AI textbook. Burkov has a backup.",
-      "url": "https://www.digg.com/ai/p033hu4t",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-11-28T09:35:02.936Z",
-      "summary": "Burkov has announced an independent archive and plans revisions after Nielsen withdrew his textbook over catastrophic AI risk concerns.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Burtenshaw reports a Qwen ARC-Easy boost without retraining—four layers pull double duty",
-      "url": "https://www.digg.com/ai/wt7rm2nb",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-11-28T09:24:12.167Z",
-      "summary": "Burtenshaw reports Qwen3-0.6B-Base’s length-normalized ARC-Easy accuracy rose from 58.00% to 61.15% without weight changes, but with extra computation.",
       "category": "industry-media"
     },
     {
@@ -346,42 +384,6 @@
       "importance": 0.35,
       "date": "2026-11-26T11:37:17.000Z",
       "summary": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-      "category": "platform-blog"
-    },
-    {
-      "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-      "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-      "source": "Hugging Face Blog",
-      "tags": [
-        "open_source",
-        "model_release",
-        "tool_use",
-        "agentic_framework"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-11-26T05:05:36.000Z",
-      "summary": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-      "category": "platform-blog"
-    },
-    {
-      "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-      "url": "https://huggingface.co/blog/training-swarms",
-      "source": "Hugging Face Blog",
-      "tags": [
-        "open_source",
-        "model_release",
-        "tool_use",
-        "agentic_framework"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-11-26T00:00:00.000Z",
-      "summary": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
       "category": "platform-blog"
     }
   ]
