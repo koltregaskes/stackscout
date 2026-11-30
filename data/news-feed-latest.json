@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29T14:18:16.239Z",
+  "generated": "2026-11-30T16:58:59.089Z",
   "site": "Stack Scout",
   "acquisition": {
     "status": "degraded",
@@ -96,8 +96,8 @@
   "article_count": 15,
   "articles": [
     {
-      "title": "New partner, new environment: CECP’s authors want AI to handle both",
-      "url": "https://www.digg.com/ai/xq2nl84z",
+      "title": "Restore Britain calls for an international frontier AI pause, Rupert Lowe says",
+      "url": "https://www.digg.com/ai/8l5tqg2d",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -111,13 +111,13 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-11-29T10:35:06.435Z",
-      "summary": "@natashajaques says CECP combines varied partners and environments in training, aiming to make AI a more adaptable teammate.",
+      "date": "2026-11-30T16:55:33.856Z",
+      "summary": "Lowe frames the proposed pause in frontier AI development as a safeguard against losing control.",
       "category": "industry-media"
     },
     {
-      "title": "Ross Taylor’s case for AI agent swarms: less magic, more deadline",
-      "url": "https://www.digg.com/ai/0b4kuo0j",
+      "title": "Pangram says it doesn’t train on submissions. @Vanessid’s objection is consent.",
+      "url": "https://www.digg.com/ai/ft9u3fjf",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -131,133 +131,13 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-11-29T10:35:00.089Z",
-      "summary": "Answering Martin Casado’s skepticism, Taylor argues that time pressure gives AI agents a reason to divide work and coordinate.",
+      "date": "2026-11-30T16:46:15.401Z",
+      "summary": "Pangram says it doesn’t train on submissions; @Vanessid calls a book check without consent “theft.”",
       "category": "industry-media"
     },
     {
-      "title": "Alex Banks proposes UK AI training with source disclosure and a creator levy",
-      "url": "https://www.digg.com/ai/jgrajdzp",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-11-29T10:24:39.131Z",
-      "summary": "His proposal would allow training on legally accessed material, require source disclosure and pay creators through a levy.",
-      "category": "industry-media"
-    },
-    {
-      "title": "JeremiahDJohns accuses Ro Khanna of posting an AI-generated football photo",
-      "url": "https://www.digg.com/ai/pu3gjh6e",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-11-29T09:44:06.140Z",
-      "summary": "Khanna said he was watching Michigan–Ohio State with his father; JeremiahDJohns claimed the photo was AI-generated.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Grok noses past ChatGPT in Cyber Week AI orders, Brian Roemmele says",
-      "url": "https://www.digg.com/ai/nww2famy",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-11-29T09:14:26.108Z",
-      "summary": "Roemmele puts Grok’s average order at $281 versus ChatGPT’s $241, citing Cyber Week shopping figures.",
-      "category": "industry-media"
-    },
-    {
-      "title": "DeepMind's Kavukcuoglu links recursive self-improvement to Gemini gains",
-      "url": "https://www.digg.com/ai/j9z42ldn",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-11-29T08:45:05.000Z",
-      "summary": "Per the Financial Times, Koray Kavukcuoglu said RSI advances drive recent Gemini gains and release cadence.",
-      "category": "industry-media"
-    },
-    {
-      "title": "How should AIs treat each other? There’s a $20,000 prize for that",
-      "url": "https://www.digg.com/ai/6u4jf2s9",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-11-29T08:24:14.633Z",
-      "summary": "Lucius Caviola announced Cambridge Digital Minds’ Inter-AI Morality Prize, plus potential follow-on research funding of up to $300,000.",
-      "category": "industry-media"
-    },
-    {
-      "title": "User reports Google account ban during Antigravity ID check. Orosz says no thanks",
-      "url": "https://www.digg.com/ai/eyptelt3",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-11-29T08:06:56.827Z",
-      "summary": "The user says they were banned before submitting ID; Orosz says his Google account is too valuable to risk.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "title": "Google backtracks on controversial AI training policy",
+      "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
       "source": "TechCrunch AI",
       "tags": [
         "announcement",
@@ -270,51 +150,33 @@
         "product_launch"
       ],
       "importance": 0.35,
-      "date": "2026-11-28T20:45:00.000Z",
-      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "date": "2026-11-30T16:44:41.000Z",
+      "summary": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
       "category": "industry-media"
     },
     {
-      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-      "source": "TechCrunch AI",
+      "title": "Sabrina Halper’s Will DePue episode puts AI sycophancy and Planet Nine on the same itinerary",
+      "url": "https://www.digg.com/ai/mzrvm3bw",
+      "source": "Digg AI",
       "tags": [
         "announcement",
-        "product_launch",
-        "funding",
-        "acquisition",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
         "industry_move"
       ],
       "matching_tags": [
-        "product_launch"
+        "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-11-28T17:46:47.000Z",
-      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+      "date": "2026-11-30T16:29:37.784Z",
+      "summary": "Halper announced a conversation about AI sycophancy, frontier-lab competition and independent research, including the search for Planet Nine.",
       "category": "industry-media"
     },
     {
-      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-      "source": "TechCrunch AI",
-      "tags": [
-        "announcement",
-        "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "product_launch"
-      ],
-      "importance": 0.35,
-      "date": "2026-11-28T14:00:00.000Z",
-      "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-      "url": "https://huggingface.co/blog/video-trainium3",
+      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+      "url": "https://huggingface.co/blog/allenai/olmicro",
       "source": "Hugging Face Blog",
       "tags": [
         "open_source",
@@ -326,13 +188,13 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-11-27T00:00:00.000Z",
-      "summary": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+      "date": "2026-11-30T16:17:39.000Z",
+      "summary": "Introducing Olmicro: Small, efficient hybrid models built in the open",
       "category": "platform-blog"
     },
     {
-      "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-      "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
+      "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+      "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
       "source": "TechCrunch AI",
       "tags": [
         "announcement",
@@ -345,13 +207,13 @@
         "product_launch"
       ],
       "importance": 0.35,
-      "date": "2026-11-26T20:03:54.000Z",
-      "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
+      "date": "2026-11-30T16:15:45.000Z",
+      "summary": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said.",
       "category": "industry-media"
     },
     {
-      "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-      "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
+      "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
       "source": "TechCrunch AI",
       "tags": [
         "announcement",
@@ -364,13 +226,72 @@
         "product_launch"
       ],
       "importance": 0.35,
-      "date": "2026-11-26T16:00:00.000Z",
-      "summary": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
+      "date": "2026-11-30T15:59:45.000Z",
+      "summary": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
       "category": "industry-media"
     },
     {
-      "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+      "title": "A new AI scaling paper wants the whole training run, not just the final checkpoint",
+      "url": "https://www.digg.com/ai/2v3ar6fv",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-11-30T15:55:45.646Z",
+      "summary": "Researchers propose modeling losses, evaluation metrics and parameter norms throughout AI training, beyond the final checkpoint.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Taiwan’s Gigabyte says Nvidia server reportedly in China was shipped to Malaysia",
+      "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+      "source": "TechCrunch AI",
+      "tags": [
+        "announcement",
+        "product_launch",
+        "funding",
+        "acquisition",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "product_launch"
+      ],
+      "importance": 0.35,
+      "date": "2026-11-30T15:45:19.000Z",
+      "summary": "Gigabyte says an Nvidia AI server reportedly found in China was originally shipped to a Malaysian customer.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Bel-0 takes on encrypted AI. Keep your secrets out of the demo.",
+      "url": "https://www.digg.com/ai/tshdheyo",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-11-30T15:17:10.243Z",
+      "summary": "Belfort’s Bel-0 computes on encrypted prompts, but a reported shared-key setup undercuts the demo’s promise of user-only privacy.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
       "source": "Hugging Face Blog",
       "tags": [
         "open_source",
@@ -382,9 +303,87 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-11-26T11:37:17.000Z",
-      "summary": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+      "date": "2026-11-30T15:10:01.000Z",
+      "summary": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
       "category": "platform-blog"
+    },
+    {
+      "title": "Apple strikes deals with news publishers to make Siri AI more useful",
+      "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+      "source": "TechCrunch AI",
+      "tags": [
+        "announcement",
+        "product_launch",
+        "funding",
+        "acquisition",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "product_launch"
+      ],
+      "importance": 0.35,
+      "date": "2026-11-30T15:05:53.000Z",
+      "summary": "As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Bret Taylor’s Truss wants AI-written code to come with proof",
+      "url": "https://www.digg.com/ai/g0irnohb",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-11-30T14:55:18.936Z",
+      "summary": "The prototype language prioritizes reusable verification over easy human authoring, with code and its proof traveling together.",
+      "category": "industry-media"
+    },
+    {
+      "title": "prasenx credits “Sonnet Next” with an all-code three.js train ride",
+      "url": "https://www.digg.com/ai/dk8o25kh",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-11-30T14:48:28.032Z",
+      "summary": "prasenx says Claude Code routed the train-demo request to “Sonnet Next”; the demo site requires WebGPU.",
+      "category": "industry-media"
+    },
+    {
+      "title": "This startup uses AI to predict building and bridge collapses from space",
+      "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
+      "source": "TechCrunch AI",
+      "tags": [
+        "announcement",
+        "product_launch",
+        "funding",
+        "acquisition",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "product_launch"
+      ],
+      "importance": 0.35,
+      "date": "2026-11-30T14:23:06.000Z",
+      "summary": "Caelus Space uses AI and satellite images to detect tiny structural shifts",
+      "category": "industry-media"
     }
   ]
 }
