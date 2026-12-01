@@ -1,11 +1,102 @@
 {
-  "generatedAt": "2026-12-01T10:50:10.651Z",
+  "generatedAt": "2026-12-01T23:55:20.785Z",
   "news": {
     "consumerPath": "data/news-feed-latest.json",
-    "generatedAt": "2026-12-01T10:50:10.651Z",
-    "newestItemAt": "2026-12-01T04:02:07.000Z",
-    "itemCount": 12,
-    "coverage": null,
-    "consumedItems": 12
+    "generatedAt": "2026-12-01T23:55:20.785Z",
+    "newestItemAt": "2026-12-01T23:45:58.000Z",
+    "itemCount": 15,
+    "coverage": {
+      "status": "degraded",
+      "attempted": 14,
+      "succeeded": 9,
+      "failed": 5,
+      "sources": [
+        {
+          "id": "techcrunch-ai",
+          "name": "TechCrunch AI",
+          "required": false,
+          "outcome": "success"
+        },
+        {
+          "id": "the-verge-ai",
+          "name": "The Verge AI",
+          "required": false,
+          "outcome": "failure"
+        },
+        {
+          "id": "ars-technica-ai",
+          "name": "Ars Technica AI",
+          "required": false,
+          "outcome": "success"
+        },
+        {
+          "id": "anthropic-news",
+          "name": "Anthropic News",
+          "required": false,
+          "outcome": "success"
+        },
+        {
+          "id": "deepmind-blog",
+          "name": "Google DeepMind Blog",
+          "required": false,
+          "outcome": "failure"
+        },
+        {
+          "id": "meta-ai-blog",
+          "name": "Meta AI Blog",
+          "required": false,
+          "outcome": "failure"
+        },
+        {
+          "id": "hugging-face-blog",
+          "name": "Hugging Face Blog",
+          "required": false,
+          "outcome": "success"
+        },
+        {
+          "id": "huggingnews",
+          "name": "HuggingNews",
+          "required": false,
+          "outcome": "success"
+        },
+        {
+          "id": "mit-technology-review-ai",
+          "name": "MIT Technology Review AI",
+          "required": false,
+          "outcome": "success"
+        },
+        {
+          "id": "arxiv-cs-ai",
+          "name": "arXiv cs.AI",
+          "required": false,
+          "outcome": "success"
+        },
+        {
+          "id": "arxiv-cs-lg",
+          "name": "arXiv cs.LG",
+          "required": false,
+          "outcome": "failure"
+        },
+        {
+          "id": "venturebeat-ai",
+          "name": "VentureBeat AI",
+          "required": false,
+          "outcome": "success"
+        },
+        {
+          "id": "digg-ai",
+          "name": "Digg AI",
+          "required": false,
+          "outcome": "success"
+        },
+        {
+          "id": "bens-bites",
+          "name": "Ben's Bites",
+          "required": false,
+          "outcome": "failure"
+        }
+      ]
+    },
+    "consumedItems": 15
   }
 }
