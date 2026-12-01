@@ -1,0 +1,221 @@
+{
+  "generated": "2026-12-01T10:50:10.651Z",
+  "site": "Stack Scout",
+  "article_count": 12,
+  "articles": [
+    {
+      "title": "openclaw 2026.12.1-beta.3",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.1-beta.3",
+      "source": "GitHub Releases · OpenClaw",
+      "tags": [
+        "api_update",
+        "mcp",
+        "product_launch",
+        "developer_tool",
+        "cli_tool"
+      ],
+      "matching_tags": [
+        "api_update",
+        "mcp",
+        "product_launch",
+        "developer_tool",
+        "cli_tool"
+      ],
+      "importance": 0.7,
+      "date": "2026-11-30T21:45:01.000Z",
+      "summary": "2026.12.1-beta.3 Highlights Changes Fixes Gateway recovery: Keep webhook deliveries available while crash-loop safe mode pauses channels. ( #208356 ) Related #208355 Thanks @brandon-julio-t and @obviyus . Conversation isolation: Keep Claude forks and their compaction separate from the parent chat, leave recovery prompts out of chat history, and retain the first user message in a newly forked chat. ( #208048 , #208192 , #207128 , #208100 ) Related #206304 Thanks @daniel-lxs , @Tosko4 , @obviyus , and @fray-ai . Plugin permissions: Preserve existing consent across host API changes, apply...",
+      "category": "ai_tools"
+    },
+    {
+      "title": "Release v0.73.0-nightly.20261130.g60f8082b1",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261130.g60f8082b1",
+      "source": "GitHub Releases · Gemini CLI",
+      "tags": [
+        "api_update",
+        "mcp",
+        "developer_tool",
+        "cli_tool",
+        "tool_update"
+      ],
+      "matching_tags": [
+        "api_update",
+        "mcp",
+        "developer_tool",
+        "cli_tool",
+        "tool_update"
+      ],
+      "importance": 0.7,
+      "date": "2026-11-30T19:19:53.000Z",
+      "summary": "What's Changed Changelog for v0.71.0 by @gemini-cli-robot in #30426 chore(release): bump version to 0.73.0-nightly.20261123.gaafdfdfb5 by @gemini-cli-robot in #30428 fix(core): quote IDE CLI command path on Windows for cmd.exe by @urielefrenvirtusa in #30390 fix(core): normalize hook command names with leading environment variable assignments by @jesussamuel-byte in #30448 fix(core): inspect shell wrapper variants for command substitution and policy checks by @duvanka-prasad in #30451 fix(cli): cover all extension content in install and update consent by @luisfelipe-alt in #30441...",
+      "category": "ai_tools"
+    },
+    {
+      "title": "openclaw 2026.11.13",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.11.13",
+      "source": "GitHub Releases · OpenClaw",
+      "tags": [
+        "product_launch",
+        "developer_tool",
+        "cli_tool",
+        "tool_update"
+      ],
+      "matching_tags": [
+        "product_launch",
+        "developer_tool",
+        "cli_tool",
+        "tool_update"
+      ],
+      "importance": 0.7,
+      "date": "2026-12-01T04:02:07.000Z",
+      "summary": "OpenClaw v2026.11.13 706 commits · 511 pull requests · 54 contributors Changes included in this release The release notes and changelog contain the same content, presented in two formats: Release notes — formatted for people. Changelog — plain Markdown for AI agents and tools. Thanks @alfredjbclaw @alkor2000 @Anurag-5ingh @Ayushdevo @brandon-julio-t @coletebou @Companion @daniel-lxs @DasX @DonnieFi @etzelm @fonchaves @freeqaz-openai @fuller-stack-dev @Fuma2013 @hannesrudolph @hartmark @he-yufeng @HEOJUNFO @jalehman @jayzhou2309 @jjjhenriksen @jondihaynes @leapdragon @Leon-SK668 @LinzeShi...",
+      "category": "ai_tools"
+    },
+    {
+      "title": "v4.0.548",
+      "url": "https://github.com/remotion-dev/remotion/releases/tag/v4.0.548",
+      "source": "GitHub Releases · Remotion",
+      "tags": [
+        "api_update",
+        "developer_tool",
+        "cli_tool",
+        "tool_update"
+      ],
+      "matching_tags": [
+        "api_update",
+        "developer_tool",
+        "cli_tool",
+        "tool_update"
+      ],
+      "importance": 0.7,
+      "date": "2026-11-30T15:05:40.000Z",
+      "summary": "What's Changed Company License: Still renders are now included instead of costing $0.01/render by @JonnyBurger in #13606 remotion : Add growBounds to extend the paint area of by @JonnyBurger in #13641 @remotion/cli : Register --output and --browser-args as CLI options by @JonnyBurger in #13674 @remotion/studio : Edit linearTiming() duration and easing in the Inspector by @JonnyBurger in #13645 @remotion/media : Add pauseWhenBuffering to , catching up when behind by @alec-watts in #13558 @remotion/renderer : Add a cancelSignal option to selectComposition() by @samohovets in #13611 remotion...",
+      "category": "ai_tools"
+    },
+    {
+      "title": "Release v0.73.0-nightly.20261201.g60f8082b1",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261201.g60f8082b1",
+      "source": "GitHub Releases · Gemini CLI",
+      "tags": [
+        "cli_tool",
+        "tool_update"
+      ],
+      "matching_tags": [
+        "cli_tool",
+        "tool_update"
+      ],
+      "importance": 0.7,
+      "date": "2026-12-01T01:36:53.000Z",
+      "summary": "Full Changelog : v0.73.0-nightly.20261130.g60f8082b1...v0.73.0-nightly.20261201.g60f8082b1",
+      "category": "ai_tools"
+    },
+    {
+      "title": "nightly",
+      "url": "https://github.com/charmbracelet/crush/releases/tag/nightly",
+      "source": "GitHub Releases · Crush",
+      "tags": [
+        "product_launch",
+        "cli_tool"
+      ],
+      "matching_tags": [
+        "product_launch",
+        "cli_tool"
+      ],
+      "importance": 0.7,
+      "date": "2026-12-01T01:04:16.000Z",
+      "summary": "Verifying the artifacts First, download the checksums.txt file and the checksums.txt.sigstore.json file files, for example, with wget : wget ' https://github.com/charmbracelet/crush/releases/download/nightly/checksums.txt ' wget ' https://github.com/charmbracelet/crush/releases/download/nightly/checksums.txt.sigstore.json ' Then, verify it using cosign : cosign verify-blob \\ --certificate-identity-regexp ' ^https://github.com/charmbracelet/crush/\\.github/workflows/(release|nightly)\\.yml@ ' \\ --certificate-oidc-issuer ' https://token.actions.githubusercontent.com ' \\ --bundle '...",
+      "category": "ai_tools"
+    },
+    {
+      "title": "Turborepo v2.11.14-canary.5",
+      "url": "https://github.com/vercel/turborepo/releases/tag/v2.11.14-canary.5",
+      "source": "GitHub Releases · Turbo",
+      "tags": [
+        "cli_tool",
+        "tool_update"
+      ],
+      "matching_tags": [
+        "cli_tool",
+        "tool_update"
+      ],
+      "importance": 0.7,
+      "date": "2026-11-30T18:38:13.000Z",
+      "summary": "What's Changed Changelog chore: Release Turborepo 2.11.14-canary.4 by @github-actions[bot] in #15161 fix: Run a Windows archive tool's executable from its own folder by @anthonyshew in #15162 chore: Update with-svelte example by @vercel-gh-bot-2[bot] in #15165 perf: Accelerate pnpm environment-document lockfile parsing by @vercel-gh-bot-4[bot] in #15164 chore: Update with-solid example by @vercel-gh-bot-5[bot] in #15163 fix: Stop crashing when stdout or stderr is piped to a closed reader by @rosalbito in #14880 Full Changelog : v2.11.14-canary.4...v2.11.14-canary.5",
+      "category": "ai_tools"
+    },
+    {
+      "title": "v16.5.0-rc.1",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.5.0-rc.1",
+      "source": "GitHub Releases · Next.js 15",
+      "tags": [
+        "mcp"
+      ],
+      "matching_tags": [
+        "mcp"
+      ],
+      "importance": 0.7,
+      "date": "2026-11-30T20:50:33.000Z",
+      "summary": "Core Changes [16.5] fix(next/image): Cap upstream image cache ages at 2^31 seconds ( #102517 ): #102588 [16.5] Keep immutable static assets with output: standalone when an adapter is configured: #102585 Misc Changes [16.5] test: skip @next/mcp e2e in deploy mode: #102538 [16.5] test: mock the canary lookup in the agent upgrade reuse test: #102562 Credits Huge thanks to @mischnic and @sokra for helping!",
+      "category": "ai_tools"
+    },
+    {
+      "title": "v8.0.1-dev.28",
+      "url": "https://github.com/prisma/orm/releases/tag/v8.0.1-dev.28",
+      "source": "GitHub Releases · Prisma",
+      "tags": [
+        "cli_tool"
+      ],
+      "matching_tags": [
+        "cli_tool"
+      ],
+      "importance": 0.54,
+      "date": "2026-12-01T00:23:53.000Z",
+      "summary": "Remove the committed CLI output recordings: nothing read them, and th…",
+      "category": "ai_tools"
+    },
+    {
+      "title": "v8.0.1-dev.27",
+      "url": "https://github.com/prisma/orm/releases/tag/v8.0.1-dev.27",
+      "source": "GitHub Releases · Prisma",
+      "tags": [
+        "developer_tool"
+      ],
+      "matching_tags": [
+        "developer_tool"
+      ],
+      "importance": 0.54,
+      "date": "2026-12-01T00:15:03.000Z",
+      "summary": "The notes of the project that moved the ParadeDB extension out say it…",
+      "category": "ai_tools"
+    },
+    {
+      "title": "v8.0.1-dev.20",
+      "url": "https://github.com/prisma/orm/releases/tag/v8.0.1-dev.20",
+      "source": "GitHub Releases · Prisma",
+      "tags": [
+        "developer_tool"
+      ],
+      "matching_tags": [
+        "developer_tool"
+      ],
+      "importance": 0.54,
+      "date": "2026-11-30T12:43:16.000Z",
+      "summary": "feat!: error codes and other sets of values the framework hands to us…",
+      "category": "ai_tools"
+    },
+    {
+      "title": "v8.0.1-dev.18",
+      "url": "https://github.com/prisma/orm/releases/tag/v8.0.1-dev.18",
+      "source": "GitHub Releases · Prisma",
+      "tags": [
+        "developer_tool"
+      ],
+      "matching_tags": [
+        "developer_tool"
+      ],
+      "importance": 0.54,
+      "date": "2026-11-30T11:50:25.000Z",
+      "summary": "fix: SQL database packages export the types an extension's type names…",
+      "category": "ai_tools"
+    }
+  ]
+}

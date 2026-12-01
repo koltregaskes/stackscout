@@ -1,0 +1,280 @@
+{
+  "generated": "2026-11-30T17:45:04.914Z",
+  "site": "Stack Scout",
+  "article_count": 15,
+  "articles": [
+    {
+      "title": "v4.0.548",
+      "url": "https://github.com/remotion-dev/remotion/releases/tag/v4.0.548",
+      "source": "GitHub Releases · Remotion",
+      "tags": [
+        "api_update",
+        "developer_tool",
+        "cli_tool",
+        "tool_update"
+      ],
+      "matching_tags": [
+        "api_update",
+        "developer_tool",
+        "cli_tool",
+        "tool_update"
+      ],
+      "importance": 0.7,
+      "date": "2026-11-30T15:05:40.000Z",
+      "summary": "What's Changed Company License: Still renders are now included instead of costing $0.01/render by @JonnyBurger in #13606 remotion : Add growBounds to extend the paint area of by @JonnyBurger in #13641 @remotion/cli : Register --output and --browser-args as CLI options by @JonnyBurger in #13674 @remotion/studio : Edit linearTiming() duration and easing in the Inspector by @JonnyBurger in #13645 @remotion/media : Add pauseWhenBuffering to , catching up when behind by @alec-watts in #13558 @remotion/renderer : Add a cancelSignal option to selectComposition() by @samohovets in #13611 remotion...",
+      "category": "ai_tools"
+    },
+    {
+      "title": "openclaw 2026.11.12",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.11.12",
+      "source": "GitHub Releases · OpenClaw",
+      "tags": [
+        "product_launch",
+        "developer_tool",
+        "cli_tool",
+        "tool_update"
+      ],
+      "matching_tags": [
+        "product_launch",
+        "developer_tool",
+        "cli_tool",
+        "tool_update"
+      ],
+      "importance": 0.7,
+      "date": "2026-11-30T04:53:31.000Z",
+      "summary": "OpenClaw v2026.11.12 122 commits · 89 pull requests · 38 contributors Changes included in this release The release notes and changelog contain the same content, presented in two formats: Release notes — formatted for people. Changelog — plain Markdown for AI agents and tools. Thanks @1052326311 @ArcueidMP @Baumus @daniel-lxs @DonnieFi @e-jung @freeqaz-openai @fuller-stack-dev @hannnnn-l @harjothkhara @jalehman @JGSphaela @kramerc @kybrcore @leggetter @LiuwqGit @MertBasar0 @mmaps @moonbow0407 @obviyus @pgondhi987 @PollyBot13 @RileyJJY @RomneyDa @saariuslystoned @shu-chen-dot-ca...",
+      "category": "ai_tools"
+    },
+    {
+      "title": "Release v0.29.0-nightly.20261129.d038c00f",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.0-nightly.20261129.d038c00f",
+      "source": "GitHub Releases · Qwen Code",
+      "tags": [
+        "api_update",
+        "developer_tool",
+        "cli_tool",
+        "tool_update"
+      ],
+      "matching_tags": [
+        "api_update",
+        "developer_tool",
+        "cli_tool",
+        "tool_update"
+      ],
+      "importance": 0.7,
+      "date": "2026-11-29T22:46:19.000Z",
+      "summary": "What's Changed docs(design): mark verify-pr adversarial & guard gates merged ( #18549 ) and align zh-CN wording by @wenshao in #18591 feat(web-shell): clear final 16 managed-host daemon imports and add CI zero-daemon bundle guard (slice 6c) by @wenshao in #18582 feat(managed-agent): Reserve a Harness claim until its writer acquires by @doudouOUC in #18589 ci(managed-agent): Require the Session resource GC MQ test by @doudouOUC in #18594 feat(web-shell): converge ChatPane cancel and responding state onto ChatSurface and close out #17460 docs (slice 4b) by @wenshao in #18596 fix(desktop):...",
+      "category": "ai_tools"
+    },
+    {
+      "title": "pnpm 12.25",
+      "url": "https://github.com/pnpm/pnpm/releases/tag/v12.25.0",
+      "source": "GitHub Releases · pnpm",
+      "tags": [
+        "product_launch",
+        "developer_tool",
+        "cli_tool",
+        "tool_update"
+      ],
+      "matching_tags": [
+        "product_launch",
+        "developer_tool",
+        "cli_tool",
+        "tool_update"
+      ],
+      "importance": 0.7,
+      "date": "2026-11-29T19:50:14.000Z",
+      "summary": "This release lets pnpm add -g crate: and pnx crate: build and run Rust crates, lets pnpm pack take package specs, and adds dotted keys to pnpm config set . pnpm patch-commit now records changes to binary files. The release carries security fixes. pnpm now refuses a tarball, git, or directory dependency whose package.json has an invalid name . On Unix, it opens store lock files relative to a verified directory handle. Minor Changes pnpm add -g crate: builds the executables of a crate and links them into the global bin directory, such as pnpm add -g crate:ripgrep@14 . pnpm list -g lists the...",
+      "category": "ai_tools"
+    },
+    {
+      "title": "Release v0.29.1",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.1",
+      "source": "GitHub Releases · Qwen Code",
+      "tags": [
+        "api_update",
+        "developer_tool",
+        "cli_tool",
+        "tool_update"
+      ],
+      "matching_tags": [
+        "api_update",
+        "developer_tool",
+        "cli_tool",
+        "tool_update"
+      ],
+      "importance": 0.7,
+      "date": "2026-11-29T18:01:00.000Z",
+      "summary": "Highlights Hosted Harness can now claim released Sessions over a work poll instead of round-robin placement, with hardened polling and an opt-in setting off by default. ( #18592 , #18624 , #18626 ) Sessions can reuse a shared resident external Workspace with read-only concurrent dispatch, reattach, recovery, and EPHEMERAL storage registration. ( #17472 ) /autofix-pr adds one-click controls and shared live watch state across Web Shell PR surfaces, plus multi-round audits, local verification, and a new --audit flag. ( #18607 , #18613 ) /verify-pr gains microVM golden rootfs, offline golden...",
+      "category": "ai_tools"
+    },
+    {
+      "title": "pnpm 12.25.1",
+      "url": "https://github.com/pnpm/pnpm/releases/tag/v12.25.1",
+      "source": "GitHub Releases · pnpm",
+      "tags": [
+        "developer_tool",
+        "cli_tool",
+        "tool_update"
+      ],
+      "matching_tags": [
+        "developer_tool",
+        "cli_tool",
+        "tool_update"
+      ],
+      "importance": 0.7,
+      "date": "2026-11-29T22:40:44.000Z",
+      "summary": "Patch Changes A crate installed globally with rustup can now run cargo and rustc outside a Rust project. pnpm sets stable as the default toolchain of the rustup it installs. cargo dylint failed with \"Could not find git dependency root\" before it had built its lint library. Add the crate again to fix an existing install. Platinum Sponsors Gold Sponsors",
+      "category": "ai_tools"
+    },
+    {
+      "title": "SDK TypeScript Release v0.1.41",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.41",
+      "source": "GitHub Releases · Qwen Code",
+      "tags": [
+        "api_update",
+        "developer_tool",
+        "cli_tool"
+      ],
+      "matching_tags": [
+        "api_update",
+        "developer_tool",
+        "cli_tool"
+      ],
+      "importance": 0.7,
+      "date": "2026-11-29T19:14:12.000Z",
+      "summary": "Bundled CLI Version This SDK release bundles CLI version: 0.29.1 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.29.0 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.28.7 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.28.6 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.28.0 Source: CLI built from source (same branch/ref as...",
+      "category": "ai_tools"
+    },
+    {
+      "title": "Qwen Code Desktop v0.29.1",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.29.1",
+      "source": "GitHub Releases · Qwen Code",
+      "tags": [
+        "developer_tool",
+        "cli_tool",
+        "tool_update"
+      ],
+      "matching_tags": [
+        "developer_tool",
+        "cli_tool",
+        "tool_update"
+      ],
+      "importance": 0.7,
+      "date": "2026-11-29T18:57:14.000Z",
+      "summary": "What's Changed docs(design): mark verify-pr adversarial & guard gates merged ( #18549 ) and align zh-CN wording by @wenshao in #18591 feat(web-shell): clear final 16 managed-host daemon imports and add CI zero-daemon bundle guard (slice 6c) by @wenshao in #18582 feat(managed-agent): Reserve a Harness claim until its writer acquires by @doudouOUC in #18589 ci(managed-agent): Require the Session resource GC MQ test by @doudouOUC in #18594 feat(web-shell): converge ChatPane cancel and responding state onto ChatSurface and close out #17460 docs (slice 4b) by @wenshao in #18596 fix(desktop):...",
+      "category": "ai_tools"
+    },
+    {
+      "title": "DeepL launches speech translation model with a claimed 50% cut in delay",
+      "url": "https://superpowerdaily.com/posts/deepl-launches-speech-translation-model-with-a-claimed-50-cut-in-delay",
+      "source": "Superpower Daily",
+      "tags": [
+        "api_update",
+        "product_launch"
+      ],
+      "matching_tags": [
+        "api_update",
+        "product_launch"
+      ],
+      "importance": 0.7999999999999999,
+      "date": "2026-11-30T02:08:35.000Z",
+      "summary": "Aure v2 translates speech directly into speech and learns when it has enough context to begin. DeepL’s performance results come from internal API tests, not finished meeting apps.",
+      "category": "ai_tools"
+    },
+    {
+      "title": "Informatica brings governed business data to AWS AI-agent workflows",
+      "url": "https://superpowerdaily.com/posts/informatica-brings-governed-business-data-to-aws-ai-agent-workflows",
+      "source": "Superpower Daily",
+      "tags": [
+        "developer_tool",
+        "agent_tool"
+      ],
+      "matching_tags": [
+        "developer_tool",
+        "agent_tool"
+      ],
+      "importance": 0.72,
+      "date": "2026-11-30T13:17:51.000Z",
+      "summary": "The AWS Quick plugin and expanded agent connections are generally available. Automated pipelines in Kiro and real-time writes to shared Redshift clusters remain in preview.",
+      "category": "ai_tools"
+    },
+    {
+      "title": "nightly",
+      "url": "https://github.com/charmbracelet/crush/releases/tag/nightly",
+      "source": "GitHub Releases · Crush",
+      "tags": [
+        "product_launch",
+        "cli_tool"
+      ],
+      "matching_tags": [
+        "product_launch",
+        "cli_tool"
+      ],
+      "importance": 0.7,
+      "date": "2026-11-30T00:47:48.000Z",
+      "summary": "Verifying the artifacts First, download the checksums.txt file and the checksums.txt.sigstore.json file files, for example, with wget : wget ' https://github.com/charmbracelet/crush/releases/download/nightly/checksums.txt ' wget ' https://github.com/charmbracelet/crush/releases/download/nightly/checksums.txt.sigstore.json ' Then, verify it using cosign : cosign verify-blob \\ --certificate-identity-regexp ' ^https://github.com/charmbracelet/crush/\\.github/workflows/(release|nightly)\\.yml@ ' \\ --certificate-oidc-issuer ' https://token.actions.githubusercontent.com ' \\ --bundle '...",
+      "category": "ai_tools"
+    },
+    {
+      "title": "How Canva Competes in the AI Era: Models, Evals & MCP",
+      "url": "https://latent.space/p/canva/",
+      "source": "Latent Space",
+      "tags": [
+        "mcp"
+      ],
+      "matching_tags": [
+        "mcp"
+      ],
+      "importance": 0.7999999999999999,
+      "date": "2026-11-30T15:00:00.000Z",
+      "summary": "We talk to Canva’s head of AI Research about its new AI models: Craft, which plans and generates images; and Brush, which edits designs.",
+      "category": "ai_research"
+    },
+    {
+      "title": "Viddo AI connects chat assistants to 76 video, image and audio models",
+      "url": "https://superpowerdaily.com/posts/viddo-ai-connects-chat-assistants-to-76-video-image-and-audio-models",
+      "source": "Superpower Daily",
+      "tags": [
+        "mcp"
+      ],
+      "matching_tags": [
+        "mcp"
+      ],
+      "importance": 0.7999999999999999,
+      "date": "2026-11-30T08:24:57.000Z",
+      "summary": "The remote MCP server uses browser authorization and a shared credit balance. Viddo says assistants can estimate a generation’s cost before starting paid work.",
+      "category": "ai_tools"
+    },
+    {
+      "title": "MIT study explains why stronger AI can sometimes worsen human decisions",
+      "url": "https://superpowerdaily.com/posts/mit-study-explains-why-stronger-ai-can-sometimes-worsen-human-decisions",
+      "source": "Superpower Daily",
+      "tags": [
+        "developer_tool"
+      ],
+      "matching_tags": [
+        "developer_tool"
+      ],
+      "importance": 0.7999999999999999,
+      "date": "2026-11-30T05:44:53.000Z",
+      "summary": "A mathematical framework separates misplaced trust from double-counted evidence. Tests found that adjusting trust helped with GPT-4o but barely changed results with Llama-3.1-8b.",
+      "category": "ai_tools"
+    },
+    {
+      "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+      "source": "Simon Willison's Blog",
+      "tags": [
+        "api_update"
+      ],
+      "matching_tags": [
+        "api_update"
+      ],
+      "importance": 0.7999999999999999,
+      "date": "2026-11-29T23:58:09.000Z",
+      "summary": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents. At one point Lenny asked me if I think we will continue to need experienced engineers, and I said: There are so many skills here around understanding what's possible to build, what's a good idea to build, what are the trade-offs in these...",
+      "category": "ai_tools"
+    }
+  ]
+}
