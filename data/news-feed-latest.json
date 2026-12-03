@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-01T23:55:20.785Z",
+  "generated": "2026-12-03T05:05:39.834Z",
   "site": "Stack Scout",
   "acquisition": {
     "status": "degraded",
     "attempted": 14,
-    "succeeded": 9,
-    "failed": 5,
+    "succeeded": 8,
+    "failed": 6,
     "sources": [
       {
         "id": "techcrunch-ai",
@@ -65,7 +65,7 @@
         "id": "arxiv-cs-ai",
         "name": "arXiv cs.AI",
         "required": false,
-        "outcome": "success"
+        "outcome": "failure"
       },
       {
         "id": "arxiv-cs-lg",
@@ -96,84 +96,26 @@
   "article_count": 15,
   "articles": [
     {
-      "title": "The unfolding Jensen Huang scandal: a timeline",
-      "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-      "source": "TechCrunch AI",
+      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "source": "Hugging Face Blog",
       "tags": [
-        "announcement",
-        "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
+        "open_source",
+        "model_release",
+        "tool_use",
+        "agentic_framework"
       ],
       "matching_tags": [
-        "product_launch"
+        "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-01T23:45:58.000Z",
-      "summary": "Jensen Huang has resigned from Nvidia following an affair, which could have ramifications for national security as the U.S. and China race to develop the most advanced AI infrastructure.",
-      "category": "industry-media"
+      "date": "2026-12-03T05:01:31.000Z",
+      "summary": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "category": "platform-blog"
     },
     {
-      "title": "You can now use Claude by talking to your Apple Watch",
-      "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
-      "source": "TechCrunch AI",
-      "tags": [
-        "announcement",
-        "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "product_launch"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-01T23:25:16.000Z",
-      "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
-      "category": "industry-media"
-    },
-    {
-      "title": "SpaceX is planning to launch $19 billion of chips into space every year",
-      "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
-      "source": "TechCrunch AI",
-      "tags": [
-        "announcement",
-        "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "product_launch"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-01T21:31:12.000Z",
-      "summary": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
-      "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
-      "source": "TechCrunch AI",
-      "tags": [
-        "announcement",
-        "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "product_launch"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-01T21:21:29.000Z",
-      "summary": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Cléo trains robot policies without task-specific human demos, junyi42 says",
-      "url": "https://www.digg.com/ai/5tkrmjdm",
+      "title": "Big Tech says hurry up on post-quantum cryptography",
+      "url": "https://www.digg.com/ai/ehxp7m8z",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -187,13 +129,53 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-01T21:16:22.767Z",
-      "summary": "Junyi42 says Cléo builds simulations, generates data and trains real-time robot policies, then repeats the loop.",
+      "date": "2026-12-03T04:23:13.993Z",
+      "summary": "Eight tech companies urge faster post-quantum migration as U.S. agencies cite AI-related cryptographic discoveries without revealing technical details.",
       "category": "industry-media"
     },
     {
-      "title": "There’s a lot of open-source robotics data all of a sudden",
-      "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+      "title": "SemiAnalysis: Maxed-out $200 Claude and Google plans top $10,000 in monthly API-priced usage",
+      "url": "https://www.digg.com/ai/1m91p0sv",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-03T03:50:35.507Z",
+      "summary": "SemiAnalysis’s eye-catching estimates measure maximum API-priced usage value, not what AI labs spend serving subscribers.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Dan Robinson pitches an AI-policy survey beyond ‘pro-AI’ vs. ‘anti-AI’",
+      "url": "https://www.digg.com/ai/ngcbh0ur",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-03T03:08:14.314Z",
+      "summary": "Robinson says the survey maps AI-policy disagreements across six dimensions, rather than two opposing camps.",
+      "category": "industry-media"
+    },
+    {
+      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+      "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
       "source": "TechCrunch AI",
       "tags": [
         "announcement",
@@ -206,13 +188,13 @@
         "product_launch"
       ],
       "importance": 0.35,
-      "date": "2026-12-01T20:50:04.000Z",
-      "summary": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
+      "date": "2026-12-03T02:10:36.000Z",
+      "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
       "category": "industry-media"
     },
     {
-      "title": "Ex-Anthropic employee warns of AI safety’s must-win trap",
-      "url": "https://www.digg.com/ai/9wumnfd9",
+      "title": "OpenAI says its models are coming to Grok Build, Grok branding and all",
+      "url": "https://www.digg.com/ai/70p97xj5",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -226,13 +208,73 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-01T20:26:35.034Z",
-      "summary": "Shaya Zarkesh urges rival AI labs to get past dueling essays, while crediting Anthropic’s own safety efforts.",
+      "date": "2026-12-03T00:11:23.842Z",
+      "summary": "OpenAI announces a SpaceX deal for Grok Build, formerly Cursor; Build says the entire GPT 6 family is coming.",
       "category": "industry-media"
     },
     {
-      "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
-      "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+      "title": "@infoxiao joins Discovery Loop—and yes, that $1.2B round is a seed round",
+      "url": "https://www.digg.com/ai/ewwer9p0",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-02T23:04:36.033Z",
+      "summary": "Jeff Dean welcomed @infoxiao aboard after they quote-posted Discovery Loop’s announcement of a $1.2 billion seed round.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Gestalt’s pitch: an AI designer that delegates the coding",
+      "url": "https://www.digg.com/ai/a44yoyys",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-02T21:56:41.331Z",
+      "summary": "bnj says Gestalt explores designs before directing coding models, and announced a 12-hour demonstration using ideas from comments.",
+      "category": "industry-media"
+    },
+    {
+      "title": "thesephist joins Engram with an itch for editable AI",
+      "url": "https://www.digg.com/ai/05lmvlkt",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-02T21:49:29.790Z",
+      "summary": "The move pairs an interest in models that learn over time with a surprisingly romantic case for building software.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+      "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
       "source": "TechCrunch AI",
       "tags": [
         "announcement",
@@ -245,13 +287,33 @@
         "product_launch"
       ],
       "importance": 0.35,
-      "date": "2026-12-01T20:16:23.000Z",
-      "summary": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.",
+      "date": "2026-12-02T20:46:53.000Z",
+      "summary": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
       "category": "industry-media"
     },
     {
-      "title": "Meta’s Muse Charm is officially on sale",
-      "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+      "title": "Perplexity says it blocked an AI attacker that left its own files wide open",
+      "url": "https://www.digg.com/ai/4eodk4tg",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-02T19:45:27.648Z",
+      "summary": "Perplexity reports roughly 48,000 requests in one 13-minute API sweep during a two-week hunt for cloud credentials.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
       "source": "TechCrunch AI",
       "tags": [
         "announcement",
@@ -264,73 +326,31 @@
         "product_launch"
       ],
       "importance": 0.35,
-      "date": "2026-12-01T20:11:18.000Z",
-      "summary": "The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers.",
+      "date": "2026-12-02T19:29:16.000Z",
+      "summary": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
       "category": "industry-media"
     },
     {
-      "title": "Groktimus plays Diablo using Tesla self-driving techniques, @aelluswamy says",
-      "url": "https://www.digg.com/ai/lxe24jjj",
-      "source": "Digg AI",
+      "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+      "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+      "source": "Ars Technica AI",
       "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
         "research_paper",
-        "industry_move"
+        "open_source",
+        "hardware",
+        "policy"
       ],
       "matching_tags": [
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-01T19:29:51.216Z",
-      "summary": "Groktimus takes in streaming video and outputs mouse and keyboard actions, according to @aelluswamy.",
+      "date": "2026-12-02T19:21:36.000Z",
+      "summary": "Google’s voice models are finally getting the Gemini 4 treatment.",
       "category": "industry-media"
     },
     {
-      "title": "Grok Bot announces event triggers, giving the timer a breather",
-      "url": "https://www.digg.com/ai/ha3isjvw",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-01T19:28:13.583Z",
-      "summary": "Grok Bot says routines can respond to messages, payments and replies without waiting for the next scheduled check.",
-      "category": "industry-media"
-    },
-    {
-      "title": "AWS will bring Claude to customers’ own data centers, @wallstengine reports",
-      "url": "https://www.digg.com/ai/0n0wuff0",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-01T19:18:54.005Z",
-      "summary": "According to @wallstengine, AWS will run on-site Claude infrastructure while customers provide space and power.",
-      "category": "industry-media"
-    },
-    {
-      "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
-      "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+      "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
       "source": "TechCrunch AI",
       "tags": [
         "announcement",
@@ -343,48 +363,27 @@
         "product_launch"
       ],
       "importance": 0.35,
-      "date": "2026-12-01T18:59:25.000Z",
-      "summary": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.",
+      "date": "2026-12-02T17:02:00.000Z",
+      "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
       "category": "industry-media"
     },
     {
-      "title": "TerraFirma announces $290M Series B to put more construction robots to work",
-      "url": "https://www.digg.com/ai/p19alfq5",
-      "source": "Digg AI",
+      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+      "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+      "source": "TechCrunch AI",
       "tags": [
         "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
+        "product_launch",
+        "funding",
+        "acquisition",
         "industry_move"
       ],
       "matching_tags": [
-        "open_source"
+        "product_launch"
       ],
       "importance": 0.35,
-      "date": "2026-12-01T18:58:06.081Z",
-      "summary": "The construction robotics company says its Felicis-led Series B values it at $2.9 billion.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Meta’s $299 Muse Charm launches, but your phone can keep its job",
-      "url": "https://www.digg.com/ai/9i9dghnb",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-01T18:56:52.149Z",
-      "summary": "The AI gadget is available to order in the US through Muse, with Meta store availability scheduled for December 3.",
+      "date": "2026-12-02T16:55:23.000Z",
+      "summary": "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
       "category": "industry-media"
     }
   ]

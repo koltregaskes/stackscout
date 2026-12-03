@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-01T23:55:20.785Z",
+  "generatedAt": "2026-12-03T05:05:39.834Z",
   "news": {
     "consumerPath": "data/news-feed-latest.json",
-    "generatedAt": "2026-12-01T23:55:20.785Z",
-    "newestItemAt": "2026-12-01T23:45:58.000Z",
+    "generatedAt": "2026-12-03T05:05:39.834Z",
+    "newestItemAt": "2026-12-03T05:01:31.000Z",
     "itemCount": 15,
     "coverage": {
       "status": "degraded",
       "attempted": 14,
-      "succeeded": 9,
-      "failed": 5,
+      "succeeded": 8,
+      "failed": 6,
       "sources": [
         {
           "id": "techcrunch-ai",
@@ -69,7 +69,7 @@
           "id": "arxiv-cs-ai",
           "name": "arXiv cs.AI",
           "required": false,
-          "outcome": "success"
+          "outcome": "failure"
         },
         {
           "id": "arxiv-cs-lg",
