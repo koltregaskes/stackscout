@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-03T05:05:39.834Z",
+  "generated": "2026-12-04T05:59:23.515Z",
   "site": "Stack Scout",
   "acquisition": {
     "status": "degraded",
     "attempted": 14,
-    "succeeded": 8,
-    "failed": 6,
+    "succeeded": 9,
+    "failed": 5,
     "sources": [
       {
         "id": "techcrunch-ai",
@@ -17,7 +17,7 @@
         "id": "the-verge-ai",
         "name": "The Verge AI",
         "required": false,
-        "outcome": "failure"
+        "outcome": "success"
       },
       {
         "id": "ars-technica-ai",
@@ -96,8 +96,126 @@
   "article_count": 15,
   "articles": [
     {
-      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "title": "Qwen4 gets day-one local support, but your RAM gets a vote",
+      "url": "https://www.digg.com/ai/35gzl2ar",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-04T03:10:14.367Z",
+      "summary": "Hugging Face announces local tools and quantized versions for Alibaba’s model; Llama’s Q8_0 listing calls for 64GB-plus memory.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Nous Research says OpenShell puts Hermes in a sandbox—and leaves your API keys out",
+      "url": "https://www.digg.com/ai/m0cgefpe",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-04T02:55:42.742Z",
+      "summary": "Nous Research says its beta plugin limits each sandboxed Hermes profile to approved folders and websites.",
+      "category": "industry-media"
+    },
+    {
+      "title": "U.S. agencies say frontier AI findings affect some cryptography, urging post-quantum migration",
+      "url": "https://www.digg.com/ai/hnb7a7vf",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-04T01:27:33.000Z",
+      "summary": "U.S. cyber agencies and major labs said frontier-AI discoveries affect some cryptography but pose no immediate, widespread threat.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Google’s Gemini 4 invite: demos, swag and a December 10 meetup in San Francisco",
+      "url": "https://www.digg.com/ai/je7h8j6k",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-04T01:16:47.363Z",
+      "summary": "Google’s event page lists a 21+ team meetup at SVN West, with attendance subject to approval.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "source": "TechCrunch AI",
+      "tags": [
+        "announcement",
+        "product_launch",
+        "funding",
+        "acquisition",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "product_launch"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-04T00:35:52.000Z",
+      "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+      "source": "TechCrunch AI",
+      "tags": [
+        "announcement",
+        "product_launch",
+        "funding",
+        "acquisition",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "product_launch"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-04T00:14:12.000Z",
+      "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "url": "https://huggingface.co/blog/qwen4",
       "source": "Hugging Face Blog",
       "tags": [
         "open_source",
@@ -109,73 +227,13 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-03T05:01:31.000Z",
-      "summary": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "date": "2026-12-04T00:00:00.000Z",
+      "summary": "Welcome Qwen 4: Cutting-edge intelligence on-device",
       "category": "platform-blog"
     },
     {
-      "title": "Big Tech says hurry up on post-quantum cryptography",
-      "url": "https://www.digg.com/ai/ehxp7m8z",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-03T04:23:13.993Z",
-      "summary": "Eight tech companies urge faster post-quantum migration as U.S. agencies cite AI-related cryptographic discoveries without revealing technical details.",
-      "category": "industry-media"
-    },
-    {
-      "title": "SemiAnalysis: Maxed-out $200 Claude and Google plans top $10,000 in monthly API-priced usage",
-      "url": "https://www.digg.com/ai/1m91p0sv",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-03T03:50:35.507Z",
-      "summary": "SemiAnalysis’s eye-catching estimates measure maximum API-priced usage value, not what AI labs spend serving subscribers.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Dan Robinson pitches an AI-policy survey beyond ‘pro-AI’ vs. ‘anti-AI’",
-      "url": "https://www.digg.com/ai/ngcbh0ur",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-03T03:08:14.314Z",
-      "summary": "Robinson says the survey maps AI-policy disagreements across six dimensions, rather than two opposing camps.",
-      "category": "industry-media"
-    },
-    {
-      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-      "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
       "source": "TechCrunch AI",
       "tags": [
         "announcement",
@@ -188,13 +246,13 @@
         "product_launch"
       ],
       "importance": 0.35,
-      "date": "2026-12-03T02:10:36.000Z",
-      "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
+      "date": "2026-12-03T22:22:38.000Z",
+      "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
       "category": "industry-media"
     },
     {
-      "title": "OpenAI says its models are coming to Grok Build, Grok branding and all",
-      "url": "https://www.digg.com/ai/70p97xj5",
+      "title": "AI agents beat top methods on 45 of 48 ML tasks, team says—mostly with remixes",
+      "url": "https://www.digg.com/ai/samdldpn",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -208,13 +266,13 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-03T00:11:23.842Z",
-      "summary": "OpenAI announces a SpaceX deal for Grok Build, formerly Cursor; Build says the entire GPT 6 family is coming.",
+      "date": "2026-12-03T21:49:01.503Z",
+      "summary": "FantasticML’s creators report widespread benchmark gains, but their expert review found mostly remixed techniques rather than new mechanisms.",
       "category": "industry-media"
     },
     {
-      "title": "@infoxiao joins Discovery Loop—and yes, that $1.2B round is a seed round",
-      "url": "https://www.digg.com/ai/ewwer9p0",
+      "title": "An AI investigator matched the pros for $16 in a small test. That’s not comforting.",
+      "url": "https://www.digg.com/ai/sqtjrg2k",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -228,13 +286,13 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-02T23:04:36.033Z",
-      "summary": "Jeff Dean welcomed @infoxiao aboard after they quote-posted Discovery Loop’s announcement of a $1.2 billion seed round.",
+      "date": "2026-12-03T21:19:23.488Z",
+      "summary": "Researchers warn cheaper profiling could turn scattered traces into intimate dossiers, though their custom system also made potentially harmful mistakes.",
       "category": "industry-media"
     },
     {
-      "title": "Gestalt’s pitch: an AI designer that delegates the coding",
-      "url": "https://www.digg.com/ai/a44yoyys",
+      "title": "An AGI boom for whom? DeepMind economics director stresses distribution",
+      "url": "https://www.digg.com/ai/y7tpowlp",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -248,13 +306,13 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-02T21:56:41.331Z",
-      "summary": "bnj says Gestalt explores designs before directing coding models, and announced a 12-hour demonstration using ideas from comments.",
+      "date": "2026-12-03T20:29:17.836Z",
+      "summary": "Promoting his DeepMind interview, @alexolegimas stresses who would share AGI gains; the company says AI’s broad GDP impact remains uncertain.",
       "category": "industry-media"
     },
     {
-      "title": "thesephist joins Engram with an itch for editable AI",
-      "url": "https://www.digg.com/ai/05lmvlkt",
+      "title": "Sabi’s BrainLLM pitches mind-reading, not a transcript of your inner monologue",
+      "url": "https://www.digg.com/ai/4cqhpx93",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -268,13 +326,13 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-02T21:49:29.790Z",
-      "summary": "The move pairs an interest in models that learn over time with a surprisingly romantic case for building software.",
+      "date": "2026-12-03T20:27:35.322Z",
+      "summary": "The research preview claims to infer concepts from EEG recordings, but its launch text supplies no accuracy measurements.",
       "category": "industry-media"
     },
     {
-      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
-      "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+      "title": "The most important indicator in AI hasn’t turned red yet",
+      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
       "source": "TechCrunch AI",
       "tags": [
         "announcement",
@@ -287,33 +345,13 @@
         "product_launch"
       ],
       "importance": 0.35,
-      "date": "2026-12-02T20:46:53.000Z",
-      "summary": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
+      "date": "2026-12-03T19:59:55.000Z",
+      "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
       "category": "industry-media"
     },
     {
-      "title": "Perplexity says it blocked an AI attacker that left its own files wide open",
-      "url": "https://www.digg.com/ai/4eodk4tg",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-02T19:45:27.648Z",
-      "summary": "Perplexity reports roughly 48,000 requests in one 13-minute API sweep during a two-week hunt for cloud credentials.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
       "source": "TechCrunch AI",
       "tags": [
         "announcement",
@@ -326,31 +364,13 @@
         "product_launch"
       ],
       "importance": 0.35,
-      "date": "2026-12-02T19:29:16.000Z",
-      "summary": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
+      "date": "2026-12-03T19:52:11.000Z",
+      "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
       "category": "industry-media"
     },
     {
-      "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
-      "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
-      "source": "Ars Technica AI",
-      "tags": [
-        "research_paper",
-        "open_source",
-        "hardware",
-        "policy"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-02T19:21:36.000Z",
-      "summary": "Google’s voice models are finally getting the Gemini 4 treatment.",
-      "category": "industry-media"
-    },
-    {
-      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
-      "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+      "title": "‘The board did not ask me to leave,’ Jensen Huang says",
+      "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
       "source": "TechCrunch AI",
       "tags": [
         "announcement",
@@ -363,27 +383,8 @@
         "product_launch"
       ],
       "importance": 0.35,
-      "date": "2026-12-02T17:02:00.000Z",
-      "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
-      "category": "industry-media"
-    },
-    {
-      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
-      "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
-      "source": "TechCrunch AI",
-      "tags": [
-        "announcement",
-        "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "product_launch"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-02T16:55:23.000Z",
-      "summary": "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
+      "date": "2026-12-03T17:36:34.000Z",
+      "summary": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
       "category": "industry-media"
     }
   ]
