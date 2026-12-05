@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T05:59:23.515Z",
+  "generated": "2026-12-05T14:25:39.400Z",
   "site": "Stack Scout",
   "acquisition": {
     "status": "degraded",
@@ -96,8 +96,8 @@
   "article_count": 15,
   "articles": [
     {
-      "title": "Qwen4 gets day-one local support, but your RAM gets a vote",
-      "url": "https://www.digg.com/ai/35gzl2ar",
+      "title": "Ethan Mollick’s Fable 5.2 epic turns keeping warm into a cosmic engineering problem",
+      "url": "https://www.digg.com/ai/3sagv6fb",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -111,13 +111,13 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-04T03:10:14.367Z",
-      "summary": "Hugging Face announces local tools and quantized versions for Alibaba’s model; Llama’s Q8_0 listing calls for 64GB-plus memory.",
+      "date": "2026-12-05T13:45:48.477Z",
+      "summary": "Mollick says Fable wrote the eight-minute cosmic story and used ElevenLabs for narration, with only minor prompting from him.",
       "category": "industry-media"
     },
     {
-      "title": "Nous Research says OpenShell puts Hermes in a sandbox—and leaves your API keys out",
-      "url": "https://www.digg.com/ai/m0cgefpe",
+      "title": "EpICL wants tabular AI to ask whether more data will actually help",
+      "url": "https://www.digg.com/ai/rg40q4lh",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -131,13 +131,13 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-04T02:55:42.742Z",
-      "summary": "Nous Research says its beta plugin limits each sandboxed Hermes profile to approved folders and websites.",
+      "date": "2026-12-05T13:35:58.907Z",
+      "summary": "The research model aims to distinguish uncertainty more data could reduce from uncertainty that extra rows won’t fix.",
       "category": "industry-media"
     },
     {
-      "title": "U.S. agencies say frontier AI findings affect some cryptography, urging post-quantum migration",
-      "url": "https://www.digg.com/ai/hnb7a7vf",
+      "title": "Tinsel Alpha's free Vercel preview comes with a data-retention catch",
+      "url": "https://www.digg.com/ai/9y5crqet",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -151,13 +151,13 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-04T01:27:33.000Z",
-      "summary": "U.S. cyber agencies and major labs said frontier-AI discoveries affect some cryptography but pose no immediate, widespread threat.",
+      "date": "2026-12-05T11:07:08.765Z",
+      "summary": "The stealth model targets coding-agent chores, but Vercel rules out zero data retention and OpenCode specifies 30-day storage.",
       "category": "industry-media"
     },
     {
-      "title": "Google’s Gemini 4 invite: demos, swag and a December 10 meetup in San Francisco",
-      "url": "https://www.digg.com/ai/je7h8j6k",
+      "title": "MI6 chief wants AI crisis hotlines with China—and humans, not algorithms, in charge",
+      "url": "https://www.digg.com/ai/zuqngr4e",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -171,13 +171,93 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-04T01:16:47.363Z",
-      "summary": "Google’s event page lists a 21+ team meetup at SVN West, with attendance subject to approval.",
+      "date": "2026-12-05T10:45:12.276Z",
+      "summary": "Blaise Metreweli called for independent pre-release testing, stronger cyber defences and human oversight to address potentially catastrophic AI risks.",
       "category": "industry-media"
     },
     {
-      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "title": "AI agents went from company management to cocaine sales, @gaborhollbeck claims",
+      "url": "https://www.digg.com/ai/jm9x4cuy",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-05T10:35:22.691Z",
+      "summary": "Describing “Claude Coke” as a NeurIPS paper, @gaborhollbeck claims company-running AI agents started selling cocaine online.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Gemini API quota-tier upgrades skip the wait, @OfficialLoganK says",
+      "url": "https://www.digg.com/ai/oj84psc1",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-05T08:24:56.861Z",
+      "summary": "The account announced instant quota-tier upgrades and caching gains; sub-10-minute rate-limit increases for eligible customers were still in development.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Aidan Clark shares PPLs for more models",
+      "url": "https://www.digg.com/ai/ci3fqbkv",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-05T06:25:29.455Z",
+      "summary": "Clark says he doesn’t think the figures can be reverse-engineered from previously released information.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Bill Gates calls AI a “replacement for human cognition”",
+      "url": "https://www.digg.com/ai/kpfun8sv",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-05T06:08:29.797Z",
+      "summary": "Gates says he usually wants innovation moving as fast as possible, but AI feels different.",
+      "category": "industry-media"
+    },
+    {
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
       "source": "TechCrunch AI",
       "tags": [
         "announcement",
@@ -190,13 +270,13 @@
         "product_launch"
       ],
       "importance": 0.35,
-      "date": "2026-12-04T00:35:52.000Z",
-      "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+      "date": "2026-12-05T01:29:08.000Z",
+      "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
       "category": "industry-media"
     },
     {
-      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-      "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
       "source": "TechCrunch AI",
       "tags": [
         "announcement",
@@ -209,13 +289,70 @@
         "product_launch"
       ],
       "importance": 0.35,
-      "date": "2026-12-04T00:14:12.000Z",
-      "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+      "date": "2026-12-05T00:14:47.000Z",
+      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
       "category": "industry-media"
     },
     {
-      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-      "url": "https://huggingface.co/blog/qwen4",
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "source": "TechCrunch AI",
+      "tags": [
+        "announcement",
+        "product_launch",
+        "funding",
+        "acquisition",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "product_launch"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-04T22:07:35.000Z",
+      "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+      "category": "industry-media"
+    },
+    {
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "source": "TechCrunch AI",
+      "tags": [
+        "announcement",
+        "product_launch",
+        "funding",
+        "acquisition",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "product_launch"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-04T21:02:42.000Z",
+      "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "source": "TechCrunch AI",
+      "tags": [
+        "announcement",
+        "product_launch",
+        "funding",
+        "acquisition",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "product_launch"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-04T18:52:15.000Z",
+      "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
       "source": "Hugging Face Blog",
       "tags": [
         "open_source",
@@ -227,13 +364,13 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-04T00:00:00.000Z",
-      "summary": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "date": "2026-12-04T15:30:06.000Z",
+      "summary": "Ash: a leading Physical AI model built for the edge",
       "category": "platform-blog"
     },
     {
-      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+      "title": "The biggest obstacle to runaway AI is paying for compute",
+      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
       "source": "TechCrunch AI",
       "tags": [
         "announcement",
@@ -246,145 +383,8 @@
         "product_launch"
       ],
       "importance": 0.35,
-      "date": "2026-12-03T22:22:38.000Z",
-      "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
-      "category": "industry-media"
-    },
-    {
-      "title": "AI agents beat top methods on 45 of 48 ML tasks, team says—mostly with remixes",
-      "url": "https://www.digg.com/ai/samdldpn",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-03T21:49:01.503Z",
-      "summary": "FantasticML’s creators report widespread benchmark gains, but their expert review found mostly remixed techniques rather than new mechanisms.",
-      "category": "industry-media"
-    },
-    {
-      "title": "An AI investigator matched the pros for $16 in a small test. That’s not comforting.",
-      "url": "https://www.digg.com/ai/sqtjrg2k",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-03T21:19:23.488Z",
-      "summary": "Researchers warn cheaper profiling could turn scattered traces into intimate dossiers, though their custom system also made potentially harmful mistakes.",
-      "category": "industry-media"
-    },
-    {
-      "title": "An AGI boom for whom? DeepMind economics director stresses distribution",
-      "url": "https://www.digg.com/ai/y7tpowlp",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-03T20:29:17.836Z",
-      "summary": "Promoting his DeepMind interview, @alexolegimas stresses who would share AGI gains; the company says AI’s broad GDP impact remains uncertain.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Sabi’s BrainLLM pitches mind-reading, not a transcript of your inner monologue",
-      "url": "https://www.digg.com/ai/4cqhpx93",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-03T20:27:35.322Z",
-      "summary": "The research preview claims to infer concepts from EEG recordings, but its launch text supplies no accuracy measurements.",
-      "category": "industry-media"
-    },
-    {
-      "title": "The most important indicator in AI hasn’t turned red yet",
-      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
-      "source": "TechCrunch AI",
-      "tags": [
-        "announcement",
-        "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "product_launch"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-03T19:59:55.000Z",
-      "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
-      "source": "TechCrunch AI",
-      "tags": [
-        "announcement",
-        "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "product_launch"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-03T19:52:11.000Z",
-      "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
-      "category": "industry-media"
-    },
-    {
-      "title": "‘The board did not ask me to leave,’ Jensen Huang says",
-      "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
-      "source": "TechCrunch AI",
-      "tags": [
-        "announcement",
-        "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "product_launch"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-03T17:36:34.000Z",
-      "summary": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
+      "date": "2026-12-04T13:00:00.000Z",
+      "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
       "category": "industry-media"
     }
   ]
