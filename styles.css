@@ -1355,7 +1355,7 @@ input[type="search"] {
 .card-grid--catalog,
 .activity-grid {
   display: grid;
-  grid-template-columns: 1fr;
+  grid-template-columns: minmax(0, 1fr);
 }
 
 .scout-card {
@@ -1980,7 +1980,7 @@ select {
 /* Flex children must shrink within narrow viewports. */
 .site-footer__marquee-viewport { min-width: 0; overflow: hidden; }
 .activity-card__head > div { min-width: 0; }
-.activity-card h2, .activity-card h3, .activity-card a { overflow-wrap: anywhere; }
+.activity-card { overflow-wrap: anywhere; }
 
 .site-footer__grid > * { min-width: 0; overflow-wrap: anywhere; }
 
