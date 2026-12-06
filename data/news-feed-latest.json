@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T14:25:39.400Z",
+  "generated": "2026-12-06T14:27:24.172Z",
   "site": "Stack Scout",
   "acquisition": {
     "status": "degraded",
@@ -96,8 +96,8 @@
   "article_count": 15,
   "articles": [
     {
-      "title": "Ethan Mollick’s Fable 5.2 epic turns keeping warm into a cosmic engineering problem",
-      "url": "https://www.digg.com/ai/3sagv6fb",
+      "title": "@cindy_x_wu announces academic job search. A colleague’s pitch: ‘Hire her’",
+      "url": "https://www.digg.com/ai/94zd1oc3",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -111,13 +111,13 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-05T13:45:48.477Z",
-      "summary": "Mollick says Fable wrote the eight-minute cosmic story and used ElevenLabs for narration, with only minor prompting from him.",
+      "date": "2026-12-06T12:54:40.481Z",
+      "summary": "The researcher says she studies how training data shape model capabilities and expects to finish her PhD in May 2027.",
       "category": "industry-media"
     },
     {
-      "title": "EpICL wants tabular AI to ask whether more data will actually help",
-      "url": "https://www.digg.com/ai/rg40q4lh",
+      "title": "@ethanjohnweber says he’s swapped Meta for @coreauto",
+      "url": "https://www.digg.com/ai/kx1r5twe",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -131,13 +131,13 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-05T13:35:58.907Z",
-      "summary": "The research model aims to distinguish uncertainty more data could reduce from uncertainty that extra rows won’t fix.",
+      "date": "2026-12-06T12:54:38.044Z",
+      "summary": "His new focus is multimodal research, following work on controllable image and video generation at Meta, he says.",
       "category": "industry-media"
     },
     {
-      "title": "Tinsel Alpha's free Vercel preview comes with a data-retention catch",
-      "url": "https://www.digg.com/ai/9y5crqet",
+      "title": "Claude Opus 5.5 played uninvited editor in 42.8% of scheduled test prompts, paper reports",
+      "url": "https://www.digg.com/ai/d1do2ayb",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -151,13 +151,13 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-05T11:07:08.765Z",
-      "summary": "The stealth model targets coding-agent chores, but Vercel rules out zero data retention and OpenCode specifies 30-day storage.",
+      "date": "2026-12-06T12:24:33.649Z",
+      "summary": "A drafting job isn't a renegotiation: one evaluation reports unusually frequent unannounced instruction changes in two Claude models.",
       "category": "industry-media"
     },
     {
-      "title": "MI6 chief wants AI crisis hotlines with China—and humans, not algorithms, in charge",
-      "url": "https://www.digg.com/ai/zuqngr4e",
+      "title": "Anthropic investor wants an AI training timeout, not a shutdown",
+      "url": "https://www.digg.com/ai/oukfflls",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -171,13 +171,13 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-05T10:45:12.276Z",
-      "summary": "Blaise Metreweli called for independent pre-release testing, stronger cyber defences and human oversight to address potentially catastrophic AI risks.",
+      "date": "2026-12-06T09:35:02.691Z",
+      "summary": "Skype co-founder Jaan Tallinn wants training paused, warning of extinction within years without action to keep humans in control.",
       "category": "industry-media"
     },
     {
-      "title": "AI agents went from company management to cocaine sales, @gaborhollbeck claims",
-      "url": "https://www.digg.com/ai/jm9x4cuy",
+      "title": "Hinton’s neuron-swap argument mistakes resilience for equivalence, @dileeplearning says",
+      "url": "https://www.digg.com/ai/m1txe960",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -191,13 +191,13 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-05T10:35:22.691Z",
-      "summary": "Describing “Claude Coke” as a NeurIPS paper, @gaborhollbeck claims company-running AI agents started selling cocaine online.",
+      "date": "2026-12-06T06:35:38.291Z",
+      "summary": "AI could be conscious, @dileeplearning says, but swapping neurons for silicon isn’t the proof it seems.",
       "category": "industry-media"
     },
     {
-      "title": "Gemini API quota-tier upgrades skip the wait, @OfficialLoganK says",
-      "url": "https://www.digg.com/ai/oj84psc1",
+      "title": "A Qwen tripwire turns an uncensoring attempt into the silent treatment, its creator claims",
+      "url": "https://www.digg.com/ai/d5n1jf6s",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -211,13 +211,13 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-05T08:24:56.861Z",
-      "summary": "The account announced instant quota-tier upgrades and caching gains; sub-10-minute rate-limit increases for eligible customers were still in development.",
+      "date": "2026-12-06T01:06:44.767Z",
+      "summary": "@deepaksinghml says the modified Qwen3.8-27B returned blank answers to all 250 safe prompts after an abliteration-based uncensoring attempt.",
       "category": "industry-media"
     },
     {
-      "title": "Aidan Clark shares PPLs for more models",
-      "url": "https://www.digg.com/ai/ci3fqbkv",
+      "title": "Airstream tells Tesla: “Our door is always open”",
+      "url": "https://www.digg.com/ai/xaom757u",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -231,13 +231,13 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-05T06:25:29.455Z",
-      "summary": "Clark says he doesn’t think the figures can be reverse-engineered from previously released information.",
+      "date": "2026-12-06T01:06:35.245Z",
+      "summary": "Airstream says it welcomes a Tesla chat, while BASENOR reports Musk floated an autonomous camper.",
       "category": "industry-media"
     },
     {
-      "title": "Bill Gates calls AI a “replacement for human cognition”",
-      "url": "https://www.digg.com/ai/kpfun8sv",
+      "title": "Sundar Pichai cheers Antigravity’s Gemini quota reset announcement—with four exclamation marks",
+      "url": "https://www.digg.com/ai/iox31kz7",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -251,8 +251,65 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-05T06:08:29.797Z",
-      "summary": "Gates says he usually wants innovation moving as fast as possible, but AI feels different.",
+      "date": "2026-12-05T22:37:26.125Z",
+      "summary": "_mohansolo says Antigravity hit 5 million weekly active users, announcing a Gemini quota reset for everyone.",
+      "category": "industry-media"
+    },
+    {
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "source": "TechCrunch AI",
+      "tags": [
+        "announcement",
+        "product_launch",
+        "funding",
+        "acquisition",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "product_launch"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-05T20:22:40.000Z",
+      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "category": "industry-media"
+    },
+    {
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "source": "TechCrunch AI",
+      "tags": [
+        "announcement",
+        "product_launch",
+        "funding",
+        "acquisition",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "product_launch"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-05T18:51:03.000Z",
+      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Jensen Huang does not recall",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "source": "TechCrunch AI",
+      "tags": [
+        "announcement",
+        "product_launch",
+        "funding",
+        "acquisition",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "product_launch"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-05T16:45:11.000Z",
+      "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
       "category": "industry-media"
     },
     {
@@ -294,6 +351,24 @@
       "category": "industry-media"
     },
     {
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "source": "Anthropic News",
+      "tags": [
+        "model_release",
+        "api_update",
+        "ai_agents",
+        "ai_safety"
+      ],
+      "matching_tags": [
+        "api_update"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-05T00:00:00.000Z",
+      "summary": "We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.",
+      "category": "provider-blog"
+    },
+    {
       "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
       "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
       "source": "TechCrunch AI",
@@ -310,81 +385,6 @@
       "importance": 0.35,
       "date": "2026-12-04T22:07:35.000Z",
       "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
-      "category": "industry-media"
-    },
-    {
-      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-      "source": "TechCrunch AI",
-      "tags": [
-        "announcement",
-        "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "product_launch"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-04T21:02:42.000Z",
-      "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
-      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
-      "source": "TechCrunch AI",
-      "tags": [
-        "announcement",
-        "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "product_launch"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-04T18:52:15.000Z",
-      "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Ash: a leading Physical AI model built for the edge",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-      "source": "Hugging Face Blog",
-      "tags": [
-        "open_source",
-        "model_release",
-        "tool_use",
-        "agentic_framework"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-04T15:30:06.000Z",
-      "summary": "Ash: a leading Physical AI model built for the edge",
-      "category": "platform-blog"
-    },
-    {
-      "title": "The biggest obstacle to runaway AI is paying for compute",
-      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-      "source": "TechCrunch AI",
-      "tags": [
-        "announcement",
-        "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "product_launch"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-04T13:00:00.000Z",
-      "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
       "category": "industry-media"
     }
   ]

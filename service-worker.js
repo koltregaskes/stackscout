@@ -1,4 +1,4 @@
-const CACHE_NAME = 'koltregaskes-stackscout-sw-v1-f47982d0a028'
+const CACHE_NAME = 'koltregaskes-stackscout-sw-v1-d4f3d1192381'
 const CACHE_VERSION = 1
 // Exact CACHE_NAME literals from this site's supplied Git history. Never migrate by prefix.
 const LEGACY_CACHE_NAMES = new Set([

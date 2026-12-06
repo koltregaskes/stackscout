@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-05T14:25:39.400Z",
+  "generatedAt": "2026-12-06T14:27:24.172Z",
   "news": {
     "consumerPath": "data/news-feed-latest.json",
-    "generatedAt": "2026-12-05T14:25:39.400Z",
-    "newestItemAt": "2026-12-05T13:45:48.477Z",
+    "generatedAt": "2026-12-06T14:27:24.172Z",
+    "newestItemAt": "2026-12-06T12:54:40.481Z",
     "itemCount": 15,
     "coverage": {
       "status": "degraded",
