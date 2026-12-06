@@ -11,9 +11,11 @@
  */
 const fs = require('fs')
 const path = require('path')
+const { tagEntries, uniqueArticles } = require('./article-relevance')
 const { decodeHtmlEntities } = require('./routed-news')
 const { makeCoverage, validateCoverage } = require('./source-coverage')
 const { reportSourceStatus } = require('./report-source-status')
+const sourceOverrides = require('./stackscout-source-overrides.json')
 
 const SITE_SLUG = 'stackscout'
 const OUTPUT_PATH = path.resolve(__dirname, '..', 'data', 'news-feed-latest.json')
@@ -111,9 +113,32 @@ function parseRss(xml, source) {
     const summary = cleanText(
       readTag(block, 'description') || readTag(block, 'summary') || readTag(block, 'content'),
     )
-    if (title && /^https?:\/\//i.test(url)) entries.push({ title, url, date, summary })
+    const metadata = [...block.matchAll(/<category\b[^>]*>([\s\S]*?)<\/category>/gi)].map(match => cleanText(match[1]))
+    for (const match of block.matchAll(/<category\b[^>]*\bterm=["']([^"']+)["']/gi)) metadata.push(cleanText(match[1]))
+    if (title && /^https?:\/\//i.test(url)) entries.push({ title, url, date, summary, metadata })
   }
   return capEntries(entries, source.maxItems)
+}
+
+function isRssSkipDay(xml, source, now) {
+  if (!source.rssSkipDayTimeZone || /<(?:item|entry)\b/i.test(xml)) return false
+  const rss = /^\s*(?:<\?xml[^?]*\?>\s*)?<rss\b[^>]*>\s*(<channel\b[\s\S]*<\/channel>)\s*<\/rss>\s*$/i.exec(xml)
+  if (!rss) return false
+  const channel = rss[1]
+  const publication = parseTimestamp(readTag(channel, 'pubDate'))
+  if (!publication) return false
+  const localDate = new Intl.DateTimeFormat('en-US', {
+    timeZone: source.rssSkipDayTimeZone,
+    weekday: 'long',
+    year: 'numeric',
+    month: 'numeric',
+    day: 'numeric',
+  })
+  if (localDate.format(new Date(publication)) !== localDate.format(now)) return false
+  const weekday = localDate.formatToParts(now).find((part) => part.type === 'weekday').value
+  const skipDays = readTag(channel, 'skipDays')
+  return [...skipDays.matchAll(/<day>\s*([a-z]+)\s*<\/day>/gi)]
+    .some((day) => day[1].toLowerCase() === weekday.toLowerCase())
 }
 
 function tagBoundary(lower, start, tagName) {
@@ -171,13 +196,13 @@ function isCardClass(value) {
   ))
 }
 
-function enclosingClassCard(html, index) {
+function enclosingClassCard(html, index, matchesClass = isCardClass) {
   const lower = html.toLowerCase()
   const pattern = /<([a-z0-9]+)\b[^>]*\bclass\s*=\s*["']([^"']*)["'][^>]*>/gi
   let best = ''
   for (const match of html.matchAll(pattern)) {
     const start = match.index ?? -1
-    if (start === -1 || start >= index || !isCardClass(match[2])) continue
+    if (start === -1 || start >= index || !matchesClass(match[2])) continue
     const end = elementEnd(lower, start, match[1].toLowerCase())
     if (end === -1 || end < index) continue
     const slice = html.slice(start, end)
@@ -317,7 +342,10 @@ function parseHtml(html, source) {
     const title = cleanText(anchor[2])
     const current = found.get(href)
     if (current && title.length <= current.title.length) continue
-    const date = dateInCard(html, anchor.index) || dateNearSlug(html, href)
+    const date = source.htmlDateClasses
+      ? dateInConfiguredCard(html, anchor.index, source)
+      : dateInCard(html, anchor.index) || dateNearSlug(html, href)
+    if (source.htmlDateClasses && !date) continue
     found.set(href, {
       title: title.length >= (current?.title.length || 0) ? title : current.title,
       url: href,
@@ -327,6 +355,20 @@ function parseHtml(html, source) {
   }
   const entries = [...found.values()].filter((entry) => entry.title && entry.title.length >= 8)
   return capEntries(entries, source.maxItems)
+}
+
+function dateInConfiguredCard(html, index, source) {
+  const card = enclosingClassCard(html, index, (classes) =>
+    classes.split(/\s+/).some((name) => source.htmlCardClasses.includes(name)),
+  )
+  const fields = card.matchAll(/<div\b[^>]*\bclass=["']([^"']+)["'][^>]*>([^<>]*)<\/div>/gi)
+  for (const [, classes, value] of fields) {
+    if (classes.split(/\s+/).some((name) => source.htmlDateClasses.includes(name))) {
+      const date = parseTimestamp(cleanText(value))
+      if (date) return date
+    }
+  }
+  return ''
 }
 
 function parseHuggingNews(body, source) {
@@ -348,6 +390,7 @@ function parseHuggingNews(body, source) {
     url: story?.url || (story?.slug ? `https://huggingnews.com/ai/${story.slug}` : ''),
     date: parseTimestamp(story?.publishedAt || story?.date || ''),
     summary: cleanText(story?.summary || story?.description || ''),
+    metadata: Array.isArray(story?.tags) ? story.tags.filter(tag => typeof tag === 'string') : [],
   })).filter((entry) => entry.title && /^https?:\/\//i.test(entry.url))
   return capEntries(entries, source.maxItems)
 }
@@ -405,27 +448,8 @@ function applySiteFilter(items, siteFilter, now) {
     })
   }
   matched.sort((left, right) => right.date.localeCompare(left.date) || left.url.localeCompare(right.url))
-  // Deduplicate after ordering so an older source cannot hide a newer update.
-  const seen = new Set()
-  const unique = matched.filter((item) => {
-    if (seen.has(item.url)) return false
-    seen.add(item.url)
-    return true
-  })
+  const unique = uniqueArticles(matched)
   return unique.slice(0, Number.isFinite(maxArticles) && maxArticles > 0 ? maxArticles : unique.length)
-}
-
-function tagEntries(entries, source, importance) {
-  return entries.map((entry) => ({
-    title: entry.title,
-    url: entry.url,
-    source: source.name,
-    tags: [...(source.tags || [])],
-    importance,
-    date: entry.date,
-    summary: (entry.summary || entry.title).slice(0, 700),
-    category: source.categories?.[0] || source.section || '',
-  }))
 }
 
 async function fetchText(url, fetchImpl, retries) {
@@ -459,13 +483,26 @@ async function fetchText(url, fetchImpl, retries) {
   throw new Error(lastError)
 }
 
-async function fetchSource(source, fetchImpl, retries) {
+async function fetchSource(source, fetchImpl, retries, now) {
   if (!source?.url) throw new Error('source URL is missing')
   const body = await fetchText(source.url, fetchImpl, retries)
-  if (source.adapter === 'rss') return parseRss(body, source)
-  if (source.adapter === 'html') return parseHtml(body, source)
-  if (source.adapter === 'huggingnews') return parseHuggingNews(body, source)
-  throw new Error(`unsupported adapter ${source.adapter || 'missing'}`)
+  let entries
+  switch (source.adapter) {
+    case 'rss':
+      entries = parseRss(body, source)
+      if (!entries.length && isRssSkipDay(body, source, now)) return entries
+      break
+    case 'html':
+      entries = parseHtml(body, source)
+      break
+    case 'huggingnews':
+      entries = parseHuggingNews(body, source)
+      break
+    default:
+      throw new Error(`unsupported adapter ${source.adapter || 'missing'}`)
+  }
+  if (!entries.length) throw new Error('zero dated entries returned')
+  return entries
 }
 
 function buildFeedDocument(siteFilter, articles, now, coverage) {
@@ -504,13 +541,17 @@ async function refreshRoutedFeed({
   const failures = []
   const tagged = []
   const outcomes = []
-  for (const source of sources) {
+  for (const configuredSource of sources) {
+    const source = siteSlug === SITE_SLUG
+      ? { ...configuredSource, ...sourceOverrides[configuredSource.id] }
+      : configuredSource
     try {
-      const entries = await fetchSource(source, fetchImpl, retries)
-      if (!entries.length) throw new Error('zero dated entries returned')
-      tagged.push(...tagEntries(entries, source, Number(siteFilter.min_importance_score ?? 0)))
+      const entries = await fetchSource(source, fetchImpl, retries, now)
+      tagged.push(...tagEntries(entries, source))
       outcomes.push({ id: source.id, name: source.name || source.id, required: source.required === true, outcome: 'success' })
-      console.log(`${source.id}: fetched ${entries.length} dated entries`)
+      console.log(entries.length
+        ? `${source.id}: fetched ${entries.length} dated entries`
+        : `${source.id}: no entries scheduled today (RSS skipDays)`)
     } catch (error) {
       const message = `${source.id} (${source.name || source.id}) could not be fetched: ${error.message}`
       failures.push(message)

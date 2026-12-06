@@ -9,7 +9,7 @@ const root = path.resolve(__dirname, '..')
 test('cache revision is reproducible, versioned and changes with worker or design bytes', () => {
   const fixture = fs.mkdtempSync(path.join(os.tmpdir(), 'ss-cache-revision-'))
   const files = ['styles.css', 'app.js', 'pwa.js', 'manifest.json', 'icon.svg',
-    'scripts/build-stackscout.js', 'scripts/service-worker-cache.js', 'scripts/privacy-content.js', 'data/news-feed-latest.json',
+    'scripts/routed-news.js', 'scripts/article-relevance.js', 'scripts/build-stackscout.js', 'scripts/service-worker-cache.js', 'scripts/privacy-content.js', 'data/news-feed-latest.json',
     'content/stackscout/site-source.json', 'content/stackscout/tools-source.json',
     'content/stackscout/updates-source.json', 'service-worker.js']
   for (const file of files) {

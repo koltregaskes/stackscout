@@ -1,16 +1,72 @@
-name: Request existing Pages deployment
+name: Deploy Stack Scout to Pages
 on:
+  push:
+    branches: [main]
   workflow_dispatch:
 permissions:
   contents: read
   pages: write
+  id-token: write
+
+concurrency:
+  group: stackscout-pages
+  cancel-in-progress: false
+
 jobs:
-  deploy:
+  build:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 5
+    outputs:
+      mode: ${{ steps.pages.outputs.mode }}
     steps:
-      - name: Request the existing branch-based Pages build
+      - name: Read existing Pages source
+        id: pages
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh api --method POST repos/${{ github.repository }}/pages/builds
+        run: |
+          mode=$(gh api "repos/${GITHUB_REPOSITORY}/pages" --jq .build_type)
+          case "$mode" in
+            legacy|workflow) echo "mode=$mode" >> "$GITHUB_OUTPUT" ;;
+            *) echo "Unexpected Pages source: $mode" >&2; exit 1 ;;
+          esac
+
+      - name: Request branch-based build
+        if: steps.pages.outputs.mode == 'legacy' && github.event_name == 'workflow_dispatch'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method POST repos/${GITHUB_REPOSITORY}/pages/builds
+
+      - uses: actions/checkout@v7
+        if: steps.pages.outputs.mode == 'workflow'
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        if: steps.pages.outputs.mode == 'workflow'
+        with:
+          node-version: '24.22.1'
+      - name: Stage public Pages artifact
+        if: steps.pages.outputs.mode == 'workflow'
+        env:
+          STACKSCOUT_GOATCOUNTER: ${{ vars.STACKSCOUT_GOATCOUNTER }}
+        run: |
+          node scripts/stage-pages.mjs "$RUNNER_TEMP/stackscout-pages"
+          tar -C "$RUNNER_TEMP/stackscout-pages" -cf "$RUNNER_TEMP/artifact.tar" .
+      - uses: actions/upload-artifact@v6
+        if: steps.pages.outputs.mode == 'workflow'
+        with:
+          name: github-pages
+          path: ${{ runner.temp }}/artifact.tar
+          retention-days: 1
+          if-no-files-found: error
+
+  deploy:
+    needs: build
+    if: needs.build.outputs.mode == 'workflow'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deployment

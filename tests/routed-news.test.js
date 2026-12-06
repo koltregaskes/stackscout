@@ -17,7 +17,7 @@ const routedFeed = {
   article_count: 2,
   articles: [
     {
-      title: 'Older update',
+      title: 'Older SDK release',
       url: 'https://github.com/example/tool/releases/tag/v1.0.0',
       source: 'GitHub Releases Â· Example Tool',
       tags: ['developer_tool'],
@@ -26,7 +26,7 @@ const routedFeed = {
       summary: '<p>A useful <strong>release</strong>.</p>',
     },
     {
-      title: 'Newest update',
+      title: 'Newest API update',
       url: 'https://example.com/newest',
       source: 'Example',
       tags: ['api_update'],
@@ -55,7 +55,7 @@ test('routed feed compiles public-safe updates with exact provenance', () => {
   assert.equal(compiled.provenance.generatedAt, '2026-07-25T17:47:29.137Z')
   assert.equal(compiled.provenance.newestItemAt, '2026-07-25T01:56:18.000Z')
   assert.equal(compiled.provenance.consumedItems, 2)
-  assert.equal(compiled.updates[0].title, 'Newest update')
+  assert.equal(compiled.updates[0].title, 'Newest API update')
   assert.equal(compiled.updates[0].summary, 'Fresh public detail.')
   assert.equal(compiled.updates[1].sourceLabel, 'GitHub Releases · Example Tool')
   assert.equal(compiled.updates[1].projectName, 'Example Tool')
@@ -134,7 +134,7 @@ test('routed updates lead the wire and deduplicate static source URLs', () => {
     compiled.updates,
   )
 
-  assert.equal(merged[0].title, 'Newest update')
+  assert.equal(merged[0].title, 'Newest API update')
   assert.equal(merged.filter((item) => item.sourceUrl === routedFeed.articles[0].url).length, 1)
   assert.equal(merged.at(-1).title, 'Static unique')
 })
@@ -145,13 +145,13 @@ test('same-day routed updates retain timestamps for newest-first sorting', () =>
     articles: [
       {
         ...routedFeed.articles[0],
-        title: 'Older same-day update',
+        title: 'Older SDK release',
         url: 'https://example.com/older-same-day',
         date: '2026-07-24T19:57:10.000Z',
       },
       {
         ...routedFeed.articles[1],
-        title: 'Newer same-day update',
+        title: 'Newer API update',
         url: 'https://example.com/newer-same-day',
         date: '2026-07-24T23:22:12.000Z',
       },
@@ -162,7 +162,7 @@ test('same-day routed updates retain timestamps for newest-first sorting', () =>
 
   assert.deepEqual(
     compiled.updates.map((item) => item.title),
-    ['Newer same-day update', 'Older same-day update'],
+    ['Newer API update', 'Older SDK release'],
   )
   assert.equal(compiled.updates[0].publishedAt, '2026-07-24')
   assert.equal(compiled.updates[0].publishedAtIso, '2026-07-24T23:22:12.000Z')
@@ -256,4 +256,34 @@ test('malformed entities remain text and escaped markup cannot break an attribut
   const rendered = escapeHtml(cleanPublicText('&lt;img src=x onerror=&quot;alert(1)&quot;&gt;'))
   assert.equal(rendered, '&lt;img src=x onerror=&quot;alert(1)&quot;&gt;')
   assert.ok(!rendered.includes('<img'))
+})
+
+test('the Wire drops off-topic aggregator stories and keeps the newest near-duplicate', () => {
+  const headlines = [
+    'MI6 chief wants AI crisis hotlines with China',
+    'AI agents went from company management to cocaine sales, @gaborhollbeck claims',
+    'Gemini API quota-tier upgrades skip the wait',
+    'Gemini API quota-tier upgrades skip the wait for developers',
+    'Example releases an MCP server',
+    'Example launches a command-line debugger',
+  ]
+  const articles = headlines.map((title, index) => ({
+    title, url: `https://example.com/${index}`, source: 'Digg AI',
+    date: `2026-07-25T0${index}:00:00Z`,
+    tags: ['api_update', 'mcp', 'product_launch'],
+  }))
+  const compiled = compileRoutedNewsFeed({ ...routedFeed, article_count: articles.length, articles }, { now })
+  assert.deepEqual(compiled.updates.map(({ title, kind }) => [title, kind]), [
+    [headlines[5], 'tool launch'],
+    [headlines[4], 'MCP update'],
+    [headlines[3], 'API update'],
+  ])
+  assert.equal(compiled.provenance.consumedItems, 3)
+})
+
+test('an open-source software driver benchmark is a tool story without a release claim', () => {
+  const title = 'Open-Source Rust Driver Beats Nvidia Official Driver in 1080 Ti Token Generation'
+  const articles = [{ ...routedFeed.articles[0], title, url: 'https://example.com/rust-driver' }]
+  const compiled = compileRoutedNewsFeed({ ...routedFeed, article_count: 1, articles }, { now })
+  assert.equal(compiled.updates[0]?.kind, 'open-source tool')
 })

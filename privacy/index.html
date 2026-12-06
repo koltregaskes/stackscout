@@ -48,7 +48,7 @@
         <p class="eyebrow">About your data</p>
         <h1>Privacy notice</h1>
         <p class="hero__lede">Stack Scout is run by Kol Tregaskes. This notice describes the static site's current code and its external connections.</p>
-        <p>Last updated: <time datetime="2026-11-15">15 November 2026</time>.</p>
+        <p>Last updated: <time datetime="2026-12-06">6 December 2026</time>.</p>
         <p>For privacy questions or rights requests, use the existing contact route: <a href="mailto:contact@elusionworks.com">contact@elusionworks.com</a>.</p>
       </div>
     </section>
@@ -61,8 +61,8 @@
         </article>
         <article class="detail-panel">
           <h2>Fonts and other connections</h2>
-          <p>Pages load Archivo, Public Sans and Martian Mono through Google Fonts. Loading a page connects to fonts.googleapis.com for styles and fonts.gstatic.com for font files. Google can receive your IP address, browser information and request metadata. The page sets a strict-origin-when-cross-origin referrer policy. Google Fonts is an external request even though this site has no analytics.</p>
-          <p>See <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's privacy policy</a> for its handling and any international transfers. Its current retention periods have not been verified here. No other third-party script, image, video, embedded widget or analytics host is loaded by the current built pages. The host lists below distinguish font requests from links and metadata.</p>
+          <p>Pages load Archivo, Public Sans and Martian Mono through Google Fonts. Loading a page connects to fonts.googleapis.com for styles and fonts.gstatic.com for font files. Google can receive your IP address, browser information and request metadata. The page sets a strict-origin-when-cross-origin referrer policy.</p>
+          <p>See <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's privacy policy</a> for its handling and any international transfers. Its current retention periods have not been verified here. The host lists below describe which requests the site can make.</p>
         </article>
         <article class="detail-panel">
           <h2>Service worker and browser storage</h2>
@@ -72,7 +72,8 @@
         </article>
         <article class="detail-panel">
           <h2>Analytics, contact and outbound links</h2>
-          <p>No analytics collector or analytics script is implemented in the code today. Planned cookieless analytics work, tracked as #1498 and #367, is not active. This notice must be reviewed before analytics is enabled. No profiling or automated decisions are implemented by the site.</p>
+          <p>When enabled, GoatCounter counts visits by page. The counter request carries the page path and omits the query string, referrer and cookies. GoatCounter receives the IP address and browser information needed to handle the request. The site skips the counter when your browser sends Global Privacy Control or Do Not Track.</p>
+          <p>Analytics is off by default and requires the site owner to configure the deployment. The count helps the operator understand which pages are used.</p>
           <p>Choosing an external link sends you to another operator, whose privacy terms apply. External links use noreferrer where marked in the code; your browser may still send the destination its usual connection information. A mailto link opens your mail application. If you send an email, your address and message are processed to answer it. Do not include sensitive information unnecessarily.</p>
           <p>The site has no contact form or account database. This repository does not establish the retention period for correspondence in the operator's mailbox. Ask through the contact route for details. Hosting and mail providers may process data outside the UK under their own arrangements.</p>
         </article>
@@ -87,6 +88,8 @@
           <h2>Hosts used by this version</h2>
           <p>Hosting: koltregaskes.github.io. Automatic third-party font requests:</p>
           <ul class="text-list"><li><code data-privacy-host="fonts.googleapis.com" data-privacy-role="load">fonts.googleapis.com</code></li><li><code data-privacy-host="fonts.gstatic.com" data-privacy-role="load">fonts.gstatic.com</code></li></ul>
+          <p>Analytics endpoint when enabled:</p>
+          <ul class="text-list"><li><code data-privacy-host="stackscout.goatcounter.com" data-privacy-role="load">stackscout.goatcounter.com</code></li></ul>
           <p>Outbound links, including provider policies and the complaints route. These hosts are contacted when you follow a link, not installed as trackers:</p>
           <ul class="text-list"><li><code data-privacy-host="blog.n8n.io" data-privacy-role="navigation">blog.n8n.io</code></li><li><code data-privacy-host="cli.github.com" data-privacy-role="navigation">cli.github.com</code></li><li><code data-privacy-host="developers.cloudflare.com" data-privacy-role="navigation">developers.cloudflare.com</code></li><li><code data-privacy-host="developers.openai.com" data-privacy-role="navigation">developers.openai.com</code></li><li><code data-privacy-host="docs.anthropic.com" data-privacy-role="navigation">docs.anthropic.com</code></li><li><code data-privacy-host="docs.github.com" data-privacy-role="navigation">docs.github.com</code></li><li><code data-privacy-host="docs.n8n.io" data-privacy-role="navigation">docs.n8n.io</code></li><li><code data-privacy-host="elusionworks.com" data-privacy-role="navigation">elusionworks.com</code></li><li><code data-privacy-host="github.com" data-privacy-role="navigation">github.com</code></li><li><code data-privacy-host="help.make.com" data-privacy-role="navigation">help.make.com</code></li><li><code data-privacy-host="huggingface.co" data-privacy-role="navigation">huggingface.co</code></li><li><code data-privacy-host="ico.org.uk" data-privacy-role="navigation">ico.org.uk</code></li><li><code data-privacy-host="koltregaskes.com" data-privacy-role="navigation">koltregaskes.com</code></li><li><code data-privacy-host="n8n.io" data-privacy-role="navigation">n8n.io</code></li><li><code data-privacy-host="openai.com" data-privacy-role="navigation">openai.com</code></li><li><code data-privacy-host="platform.openai.com" data-privacy-role="navigation">platform.openai.com</code></li><li><code data-privacy-host="playwright.dev" data-privacy-role="navigation">playwright.dev</code></li><li><code data-privacy-host="policies.google.com" data-privacy-role="navigation">policies.google.com</code></li><li><code data-privacy-host="techcrunch.com" data-privacy-role="navigation">techcrunch.com</code></li><li><code data-privacy-host="theairesourcehub.com" data-privacy-role="navigation">theairesourcehub.com</code></li><li><code data-privacy-host="www.anthropic.com" data-privacy-role="navigation">www.anthropic.com</code></li><li><code data-privacy-host="www.digg.com" data-privacy-role="navigation">www.digg.com</code></li><li><code data-privacy-host="www.make.com" data-privacy-role="navigation">www.make.com</code></li><li><code data-privacy-host="www.perplexity.ai" data-privacy-role="navigation">www.perplexity.ai</code></li></ul>
           <p>Metadata vocabulary and SVG namespace identifiers. Their presence does not itself make a browser request:</p>
@@ -134,12 +137,13 @@
           <a href="https://theairesourcehub.com/" target="_blank" rel="noopener noreferrer">AI Resource Hub</a>
           <a href="https://elusionworks.com/" target="_blank" rel="noopener noreferrer">Elusion Works</a>
         </nav>
-        <div class="site-footer__links">
-          <span>Contact</span>
+        <nav class="site-footer__links" aria-label="About and contact">
+          <span>Stack Scout</span>
+          <a href="../about/">About</a>
+          <a href="../contact/">Contact</a>
           <a href="https://koltregaskes.com/" target="_blank" rel="noopener noreferrer">Kol Tregaskes</a>
           <a href="https://github.com/koltregaskes/stackscout" target="_blank" rel="noopener noreferrer">GitHub</a>
-          <a href="mailto:contact@elusionworks.com">contact@elusionworks.com</a>
-        </div>
+          </nav>
       </div>
       <div class="site-footer__estate" aria-label="Elusion Works umbrella">
         <div>

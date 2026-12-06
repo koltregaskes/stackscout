@@ -1,6 +1,6 @@
 const fs = require('fs')
 const path = require('path')
-const { escapeHtml } = require('./routed-news')
+const { compileRoutedNewsFeed, escapeHtml } = require('./routed-news')
 const { serviceWorkerCacheName } = require('./service-worker-cache')
 
 const ROOT_DIR = path.resolve(__dirname, '..')
@@ -12,6 +12,8 @@ const PUBLIC_ENTRIES = [
   'data',
   'method',
   'privacy',
+  'about',
+  'contact',
   'radar',
   'tools',
   'updates',
@@ -41,6 +43,8 @@ const REQUIRED_PUBLIC_FILES = [
   'data/radar-manifest.json',
   'method/index.html',
   'privacy/index.html',
+  'about/index.html',
+  'contact/index.html',
   'radar/index.html',
   'updates/index.html',
   'app.js',
@@ -212,9 +216,7 @@ function assertRoutedSourceProof() {
   const provenance = JSON.parse(readText('data/source-provenance.json'))
   const updatesManifest = JSON.parse(readText('data/updates-manifest.json'))
   const updatesHtml = readText('updates/index.html')
-  const newestItem = [...feed.articles].sort(
-    (left, right) => new Date(right.date).getTime() - new Date(left.date).getTime(),
-  )[0]
+  const compiled = compileRoutedNewsFeed(feed, { now: feed.generated })
   const expectedGeneratedDate = new Date(feed.generated).toISOString().slice(0, 10)
 
   if (provenance.news?.consumerPath !== 'data/news-feed-latest.json') {
@@ -223,7 +225,7 @@ function assertRoutedSourceProof() {
   if (provenance.news?.generatedAt !== new Date(feed.generated).toISOString()) {
     throw new Error('Source provenance generated timestamp does not match the routed feed.')
   }
-  if (provenance.news?.itemCount !== feed.articles.length || provenance.news?.consumedItems !== feed.articles.length) {
+  if (provenance.news?.itemCount !== feed.articles.length || provenance.news?.consumedItems !== compiled.updates.length) {
     throw new Error('Source provenance item counts do not match the routed feed.')
   }
   if (updatesManifest.generatedAt !== expectedGeneratedDate) {
@@ -232,12 +234,12 @@ function assertRoutedSourceProof() {
   if (updatesManifest.sourceProvenance?.news?.consumerPath !== provenance.news.consumerPath) {
     throw new Error('Updates manifest is missing the routed-feed consumer proof.')
   }
-  if (newestItem) {
-    if (!updatesManifest.items.some((item) => item.sourceUrl === newestItem.url)) {
-      throw new Error('Updates manifest does not contain the newest routed-feed item.')
+  for (const item of compiled.updates) {
+    if (!updatesManifest.items.some((update) => update.sourceUrl === item.sourceUrl)) {
+      throw new Error('Updates manifest is missing a selected routed-feed item.')
     }
-    if (!updatesHtml.includes(`href="${escapeHtml(newestItem.url)}"`)) {
-      throw new Error('Rendered updates page does not contain the newest routed-feed source URL.')
+    if (!updatesHtml.includes(`href="${escapeHtml(item.sourceUrl)}"`)) {
+      throw new Error('Rendered updates page is missing a selected routed-feed source URL.')
     }
   }
 

@@ -39,6 +39,18 @@
       "href": "collections/"
     },
     {
+      "key": "about",
+      "title": "About",
+      "summary": "Who runs Stack Scout and what the catalogue covers.",
+      "href": "about/"
+    },
+    {
+      "key": "contact",
+      "title": "Contact",
+      "summary": "Send a correction, suggest a builder tool, or ask a question.",
+      "href": "contact/"
+    },
+    {
       "key": "privacy",
       "title": "Privacy notice",
       "summary": "How Stack Scout handles hosting requests, fonts, local storage and privacy rights.",
