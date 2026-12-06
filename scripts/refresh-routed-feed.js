@@ -11,6 +11,7 @@
  */
 const fs = require('fs')
 const path = require('path')
+const { tagEntries, uniqueArticles } = require('./article-relevance')
 const { decodeHtmlEntities } = require('./routed-news')
 const { makeCoverage, validateCoverage } = require('./source-coverage')
 const { reportSourceStatus } = require('./report-source-status')
@@ -112,7 +113,9 @@ function parseRss(xml, source) {
     const summary = cleanText(
       readTag(block, 'description') || readTag(block, 'summary') || readTag(block, 'content'),
     )
-    if (title && /^https?:\/\//i.test(url)) entries.push({ title, url, date, summary })
+    const metadata = [...block.matchAll(/<category\b[^>]*>([\s\S]*?)<\/category>/gi)].map(match => cleanText(match[1]))
+    for (const match of block.matchAll(/<category\b[^>]*\bterm=["']([^"']+)["']/gi)) metadata.push(cleanText(match[1]))
+    if (title && /^https?:\/\//i.test(url)) entries.push({ title, url, date, summary, metadata })
   }
   return capEntries(entries, source.maxItems)
 }
@@ -387,6 +390,7 @@ function parseHuggingNews(body, source) {
     url: story?.url || (story?.slug ? `https://huggingnews.com/ai/${story.slug}` : ''),
     date: parseTimestamp(story?.publishedAt || story?.date || ''),
     summary: cleanText(story?.summary || story?.description || ''),
+    metadata: Array.isArray(story?.tags) ? story.tags.filter(tag => typeof tag === 'string') : [],
   })).filter((entry) => entry.title && /^https?:\/\//i.test(entry.url))
   return capEntries(entries, source.maxItems)
 }
@@ -444,27 +448,8 @@ function applySiteFilter(items, siteFilter, now) {
     })
   }
   matched.sort((left, right) => right.date.localeCompare(left.date) || left.url.localeCompare(right.url))
-  // Deduplicate after ordering so an older source cannot hide a newer update.
-  const seen = new Set()
-  const unique = matched.filter((item) => {
-    if (seen.has(item.url)) return false
-    seen.add(item.url)
-    return true
-  })
+  const unique = uniqueArticles(matched)
   return unique.slice(0, Number.isFinite(maxArticles) && maxArticles > 0 ? maxArticles : unique.length)
-}
-
-function tagEntries(entries, source, importance) {
-  return entries.map((entry) => ({
-    title: entry.title,
-    url: entry.url,
-    source: source.name,
-    tags: [...(source.tags || [])],
-    importance,
-    date: entry.date,
-    summary: (entry.summary || entry.title).slice(0, 700),
-    category: source.categories?.[0] || source.section || '',
-  }))
 }
 
 async function fetchText(url, fetchImpl, retries) {
@@ -562,7 +547,7 @@ async function refreshRoutedFeed({
       : configuredSource
     try {
       const entries = await fetchSource(source, fetchImpl, retries, now)
-      tagged.push(...tagEntries(entries, source, Number(siteFilter.min_importance_score ?? 0)))
+      tagged.push(...tagEntries(entries, source))
       outcomes.push({ id: source.id, name: source.name || source.id, required: source.required === true, outcome: 'success' })
       console.log(entries.length
         ? `${source.id}: fetched ${entries.length} dated entries`

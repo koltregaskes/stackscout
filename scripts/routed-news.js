@@ -1,5 +1,6 @@
 const crypto = require('crypto')
 const { isDate } = require('node:util').types
+const { classifyArticle, uniqueArticles } = require('./article-relevance')
 const { validateCoverage } = require('./source-coverage')
 
 const ROUTED_NEWS_PUBLIC_PATH = 'data/news-feed-latest.json'
@@ -95,12 +96,12 @@ function projectName(article) {
   }
 }
 
-function updateKind(article) {
-  const tags = new Set([...(article.tags || []), ...(article.matching_tags || [])])
+function updateKind(article, tags) {
+  if (tags.includes('api_update')) return 'API update'
+  if (tags.includes('mcp')) return 'MCP update'
+  if (tags.includes('open_source') && !tags.includes('product_launch')) return 'open-source tool'
   if (/\/releases?\//i.test(article.url)) return 'release'
-  if (tags.has('product_launch')) return 'launch'
-  if (tags.has('api_update')) return 'api update'
-  if (tags.has('mcp')) return 'mcp update'
+  if (/\b(?:launch(?:es|ed)?|introduc(?:es|ed)|unveil(?:s|ed)?)\b/i.test(article.title)) return 'tool launch'
   return 'tool update'
 }
 
@@ -215,38 +216,31 @@ function compileRoutedNewsFeed(feed, options = {}) {
   const provenance = assertRoutedNewsFeed(feed, options)
   const coverage = feed.acquisition === undefined ? null : validateCoverage(feed.acquisition)
   if (coverage?.status === 'failed') throw new Error('Source coverage is too low to publish this feed.')
-  const updates = feed.articles
-    .map((article) => {
-      const publishedAtIso = parseDate(article.date, 'article date').toISOString()
-      const publishedAt = publishedAtIso.slice(0, 10)
-      const sourceLabel = cleanPublicText(article.source) || projectName(article)
-      const sourceProject = projectName(article)
-      const rawTitle = cleanPublicText(article.title)
-      const title = /^v?\d+(?:[.-]\d+)*/i.test(rawTitle)
-        ? `${sourceProject} ${rawTitle}`
-        : rawTitle
-      const summary = truncate(cleanPublicText(article.summary || article.title))
-
-      return {
-        id: stableId(article, publishedAtIso),
-        toolSlug: null,
-        kind: updateKind(article),
-        title,
-        summary: summary || `Routed public update from ${sourceProject}.`,
-        publishedAt,
-        publishedAtIso,
-        sourceLabel,
-        sourceUrl: article.url,
-        projectName: sourceProject,
-        externalSignal: true,
-      }
-    })
-    .filter((item) => item.title && item.summary)
-    .sort(compareUpdatesNewestFirst)
-
-  if (updates.length === 0 && feed.articles.length > 0) {
-    throw new Error('Stack Scout routed news feed produced no public-safe updates.')
-  }
+  const articles = uniqueArticles(feed.articles.map((article) => ({
+    ...article,
+    title: cleanPublicText(article.title),
+    summary: cleanPublicText(article.summary || article.title),
+  })).filter((article) => {
+    article.editorialTags = classifyArticle(article).tags
+    return article.editorialTags.length > 0 && !article.editorialTags.some(tag => tag === 'crypto' || tag === 'research_paper')
+  }).sort((left, right) => new Date(right.date) - new Date(left.date)))
+  const updates = articles.map((article) => {
+    const publishedAtIso = parseDate(article.date, 'article date').toISOString()
+    const sourceProject = projectName(article)
+    return {
+      id: stableId(article, publishedAtIso),
+      toolSlug: null,
+      kind: updateKind(article, article.editorialTags),
+      title: article.title,
+      summary: truncate(article.summary || article.title),
+      publishedAt: publishedAtIso.slice(0, 10),
+      publishedAtIso,
+      sourceLabel: cleanPublicText(article.source) || sourceProject,
+      sourceUrl: article.url,
+      projectName: sourceProject,
+      externalSignal: true,
+    }
+  })
 
   return {
     updates,

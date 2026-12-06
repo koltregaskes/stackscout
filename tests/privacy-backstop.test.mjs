@@ -20,7 +20,7 @@ async function fixture(file,source,base='https://site.invalid/',allowedHosts=['f
     await fs.writeFile(path.join(dir,'privacy/index.html'),allowedHosts.map(host=>`<code data-privacy-role="load" data-privacy-host="${host}">${host}</code>`).join('')+footer);
     await fs.mkdir(path.dirname(path.join(dir,file)),{recursive:true});
     await fs.writeFile(path.join(dir,file),source);
-    return dir;
+    return fs.realpath(dir);
 }
 function cli(dir,script=checker) {return spawnSync(process.execPath,[script,dir],{encoding:'utf8',timeout:20000});}
 function assertRedacted(result) {assert.doesNotMatch(result.stdout+result.stderr,/https?:|\/\/|sample-reader|example-only|@/i);}

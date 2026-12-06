@@ -12,6 +12,8 @@ const GENERATED_OUTPUT_PATHS = [
   'radar',
   'method',
   'privacy',
+  'about',
+  'contact',
   'index.html',
   'sitemap.xml',
   'rss.xml',

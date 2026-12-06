@@ -21,6 +21,8 @@ const STATIC_PAGES = [
   ['updates', 'Wire', 'Recent public activity, releases, direction changes, and noteworthy platform moves.', 'updates/index.html'],
   ['radar', 'Radar', 'The worth-watching layer for tools and systems that are not yet full recommendations.', 'radar/index.html'],
   ['collections', 'Collections', 'Curated use-case groupings that make the catalog easier to navigate.', 'collections/index.html'],
+  ['about', 'About', 'Who runs Stack Scout and what the catalogue covers.', 'about/index.html'],
+  ['contact', 'Contact', 'Send a correction, suggest a builder tool, or ask a question.', 'contact/index.html'],
   ['privacy', 'Privacy notice', 'How Stack Scout handles hosting requests, fonts, local storage and privacy rights.', 'privacy/index.html'],
   ['method', 'Sources & method', 'Public badge definitions, freshness rules, and editorial guardrails.', 'method/index.html'],
 ].map(([key, title, summary, outputPath]) => ({ key, title, summary, outputPath }))
@@ -129,12 +131,12 @@ function categoryLabel(slug) {
 }
 
 function formatDate(value) {
-  const date = new Date(`${value}T00:00:00Z`)
+  const date = new Date(value)
   return date.toLocaleDateString('en-GB', {
     day: 'numeric',
     month: 'short',
     year: 'numeric',
-    timeZone: 'UTC',
+    timeZone: 'Europe/London',
   })
 }
 
@@ -304,7 +306,7 @@ function buildUpdatesManifest(updates, toolIndex, sourceProvenance) {
     title: 'Stack Scout // Updates',
     generatedAt: GENERATED_AT,
     updatedAt: GENERATED_AT,
-    summary: 'Public-safe activity stream seeded from official or first-party sources.',
+    summary: 'Builder-tool updates with dates and links to their sources.',
     sourceProvenance,
     items: updates.map((item) => ({
       ...item,
@@ -450,7 +452,7 @@ function renderToolCard(tool, outputPath, compact = false, headingLevel = 3) {
       <div class="scout-card__meta">
         <span>${escapeHtml(tool.publisher)}</span>
         <span>${escapeHtml(tool.maturity)}</span>
-        <span>${escapeHtml(formatDate(tool.lastUpdatedAt))}</span>
+        <span>Tracked change <time datetime="${escapeHtml(tool.lastUpdatedAt)}">${escapeHtml(formatDate(tool.lastUpdatedAt))}</time></span>
       </div>
       <div class="scout-card__actions">
         <a class="button button--primary" href="${outputHref(outputPath, `tools/${tool.slug}/index.html`)}">Open dossier</a>
@@ -463,7 +465,7 @@ function renderToolCard(tool, outputPath, compact = false, headingLevel = 3) {
 function renderUpdateCard(update, tool, outputPath, compact = false, headingLevel = 3) {
   const label = tool
     ? `${tool.toolType} / ${tool.name}`
-    : `Routed signal / ${update.projectName || update.sourceLabel}`
+    : update.sourceLabel
 
   return `
     <article class="activity-card${compact ? ' activity-card--compact' : ''}">
@@ -476,13 +478,13 @@ function renderUpdateCard(update, tool, outputPath, compact = false, headingLeve
           <span class="pill pill--ink">${escapeHtml(titleCaseFromSlug(update.kind || 'update'))}</span>
           ${tool
             ? `<span class="pill pill--${badgeTone(tool.badge)}">${escapeHtml(tool.badge)}</span>`
-            : '<span class="pill pill--blue">Routed feed</span>'}
+            : ''}
         </div>
       </div>
       <p class="summary">${escapeHtml(update.summary)}</p>
       <div class="activity-card__meta">
-        <span>${escapeHtml(formatDate(update.publishedAt))}</span>
-        <span>${escapeHtml(update.sourceLabel)}</span>
+        <time datetime="${escapeHtml(update.publishedAtIso || update.publishedAt)}">${escapeHtml(formatDate(update.publishedAtIso || update.publishedAt))}</time>
+        ${tool ? `<span>${escapeHtml(update.sourceLabel)}</span>` : ''}
       </div>
       <div class="scout-card__actions">
         ${tool
@@ -561,7 +563,7 @@ function renderRadarCard(item, headingLevel = 3) {
 }
 
 function renderNav(currentKey, outputPath) {
-  return STATIC_PAGES.map((page) => {
+  return STATIC_PAGES.filter(page => !['about', 'contact'].includes(page.key)).map((page) => {
     const active = currentKey === page.key ? ' aria-current="page"' : ''
     return `<a href="${outputHref(outputPath, page.outputPath)}"${active}>${escapeHtml(page.title)}</a>`
   }).join('')
@@ -647,12 +649,13 @@ function renderDocument({ title, description, currentKey, outputPath, content })
           <a href="https://theairesourcehub.com/" target="_blank" rel="noopener noreferrer">AI Resource Hub</a>
           <a href="https://elusionworks.com/" target="_blank" rel="noopener noreferrer">Elusion Works</a>
         </nav>
-        <div class="site-footer__links">
-          <span>Contact</span>
+        <nav class="site-footer__links" aria-label="About and contact">
+          <span>Stack Scout</span>
+          <a href="${outputHref(outputPath, 'about/index.html')}">About</a>
+          <a href="${outputHref(outputPath, 'contact/index.html')}">Contact</a>
           <a href="https://koltregaskes.com/" target="_blank" rel="noopener noreferrer">Kol Tregaskes</a>
           <a href="https://github.com/koltregaskes/stackscout" target="_blank" rel="noopener noreferrer">GitHub</a>
-          <a href="mailto:${escapeHtml(siteConfig.contactEmail)}">${escapeHtml(siteConfig.contactEmail)}</a>
-        </div>
+          </nav>
       </div>
       <div class="site-footer__estate" aria-label="Elusion Works umbrella">
         <div>
@@ -716,7 +719,7 @@ function renderHome(site, tools, updates, categories, collections, outputPath) {
             <p class="summary">${escapeHtml(spotlightUpdate?.summary || site.brand.description)}</p>
             <div class="hero-panel__meta">
               <span>${escapeHtml(spotlightTool?.name || 'Stack Scout')}</span>
-              <span>${escapeHtml(spotlightUpdate ? formatDate(spotlightUpdate.publishedAt) : formatDate(GENERATED_AT))}</span>
+              <span>${escapeHtml(spotlightUpdate ? formatDate(spotlightUpdate.publishedAtIso || spotlightUpdate.publishedAt) : formatDate(GENERATED_AT))}</span>
               <span>${escapeHtml(spotlightUpdate?.sourceLabel || 'Stack Scout')}</span>
             </div>
             <div class="hero__actions">${spotlightTool ? `
@@ -724,32 +727,32 @@ function renderHome(site, tools, updates, categories, collections, outputPath) {
               ${spotlightUpdate ? `<a class="button button--ghost" href="${escapeHtml(spotlightUpdate.sourceUrl)}" target="_blank" rel="noopener noreferrer">Read source</a>` : ''}
             </div>
           </article>
-          <article class="hero-panel hero-panel--metrics">
-            <p class="label">At a glance</p>
-            <div class="hero-stat-grid">
-              <div class="hero-stat-tile">
-                <span>Tracked</span>
-                <strong>${tools.length}</strong>
-                <p>${tools.filter((tool) => tool.scope === 'ecosystem').length} ecosystem tools</p>
-              </div>
-              <div class="hero-stat-tile">
-                <span>Recommended</span>
-                <strong>${recommendedCount}</strong>
-                <p>Current strongest public picks</p>
-              </div>
-              <div class="hero-stat-tile">
-                <span>MCPs</span>
-                <strong>${mcpCount}</strong>
-                <p>Agent-ready protocol surfaces</p>
-              </div>
-              <div class="hero-stat-tile">
-                <span>Lab</span>
-                <strong>${labCount}</strong>
-                <p>Clearly labelled in-house tools</p>
-              </div>
-            </div>
-          </article>
         </div>
+        <article class="hero-panel hero-panel--metrics">
+          <p class="label">At a glance</p>
+          <div class="hero-stat-grid">
+            <div class="hero-stat-tile">
+              <span>Tracked</span>
+              <strong>${tools.length}</strong>
+              <p>${tools.filter((tool) => tool.scope === 'ecosystem').length} ecosystem tools</p>
+            </div>
+            <div class="hero-stat-tile">
+              <span>Recommended</span>
+              <strong>${recommendedCount}</strong>
+              <p>Current strongest public picks</p>
+            </div>
+            <div class="hero-stat-tile">
+              <span>MCPs</span>
+              <strong>${mcpCount}</strong>
+              <p>Agent-ready protocol surfaces</p>
+            </div>
+            <div class="hero-stat-tile">
+              <span>Lab</span>
+              <strong>${labCount}</strong>
+              <p>Clearly labelled in-house tools</p>
+            </div>
+          </div>
+        </article>
       </section>
 
       <section class="signal-strip" data-reveal>
@@ -759,7 +762,7 @@ function renderHome(site, tools, updates, categories, collections, outputPath) {
       <section class="section-block" data-reveal>
         <div class="section-head">
           <div>
-            <p class="eyebrow">Featured tools this week</p>
+            <p class="eyebrow">Featured tools</p>
             <h2>The current front line.</h2>
           </div>
           <p class="section-copy">A rotating set of ecosystem tools that feel especially relevant right now.</p>
@@ -825,10 +828,10 @@ function renderHome(site, tools, updates, categories, collections, outputPath) {
       <section class="section-block" data-reveal>
         <div class="section-head">
           <div>
-            <p class="eyebrow">Streaming activity</p>
+            <p class="eyebrow">Dated activity</p>
             <h2>What moved recently.</h2>
           </div>
-          <p class="section-copy">A lighter public activity stream sourced from official changelogs, release notes, blogs, and first-party repos.</p>
+          <p class="section-copy">Recent builder-tool changes from release notes, project blogs and news sources.</p>
         </div>
         <div class="newsroom-grid">
           <div class="activity-grid">
@@ -847,7 +850,7 @@ function renderHome(site, tools, updates, categories, collections, outputPath) {
                         ? outputHref(outputPath, `tools/${update.toolSlug}/index.html`)
                         : escapeHtml(update.sourceUrl)}"${update.toolSlug ? '' : ' target="_blank" rel="noopener noreferrer"'}>
                         <span>${escapeHtml(update.title)}</span>
-                        <strong>${escapeHtml(formatDate(update.publishedAt))}</strong>
+                        <strong>${escapeHtml(formatDate(update.publishedAtIso || update.publishedAt))}</strong>
                       </a>
                     `.replace(/[ \t]+$/gm, ''),
                   )
@@ -1052,8 +1055,9 @@ function renderToolDetail(tool, relatedTools, toolUpdates, outputPath) {
           </article>
           <article class="hero-panel">
             <span class="label">Latest tracked change</span>
-            <strong>${escapeHtml(formatDate(tool.lastUpdatedAt))}</strong>
+            <strong><time datetime="${escapeHtml(tool.lastUpdatedAt)}">${escapeHtml(formatDate(tool.lastUpdatedAt))}</time></strong>
             <p>${escapeHtml(tool.latestTrackedChange)}</p>
+            <p>Last verified: not recorded.</p>
           </article>
         </div>
       </section>
@@ -1191,7 +1195,7 @@ function renderUpdates(updates, toolIndex, outputPath) {
         <div class="hero__copy" data-reveal>
           <p class="eyebrow">Updates</p>
           <h1>Follow movement, not noise.</h1>
-          <p class="hero__lede">Every item here comes from an official or first-party source, with dates visible and no fake "live" claims.</p>
+          <p class="hero__lede">Releases and changes to builder tools, APIs, MCPs, CLIs and services, with dates and links to their sources.</p>
         </div>
       </section>
       <section class="section-block" data-reveal>
@@ -1396,6 +1400,33 @@ function main() {
   writeFile('radar/index.html', renderRadar(site, 'radar/index.html'))
   writeFile('collections/index.html', renderCollections(collections, toolIndex, 'collections/index.html'))
   writeFile('method/index.html', renderMethod(site, 'method/index.html'))
+  writeFile('about/index.html', renderDocument({
+    title: 'Stack Scout // About', description: 'Who runs Stack Scout and what the catalogue covers.',
+    currentKey: 'about', outputPath: 'about/index.html',
+    content: `
+      <section class="hero hero--inner">
+        <div class="hero__copy">
+          <h1>About Stack Scout</h1>
+          <p class="hero__lede">Stack Scout is an independent guide to software for people who build and automate things. Kol Tregaskes runs it as part of Elusion Works.</p>
+          <p>The catalogue covers APIs, MCP servers, command-line tools, apps and web services. Dossiers document what each tool does and the evidence behind its listing. The Wire follows releases and changes worth checking.</p>
+          <p><a href="../method/">Read how tools and sources are selected</a>.</p>
+        </div>
+      </section>`,
+  }))
+  writeFile('contact/index.html', renderDocument({
+    title: 'Stack Scout // Contact', description: 'Send a correction, suggest a builder tool, or ask a question.',
+    currentKey: 'contact', outputPath: 'contact/index.html',
+    content: `
+      <section class="hero hero--inner">
+        <div class="hero__copy">
+          <h1>Contact Stack Scout</h1>
+          <p class="hero__lede">Email Kol to report an error, suggest a builder tool or ask about a listing.</p>
+          <p><a href="mailto:${escapeHtml(siteConfig.contactEmail)}">${escapeHtml(siteConfig.contactEmail)}</a></p>
+          <p>For corrections or suggestions, include the Stack Scout page and any release notes or documentation that support the change.</p>
+          <p>See the <a href="../privacy/">privacy notice</a> for questions about your data or to exercise your privacy rights.</p>
+        </div>
+      </section>`,
+  }))
   writeFile('privacy/index.html', renderDocument({ title: 'Stack Scout // Privacy notice', description: 'Privacy information for Stack Scout: hosting, fonts, browser storage, contact and your rights.', currentKey: 'privacy', outputPath: 'privacy/index.html', content: renderPrivacyContent(siteConfig.contactEmail, escapeHtml) }))
   writeFile('404.html', renderNotFound('404.html'))
 
@@ -1427,6 +1458,8 @@ function main() {
     'collections/',
     'method/',
     'privacy/',
+    'about/',
+    'contact/',
     ...categories.map((category) => `categories/${category.slug}/`),
     ...tools.map((tool) => `tools/${tool.slug}/`),
   ]

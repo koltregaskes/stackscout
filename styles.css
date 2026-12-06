@@ -1999,3 +1999,17 @@ select {
 /* Detail columns must shrink at 320px; long hosts, URLs and policy names wrap. */
 .detail-main, .detail-side { min-width: 0; }
 .detail-panel { min-width: 0; overflow-wrap: anywhere; }
+
+.hero--launch .hero-panel--metrics {
+  grid-column: 1 / -1;
+}
+
+@media (min-width: 861px) {
+  .hero--launch .hero-stat-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .hero--launch {
+    row-gap: 16px;
+  }
+}

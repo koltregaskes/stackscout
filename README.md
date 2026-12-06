@@ -293,3 +293,13 @@ publication timestamps by their UTC instant, and retains the newest accepted
 entry for each source URL. Missing scores remain unknown. The refresh adapter's
 importance values are configured routing thresholds, not independently measured
 quality scores or editorial rankings.
+
+### Optional GoatCounter analytics
+
+The tracked site is analytics-free by default. To enable counting, provision
+`stackscout.goatcounter.com`, set the public repository Actions variable
+`STACKSCOUT_GOATCOUNTER` to `1`, and select **GitHub Actions** under the
+repository's **Settings → Pages → Build and deployment → Source**. Run
+**Deploy Stack Scout to Pages** on `main`. Clear the variable and rerun the
+workflow to turn counting off. The existing branch-based Pages source continues
+to publish the analytics-free version.

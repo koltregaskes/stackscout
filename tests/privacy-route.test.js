@@ -9,7 +9,7 @@ test('generated privacy route has contact, dated notice and search/agent discove
   const privacy = read('privacy/index.html')
   assert.ok(privacy.includes(`mailto:${require('../site-config.json').contactEmail}`))
   for (const phrase of ['GitHub Pages', 'fonts.googleapis.com', 'fonts.gstatic.com', 'Cache Storage', 'localStorage',
-    'not active', 'ICO complaints route', '2026-11-15', 'a proposal']) assert.ok(privacy.includes(phrase), phrase)
+    'off by default', 'ICO complaints route', '2026-12-06', 'a proposal']) assert.ok(privacy.includes(phrase), phrase)
   const url = 'https://koltregaskes.github.io/stackscout/privacy/'
   assert.ok(privacy.includes(`<link rel="canonical" href="${url}">`))
   assert.ok(privacy.includes(`property="og:url" content="${url}"`))

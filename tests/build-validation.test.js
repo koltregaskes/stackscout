@@ -52,9 +52,9 @@ test('snapshot validation stays reproducible and design releases invalidate cach
   // Exercise ingestion -> manifest -> generated HTML with encoded active markup.
   feed.generated = '2026-11-15T12:00:00.000Z'
   const attack = '<img src=x onerror="alert(1)">'
-  feed.articles = [{ title: '&lt;img src=x onerror=&quot;alert(1)&quot;&gt; Release',
+  feed.articles = [{ title: '&lt;img src=x onerror=&quot;alert(1)&quot;&gt; SDK release',
     url: 'https://example.com/release?a=1&b=2', date: feed.generated,
-    source: 'Fixture', summary: '&lt;img src=x onerror=&quot;alert(1)&quot;&gt; Detail' }]
+    source: 'Fixture', summary: '&lt;img src=x onerror=&quot;alert(1)&quot;&gt; Detail. Vendor launches a new SDK.' }]
   feed.article_count = 1
   fs.writeFileSync(feedPath, JSON.stringify(feed))
   const safeBuild = run('--snapshot')

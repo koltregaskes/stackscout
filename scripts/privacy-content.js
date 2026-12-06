@@ -6,6 +6,7 @@ const LINK_HOSTS = [
   'platform.openai.com', 'playwright.dev', 'policies.google.com', 'techcrunch.com',
   'theairesourcehub.com', 'www.anthropic.com', 'www.digg.com', 'www.make.com', 'www.perplexity.ai',
 ]
+const ANALYTICS_HOST = 'stackscout.goatcounter.com'
 const METADATA_HOSTS = ['schema.org', 'www.w3.org']
 
 function renderPrivacyContent(contactEmail, escapeHtml) {
@@ -16,7 +17,7 @@ function renderPrivacyContent(contactEmail, escapeHtml) {
         <p class="eyebrow">About your data</p>
         <h1>Privacy notice</h1>
         <p class="hero__lede">Stack Scout is run by Kol Tregaskes. This notice describes the static site's current code and its external connections.</p>
-        <p>Last updated: <time datetime="2026-11-15">15 November 2026</time>.</p>
+        <p>Last updated: <time datetime="2026-12-06">6 December 2026</time>.</p>
         <p>For privacy questions or rights requests, use the existing contact route: <a href="mailto:${escapeHtml(contactEmail)}">${escapeHtml(contactEmail)}</a>.</p>
       </div>
     </section>
@@ -29,8 +30,8 @@ function renderPrivacyContent(contactEmail, escapeHtml) {
         </article>
         <article class="detail-panel">
           <h2>Fonts and other connections</h2>
-          <p>Pages load Archivo, Public Sans and Martian Mono through Google Fonts. Loading a page connects to fonts.googleapis.com for styles and fonts.gstatic.com for font files. Google can receive your IP address, browser information and request metadata. The page sets a strict-origin-when-cross-origin referrer policy. Google Fonts is an external request even though this site has no analytics.</p>
-          <p>See <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's privacy policy</a> for its handling and any international transfers. Its current retention periods have not been verified here. No other third-party script, image, video, embedded widget or analytics host is loaded by the current built pages. The host lists below distinguish font requests from links and metadata.</p>
+          <p>Pages load Archivo, Public Sans and Martian Mono through Google Fonts. Loading a page connects to fonts.googleapis.com for styles and fonts.gstatic.com for font files. Google can receive your IP address, browser information and request metadata. The page sets a strict-origin-when-cross-origin referrer policy.</p>
+          <p>See <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's privacy policy</a> for its handling and any international transfers. Its current retention periods have not been verified here. The host lists below describe which requests the site can make.</p>
         </article>
         <article class="detail-panel">
           <h2>Service worker and browser storage</h2>
@@ -40,7 +41,8 @@ function renderPrivacyContent(contactEmail, escapeHtml) {
         </article>
         <article class="detail-panel">
           <h2>Analytics, contact and outbound links</h2>
-          <p>No analytics collector or analytics script is implemented in the code today. Planned cookieless analytics work, tracked as #1498 and #367, is not active. This notice must be reviewed before analytics is enabled. No profiling or automated decisions are implemented by the site.</p>
+          <p>When enabled, GoatCounter counts visits by page. The counter request carries the page path and omits the query string, referrer and cookies. GoatCounter receives the IP address and browser information needed to handle the request. The site skips the counter when your browser sends Global Privacy Control or Do Not Track.</p>
+          <p>Analytics is off by default and requires the site owner to configure the deployment. The count helps the operator understand which pages are used.</p>
           <p>Choosing an external link sends you to another operator, whose privacy terms apply. External links use noreferrer where marked in the code; your browser may still send the destination its usual connection information. A mailto link opens your mail application. If you send an email, your address and message are processed to answer it. Do not include sensitive information unnecessarily.</p>
           <p>The site has no contact form or account database. This repository does not establish the retention period for correspondence in the operator's mailbox. Ask through the contact route for details. Hosting and mail providers may process data outside the UK under their own arrangements.</p>
         </article>
@@ -55,6 +57,8 @@ function renderPrivacyContent(contactEmail, escapeHtml) {
           <h2>Hosts used by this version</h2>
           <p>Hosting: koltregaskes.github.io. Automatic third-party font requests:</p>
           <ul class="text-list">${hosts(FONT_HOSTS, 'load')}</ul>
+          <p>Analytics endpoint when enabled:</p>
+          <ul class="text-list">${hosts([ANALYTICS_HOST], 'load')}</ul>
           <p>Outbound links, including provider policies and the complaints route. These hosts are contacted when you follow a link, not installed as trackers:</p>
           <ul class="text-list">${hosts(LINK_HOSTS, 'navigation')}</ul>
           <p>Metadata vocabulary and SVG namespace identifiers. Their presence does not itself make a browser request:</p>
