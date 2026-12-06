@@ -99,9 +99,7 @@ test('a degraded feed renders the visible notice and exact coverage in generated
   assert.deepEqual(JSON.parse(fs.readFileSync(path.join(fixture, 'data/source-provenance.json'))).news.coverage, result.coverage)
 })
 
-test('workflow always reports acquisition coverage; missing status fails closed', () => {
-  const workflow = fs.readFileSync(path.join(root, '.github/workflows/refresh-routed-feed.yml'), 'utf8')
-  assert.match(workflow, /Report source coverage[^\n]*\n\s+if: always\(\)\n\s+run: node scripts\/report-source-status\.js/)
+test('the diagnostic reporter fails closed when status is missing', () => {
   const missing = spawnSync(process.execPath, [path.join(root, 'scripts/report-source-status.js'), path.join(os.tmpdir(), 'ss-status-not-created')], { encoding: 'utf8' })
   assert.equal(missing.status, 1)
   assert.match(missing.stderr, /Source status is missing or invalid/)

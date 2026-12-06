@@ -454,6 +454,12 @@ h3 {
 .hero-panel--lead h2,
 .hero-panel--lead h3 {
   max-width: 14ch;
+  overflow-wrap: anywhere;
+}
+
+.hero-panel--lead .summary,
+.brief-link span {
+  overflow-wrap: anywhere;
 }
 
 .hero-panel__meta,

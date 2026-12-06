@@ -5,7 +5,7 @@ const sourceLinkOverrides = require('../content/stackscout/source-link-overrides
 const path = require('path')
 const { coverageMessage } = require('./source-coverage')
 const { serviceWorkerCacheName } = require('./service-worker-cache')
-const { compileRoutedNewsFeed, escapeHtml, mergeUpdates } = require('./routed-news')
+const { compileRoutedNewsFeed, escapeHtml, mergeUpdates, selectLeadUpdate } = require('./routed-news')
 
 const ROOT_DIR = path.resolve(__dirname, '..')
 const SOURCE_DIR = path.join(ROOT_DIR, 'content', 'stackscout')
@@ -666,8 +666,8 @@ function renderDocument({ title, description, currentKey, outputPath, content })
         <a href="https://elusionworks.com/" target="_blank" rel="noopener noreferrer">Visit Elusion Works -&gt;</a>
       </div>
       <div class="site-footer__meta">
-        <p><span class="live-dot" aria-hidden="true"></span><span id="utcClock">Live UTC</span></p>
-        <p>Updated ${escapeHtml(formatDate(GENERATED_AT))} from the Stack Scout shared source layer.</p>
+        <p><span class="live-dot" aria-hidden="true"></span><span id="londonClock">UK time</span></p>${['home', 'updates'].includes(currentKey) ? `
+        <p>Wire refreshed <time datetime="${escapeHtml(GENERATED_AT_ISO)}">${escapeHtml(formatDate(GENERATED_AT_ISO))}</time></p>` : ''}
       </div>
     </footer>
     <script src="${outputAssetHref(outputPath, 'pwa.js')}"></script>
@@ -681,8 +681,12 @@ function renderHome(site, tools, updates, categories, collections, outputPath) {
   const featuredTools = site.home.featureSlugs.map((slug) => tools.find((tool) => tool.slug === slug)).filter(Boolean)
   const labTools = tools.filter((tool) => tool.scope === 'lab')
   const latestUpdates = updates.slice(0, 6)
-  const spotlightUpdate = updates[0]
+  const spotlightUpdate = selectLeadUpdate(updates)
   const spotlightTool = spotlightUpdate ? tools.find((tool) => tool.slug === spotlightUpdate.toolSlug) : null
+  const spotlightTitle = spotlightUpdate?.kind === 'release' && spotlightUpdate.externalSignal
+    && !spotlightUpdate.title.toLowerCase().includes(spotlightUpdate.projectName.toLowerCase())
+    ? `${spotlightUpdate.projectName} · ${spotlightUpdate.title}`
+    : spotlightUpdate?.title || 'Builder tool updates'
   const toolIndex = new Map(tools.map((tool) => [tool.slug, tool]))
   const recommendedCount = tools.filter((tool) => tool.badge === 'Recommended').length
   const mcpCount = tools.filter((tool) => tool.category === 'mcps').length
@@ -714,17 +718,19 @@ function renderHome(site, tools, updates, categories, collections, outputPath) {
         </div>
         <div class="hero__rail" data-reveal>
           <article class="hero-panel hero-panel--lead">
-            <p class="label">Lead signal</p>
-            <h2>${escapeHtml(spotlightUpdate?.title || 'Fresh public movement')}</h2>
+            <p class="label">${spotlightUpdate ? 'Lead signal' : 'The Wire'}</p>
+            <h2>${escapeHtml(spotlightTitle)}</h2>
             <p class="summary">${escapeHtml(spotlightUpdate?.summary || site.brand.description)}</p>
-            <div class="hero-panel__meta">
-              <span>${escapeHtml(spotlightTool?.name || 'Stack Scout')}</span>
-              <span>${escapeHtml(spotlightUpdate ? formatDate(spotlightUpdate.publishedAtIso || spotlightUpdate.publishedAt) : formatDate(GENERATED_AT))}</span>
-              <span>${escapeHtml(spotlightUpdate?.sourceLabel || 'Stack Scout')}</span>
-            </div>
+            ${spotlightUpdate ? `<div class="hero-panel__meta">${spotlightTool ? `
+              <span>${escapeHtml(spotlightTool.name)}</span>` : ''}
+              <time datetime="${escapeHtml(spotlightUpdate.publishedAtIso || spotlightUpdate.publishedAt)}">${escapeHtml(formatDate(spotlightUpdate.publishedAtIso || spotlightUpdate.publishedAt))}</time>
+              <span>${escapeHtml(spotlightUpdate.sourceLabel)}</span>
+            </div>` : ''}
             <div class="hero__actions">${spotlightTool ? `
               <a class="button button--primary" href="${outputHref(outputPath, `tools/${spotlightTool.slug}/index.html`)}">Open dossier</a>` : ''}
-              ${spotlightUpdate ? `<a class="button button--ghost" href="${escapeHtml(spotlightUpdate.sourceUrl)}" target="_blank" rel="noopener noreferrer">Read source</a>` : ''}
+              ${spotlightUpdate
+                ? `<a class="button button--ghost" href="${escapeHtml(spotlightUpdate.sourceUrl)}" target="_blank" rel="noopener noreferrer">Read source</a>`
+                : `<a class="button button--ghost" href="${outputHref(outputPath, 'updates/index.html')}">Read the Wire</a>`}
             </div>
           </article>
         </div>
@@ -769,7 +775,7 @@ function renderHome(site, tools, updates, categories, collections, outputPath) {
         </div>
         <div class="home-split">
           <div class="card-grid card-grid--featured">${featuredTools.map((tool) => renderToolCard(tool, outputPath)).join('')}</div>
-          <aside class="brief-column">
+          <div class="brief-column">
             <article class="brief-panel">
               <p class="label">Quick starts</p>
               <h3>Open the catalog with intent.</h3>
@@ -808,7 +814,7 @@ function renderHome(site, tools, updates, categories, collections, outputPath) {
                   .join('')}
               </div>
             </article>
-          </aside>
+          </div>
         </div>
       </section>
 
@@ -837,7 +843,7 @@ function renderHome(site, tools, updates, categories, collections, outputPath) {
           <div class="activity-grid">
             ${latestUpdates.slice(0, 3).map((update) => renderUpdateCard(update, toolIndex.get(update.toolSlug), outputPath, true)).join('')}
           </div>
-          <aside class="brief-column">
+          <div class="brief-column">
             <article class="brief-panel">
               <p class="label">Signal stream</p>
               <h3>Fresh public movement.</h3>
@@ -857,7 +863,7 @@ function renderHome(site, tools, updates, categories, collections, outputPath) {
                   .join('')}
               </div>
             </article>
-          </aside>
+          </div>
         </div>
       </section>
 
@@ -929,7 +935,7 @@ function renderCatalog(tools, categories, outputPath) {
 
       <section class="section-block" data-reveal>
         <div class="catalog-layout">
-          <aside class="catalog-sidebar">
+          <div class="catalog-sidebar">
             <div class="catalog-panel">
               <p class="label">Find your lane</p>
               <div class="catalog-toolbar">
@@ -1004,7 +1010,7 @@ function renderCatalog(tools, categories, outputPath) {
                 </a>
               </div>
             </div>
-          </aside>
+          </div>
           <div class="catalog-main">
             <div class="catalog-results">
               <p id="catalogResultCount" aria-live="polite">${tools.length} entries</p>
@@ -1081,7 +1087,7 @@ function renderToolDetail(tool, relatedTools, toolUpdates, outputPath) {
             <div class="token-list">${tool.tags.map((tag) => `<span class="token">${escapeHtml(tag)}</span>`).join('')}</div>
           </div>
         </div>
-        <aside class="detail-side">
+        <div class="detail-side">
           <div class="detail-panel">
             <span class="label">Links</span>
             <div class="link-stack">
@@ -1099,7 +1105,7 @@ function renderToolDetail(tool, relatedTools, toolUpdates, outputPath) {
                 : '<span class="token">No related tools yet</span>'}
             </div>
           </div>
-        </aside>
+        </div>
       </section>
 
       <section class="section-block" data-reveal>
@@ -1311,7 +1317,7 @@ function renderMethod(site, outputPath) {
               .join('')}
           </div>
         </div>
-        <aside class="detail-side">
+        <div class="detail-side">
           <div class="detail-panel">
             <span class="label">Freshness policy</span>
             <ul class="text-list">${site.methodology.freshnessPolicy.map((item) => `<li>${escapeHtml(item)}</li>`).join('')}</ul>
@@ -1320,7 +1326,7 @@ function renderMethod(site, outputPath) {
             <span class="label">Review limits</span>
             <ul class="text-list">${site.methodology.reviewLimits.map((item) => `<li>${escapeHtml(item)}</li>`).join('')}</ul>
           </div>
-        </aside>
+        </div>
       </section>
     `,
   })

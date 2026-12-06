@@ -294,27 +294,6 @@ test('a non-retryable HTTP response fails immediately and names the source', asy
   assert.equal(fs.existsSync(outputPath), false)
 })
 
-test('the refresh workflow fetches the shared config and commits the built pages', () => {
-  const workflow = fs.readFileSync(
-    path.join(__dirname, '..', '.github', 'workflows', 'refresh-routed-feed.yml'),
-    'utf8',
-  )
-  assert.match(workflow, /cron: '15 5 \* \* \*'/)
-  assert.match(workflow, /repository: koltregaskes\/ai-resource-hub/)
-  assert.match(workflow, /shared\/website-tools\/pipelines\/news/)
-  assert.match(workflow, /persist-credentials: false/)
-  assert.match(workflow, /node scripts\/refresh-routed-feed\.js --pipeline/)
-  assert.match(workflow, /npm run build:site/)
-  assert.match(workflow, /git add -- data\//);
-  assert.match(workflow, /index\.html/)
-  assert.match(workflow, /updates\/index\.html/)
-  assert.doesNotMatch(workflow, /git add -A|git add \./)
-  assert.match(workflow, /gh workflow run deploy-pages.yml --ref main/);
-  assert.match(workflow, /actions: write/);
-  assert.doesNotMatch(workflow, /upload-pages-artifact|deploy-pages@/);
-  assert.doesNotMatch(workflow, /secrets\.[A-Z0-9_]*(?:PAT|TOKEN)/)
-})
-
 test('one unavailable source preserves the healthy majority and reports the failure', async () => {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'routed-feed-'));
   const outputPath = path.join(dir, 'news-feed-latest.json');

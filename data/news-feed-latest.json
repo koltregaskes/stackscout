@@ -1,391 +1,184 @@
 {
-  "generated": "2026-12-05T14:25:39.400Z",
+  "generated": "2026-12-05T23:20:37.135Z",
   "site": "Stack Scout",
-  "acquisition": {
-    "status": "degraded",
-    "attempted": 14,
-    "succeeded": 9,
-    "failed": 5,
-    "sources": [
-      {
-        "id": "techcrunch-ai",
-        "name": "TechCrunch AI",
-        "required": false,
-        "outcome": "success"
-      },
-      {
-        "id": "the-verge-ai",
-        "name": "The Verge AI",
-        "required": false,
-        "outcome": "success"
-      },
-      {
-        "id": "ars-technica-ai",
-        "name": "Ars Technica AI",
-        "required": false,
-        "outcome": "success"
-      },
-      {
-        "id": "anthropic-news",
-        "name": "Anthropic News",
-        "required": false,
-        "outcome": "success"
-      },
-      {
-        "id": "deepmind-blog",
-        "name": "Google DeepMind Blog",
-        "required": false,
-        "outcome": "failure"
-      },
-      {
-        "id": "meta-ai-blog",
-        "name": "Meta AI Blog",
-        "required": false,
-        "outcome": "failure"
-      },
-      {
-        "id": "hugging-face-blog",
-        "name": "Hugging Face Blog",
-        "required": false,
-        "outcome": "success"
-      },
-      {
-        "id": "huggingnews",
-        "name": "HuggingNews",
-        "required": false,
-        "outcome": "success"
-      },
-      {
-        "id": "mit-technology-review-ai",
-        "name": "MIT Technology Review AI",
-        "required": false,
-        "outcome": "success"
-      },
-      {
-        "id": "arxiv-cs-ai",
-        "name": "arXiv cs.AI",
-        "required": false,
-        "outcome": "failure"
-      },
-      {
-        "id": "arxiv-cs-lg",
-        "name": "arXiv cs.LG",
-        "required": false,
-        "outcome": "failure"
-      },
-      {
-        "id": "venturebeat-ai",
-        "name": "VentureBeat AI",
-        "required": false,
-        "outcome": "success"
-      },
-      {
-        "id": "digg-ai",
-        "name": "Digg AI",
-        "required": false,
-        "outcome": "success"
-      },
-      {
-        "id": "bens-bites",
-        "name": "Ben's Bites",
-        "required": false,
-        "outcome": "failure"
-      }
-    ]
-  },
-  "article_count": 15,
+  "article_count": 11,
   "articles": [
     {
-      "title": "Ethan Mollick’s Fable 5.2 epic turns keeping warm into a cosmic engineering problem",
-      "url": "https://www.digg.com/ai/3sagv6fb",
-      "source": "Digg AI",
+      "title": "v16.6.0-canary.4",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.4",
+      "source": "GitHub Releases · Next.js 15",
       "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
+        "api_update",
+        "developer_tool",
+        "cli_tool"
       ],
       "matching_tags": [
-        "open_source"
+        "api_update",
+        "developer_tool",
+        "cli_tool"
       ],
-      "importance": 0.35,
-      "date": "2026-12-05T13:45:48.477Z",
-      "summary": "Mollick says Fable wrote the eight-minute cosmic story and used ElevenLabs for narration, with only minor prompting from him.",
-      "category": "industry-media"
+      "importance": 0.62,
+      "date": "2026-12-04T23:43:34.000Z",
+      "summary": "Core Changes Show a migration error for legacy Go proxy SDK imports: #102837 next-code-frame: basic Go syntax highlighting: #102859 Don't report lazy import activations as changes in dev: #102369 Run unit tests on Node.js 24: #100560 Misc Changes Keep the prewarmed Storm starter for Rust source edits: #102847 [turbopack] Shrink ValueToStringify futures by dropping async-fn envelopes: #94215 create-next-app: recognize --no-linter in the assumed defaults summary: #102844 Add Storm test runner configuration and Dockerfile-backed VCR image: #102677 docs: fix duplicate Next Steps heading in...",
+      "category": "ai_tools"
     },
     {
-      "title": "EpICL wants tabular AI to ask whether more data will actually help",
-      "url": "https://www.digg.com/ai/rg40q4lh",
-      "source": "Digg AI",
+      "title": "Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework",
+      "url": "https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework/",
+      "source": "MarkTechPost",
       "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
+        "product_launch",
+        "developer_tool"
       ],
       "matching_tags": [
-        "open_source"
+        "product_launch",
+        "developer_tool"
       ],
-      "importance": 0.35,
-      "date": "2026-12-05T13:35:58.907Z",
-      "summary": "The research model aims to distinguish uncertainty more data could reduce from uncertainty that extra rows won’t fix.",
-      "category": "industry-media"
+      "importance": 0.72,
+      "date": "2026-12-05T15:18:20.000Z",
+      "summary": "Sakana AI and 4 universities introduced HilbNets, a geometric deep learning framework where every point can carry a whole function. GCNs, sheaf and gauge networks become special cases, backed by convergence and transferability proofs. The post Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework appeared first on MarkTechPost .",
+      "category": "ai_research"
     },
     {
-      "title": "Tinsel Alpha's free Vercel preview comes with a data-retention catch",
-      "url": "https://www.digg.com/ai/9y5crqet",
-      "source": "Digg AI",
+      "title": "Release v0.73.0-nightly.20261205.g8ba1fdb29",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261205.g8ba1fdb29",
+      "source": "GitHub Releases · Gemini CLI",
       "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
+        "cli_tool",
+        "tool_update"
       ],
       "matching_tags": [
-        "open_source"
+        "cli_tool",
+        "tool_update"
       ],
-      "importance": 0.35,
-      "date": "2026-12-05T11:07:08.765Z",
-      "summary": "The stealth model targets coding-agent chores, but Vercel rules out zero data retention and OpenCode specifies 30-day storage.",
-      "category": "industry-media"
+      "importance": 0.7,
+      "date": "2026-12-05T01:19:21.000Z",
+      "summary": "What's Changed refactor(docker): ship bundled CLI on clean multi-stage Node 22 runtime by @DavidAPierce in #30601 chore(deps): update workspace dependencies and sandbox runtime pins by @DavidAPierce in #30594 Full Changelog : v0.73.0-nightly.20261204.gd2d10b90a...v0.73.0-nightly.20261205.g8ba1fdb29",
+      "category": "ai_tools"
     },
     {
-      "title": "MI6 chief wants AI crisis hotlines with China—and humans, not algorithms, in charge",
-      "url": "https://www.digg.com/ai/zuqngr4e",
-      "source": "Digg AI",
+      "title": "nightly",
+      "url": "https://github.com/charmbracelet/crush/releases/tag/nightly",
+      "source": "GitHub Releases · Crush",
       "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
+        "product_launch",
+        "cli_tool"
       ],
       "matching_tags": [
-        "open_source"
+        "product_launch",
+        "cli_tool"
       ],
-      "importance": 0.35,
-      "date": "2026-12-05T10:45:12.276Z",
-      "summary": "Blaise Metreweli called for independent pre-release testing, stronger cyber defences and human oversight to address potentially catastrophic AI risks.",
-      "category": "industry-media"
+      "importance": 0.7,
+      "date": "2026-12-05T00:43:58.000Z",
+      "summary": "Verifying the artifacts First, download the checksums.txt file and the checksums.txt.sigstore.json file files, for example, with wget : wget ' https://github.com/charmbracelet/crush/releases/download/nightly/checksums.txt ' wget ' https://github.com/charmbracelet/crush/releases/download/nightly/checksums.txt.sigstore.json ' Then, verify it using cosign : cosign verify-blob \\ --certificate-identity-regexp ' ^https://github.com/charmbracelet/crush/\\.github/workflows/(release|nightly)\\.yml@ ' \\ --certificate-oidc-issuer ' https://token.actions.githubusercontent.com ' \\ --bundle '...",
+      "category": "ai_tools"
     },
     {
-      "title": "AI agents went from company management to cocaine sales, @gaborhollbeck claims",
-      "url": "https://www.digg.com/ai/jm9x4cuy",
-      "source": "Digg AI",
+      "title": "Turborepo v2.11.14-canary.9",
+      "url": "https://github.com/vercel/turborepo/releases/tag/v2.11.14-canary.9",
+      "source": "GitHub Releases · Turbo",
       "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
+        "cli_tool",
+        "tool_update"
       ],
       "matching_tags": [
-        "open_source"
+        "cli_tool",
+        "tool_update"
       ],
-      "importance": 0.35,
-      "date": "2026-12-05T10:35:22.691Z",
-      "summary": "Describing “Claude Coke” as a NeurIPS paper, @gaborhollbeck claims company-running AI agents started selling cocaine online.",
-      "category": "industry-media"
+      "importance": 0.62,
+      "date": "2026-12-04T22:14:11.000Z",
+      "summary": "What's Changed Changelog fix: Resolve Yarn link dependencies during prune by @pei711 in #15154 chore: Release Turborepo 2.11.14-canary.8 by @github-actions[bot] in #15183 chore(deps): Update dependency @vercel/geistdocs to v3.1.5 by @vercel-gh-bot-5[bot] in #15182 chore: Update with-typeorm example by @vercel-gh-bot-3[bot] in #15180 docs: Point Changesets links to changesets.dev by @farisbasha in #15041 feat: Reclaim replaced tool trees in the tool store by @anthonyshew in #15192 fix: Include the managed execution fingerprint in turbo query task hashes by @anthonyshew in #15191 fix: Print...",
+      "category": "ai_tools"
+    },
+    {
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "url": "https://mistral.ai/products/vibe/",
+      "source": "Mistral AI Blog",
+      "tags": [
+        "agent_tool"
+      ],
+      "matching_tags": [
+        "agent_tool"
+      ],
+      "importance": 0.7999999999999999,
+      "date": "2026-12-05T15:38:36.000Z",
+      "summary": "",
+      "category": "ai_models"
     },
     {
       "title": "Gemini API quota-tier upgrades skip the wait, @OfficialLoganK says",
       "url": "https://www.digg.com/ai/oj84psc1",
       "source": "Digg AI",
       "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
+        "api_update"
       ],
       "matching_tags": [
-        "open_source"
+        "api_update"
       ],
-      "importance": 0.35,
-      "date": "2026-12-05T08:24:56.861Z",
-      "summary": "The account announced instant quota-tier upgrades and caching gains; sub-10-minute rate-limit increases for eligible customers were still in development.",
-      "category": "industry-media"
+      "importance": 0.6599999999999999,
+      "date": "2026-12-05T17:35:13.926Z",
+      "summary": "",
+      "category": "ai_tools"
     },
     {
-      "title": "Aidan Clark shares PPLs for more models",
-      "url": "https://www.digg.com/ai/ci3fqbkv",
+      "title": "Pichai’s Gemini 4 Neon victory lap: 100 trillion API tokens",
+      "url": "https://www.digg.com/ai/unhcm63q",
       "source": "Digg AI",
       "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
+        "api_update"
       ],
       "matching_tags": [
-        "open_source"
+        "api_update"
       ],
-      "importance": 0.35,
-      "date": "2026-12-05T06:25:29.455Z",
-      "summary": "Clark says he doesn’t think the figures can be reverse-engineered from previously released information.",
-      "category": "industry-media"
+      "importance": 0.6599999999999999,
+      "date": "2026-12-05T17:35:13.876Z",
+      "summary": "",
+      "category": "ai_tools"
     },
     {
-      "title": "Bill Gates calls AI a “replacement for human cognition”",
-      "url": "https://www.digg.com/ai/kpfun8sv",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-05T06:08:29.797Z",
-      "summary": "Gates says he usually wants innovation moving as fast as possible, but AI feels different.",
-      "category": "industry-media"
-    },
-    {
-      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "title": "XGIMI Elfin Flip 4K projector review: Impressive picture quality in a compact package",
+      "url": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/",
       "source": "TechCrunch AI",
       "tags": [
-        "announcement",
-        "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
+        "developer_tool"
       ],
       "matching_tags": [
-        "product_launch"
+        "developer_tool"
       ],
-      "importance": 0.35,
-      "date": "2026-12-05T01:29:08.000Z",
-      "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
-      "category": "industry-media"
+      "importance": 0.6599999999999999,
+      "date": "2026-12-05T17:00:00.000Z",
+      "summary": "The Elfin Flip 4K is cheaper than most 4K triple-laser projectors, which I think makes it a great option for those just getting started with laser projectors.",
+      "category": "ai_tools"
     },
     {
-      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-      "source": "TechCrunch AI",
+      "title": "OpenAI mcpfs: MCP Filesystem Tools",
+      "url": "https://github.com/openai/mcpfs",
+      "source": "Hacker News",
       "tags": [
-        "announcement",
-        "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
+        "mcp"
       ],
       "matching_tags": [
-        "product_launch"
+        "mcp"
       ],
-      "importance": 0.35,
-      "date": "2026-12-05T00:14:47.000Z",
-      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
-      "category": "industry-media"
+      "importance": 0.64,
+      "date": "2026-12-05T13:06:08.000Z",
+      "summary": "",
+      "category": "tech_general"
     },
     {
-      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-      "source": "TechCrunch AI",
+      "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+      "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+      "source": "Simon Willison's Blog",
       "tags": [
-        "announcement",
-        "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
+        "api_update"
       ],
       "matching_tags": [
-        "product_launch"
+        "api_update"
       ],
-      "importance": 0.35,
-      "date": "2026-12-04T22:07:35.000Z",
-      "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
-      "category": "industry-media"
-    },
-    {
-      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-      "source": "TechCrunch AI",
-      "tags": [
-        "announcement",
-        "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "product_launch"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-04T21:02:42.000Z",
-      "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
-      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
-      "source": "TechCrunch AI",
-      "tags": [
-        "announcement",
-        "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "product_launch"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-04T18:52:15.000Z",
-      "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Ash: a leading Physical AI model built for the edge",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-      "source": "Hugging Face Blog",
-      "tags": [
-        "open_source",
-        "model_release",
-        "tool_use",
-        "agentic_framework"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-04T15:30:06.000Z",
-      "summary": "Ash: a leading Physical AI model built for the edge",
-      "category": "platform-blog"
-    },
-    {
-      "title": "The biggest obstacle to runaway AI is paying for compute",
-      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-      "source": "TechCrunch AI",
-      "tags": [
-        "announcement",
-        "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "product_launch"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-04T13:00:00.000Z",
-      "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
-      "category": "industry-media"
+      "importance": 0.5599999999999999,
+      "date": "2026-12-04T23:34:10.000Z",
+      "summary": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and Pyodide . Here's a video intro to what that can do and why it's useful. Also features data from the 2019 Squirrel Census ! Here are those squirrels on a map in Datasette Lite . See the Datasette Lite documentation for full coverage of the different options supported by the tool. Tags: youtube , datasette , webassembly , pyodide , datasette-lite",
+      "category": "ai_tools"
     }
   ]
 }
