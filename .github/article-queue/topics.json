@@ -1,0 +1,44 @@
+[
+  {
+    "day": 1,
+    "slug": "choosing-a-developer-tool-by-its-uninstall-path",
+    "title": "Choosing a developer tool by its uninstall path",
+    "source_to_consult": "data/news-feed-latest.json"
+  },
+  {
+    "day": 2,
+    "slug": "what-to-check-before-adding-a-cli-to-ci",
+    "title": "What to check before adding a CLI to CI",
+    "source_to_consult": "data/news-feed-latest.json"
+  },
+  {
+    "day": 3,
+    "slug": "trying-a-local-inference-tool-with-a-fixed-memory-budget",
+    "title": "Trying a local inference tool with a fixed memory budget",
+    "source_to_consult": "data/news-feed-latest.json"
+  },
+  {
+    "day": 4,
+    "slug": "comparing-terminal-search-tools-on-the-same-repository",
+    "title": "Comparing terminal search tools on the same repository",
+    "source_to_consult": "data/news-feed-latest.json"
+  },
+  {
+    "day": 5,
+    "slug": "how-to-read-release-notes-for-breaking-changes",
+    "title": "How to read release notes for breaking changes",
+    "source_to_consult": "data/news-feed-latest.json"
+  },
+  {
+    "day": 6,
+    "slug": "what-a-useful-dependency-upgrade-report-includes",
+    "title": "What a useful dependency upgrade report includes",
+    "source_to_consult": "data/news-feed-latest.json"
+  },
+  {
+    "day": 7,
+    "slug": "checking-whether-an-editor-extension-works-without-network-access",
+    "title": "Checking whether an editor extension works without network access",
+    "source_to_consult": "data/news-feed-latest.json"
+  }
+]
