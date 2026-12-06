@@ -3,9 +3,9 @@ name: Canary validate
 on:
   workflow_dispatch:
   schedule:
-    # Runs even when the Windows publisher does not push. The build fails
+    # Runs independently of the Mac publisher. The build fails
     # once data/news-feed-latest.json or its newest item is more than 3 days old.
-    # refresh-routed-feed.yml fetches sources at 05:15 UTC.
+    # The Mac publisher imports the central export at 05:15 UK time.
     # routed-feed-freshness.yml fails at 1 day, before this hard gate.
     - cron: '45 5 * * *'
 

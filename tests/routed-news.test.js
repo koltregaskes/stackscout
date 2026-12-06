@@ -7,6 +7,7 @@ const {
   compileRoutedNewsFeed,
   escapeHtml,
   mergeUpdates,
+  selectLeadUpdate,
 } = require('../scripts/routed-news')
 const { findGeneratedOutputChanges } = require('../scripts/verify-generated-output')
 
@@ -59,6 +60,29 @@ test('routed feed compiles public-safe updates with exact provenance', () => {
   assert.equal(compiled.updates[0].summary, 'Fresh public detail.')
   assert.equal(compiled.updates[1].sourceLabel, 'GitHub Releases · Example Tool')
   assert.equal(compiled.updates[1].projectName, 'Example Tool')
+})
+
+test('publisher releases can lead even if newer coverage links to the same project', () => {
+  const release = {
+    ...routedFeed.articles[0], title: 'v2.1.0', summary: 'Changes since v2.0.0',
+  }
+  const aggregator = {
+    ...routedFeed.articles[1], url: 'https://github.com/example/tool/releases/tag/v2.2.0', source: 'Hacker News',
+  }
+  const repost = {
+    ...aggregator, url: 'https://www.digg.com/ai/repost', source: 'Digg AI',
+  }
+  const itemList = [repost, aggregator, release]
+  const results = compileRoutedNewsFeed({ ...routedFeed, articles: itemList, article_count: itemList.length }, { now })
+  assert.equal(results.updates.length, 3)
+  assert.equal(results.updates.at(-1).kind, 'release')
+  assert.equal(selectLeadUpdate(results.updates)?.sourceUrl, release.url)
+  assert.equal(selectLeadUpdate(results.updates.slice(0, 2)), undefined)
+
+  const sameRelease = { ...aggregator, url: release.url }
+  const deduped = compileRoutedNewsFeed({ ...routedFeed, articles: [sameRelease, release] }, { now })
+  assert.equal(deduped.updates.length, 1)
+  assert.equal(deduped.updates[0].sourceLabel, 'GitHub Releases · Example Tool')
 })
 
 test('emergency age override widens only when it is a positive number', () => {
