@@ -191,7 +191,12 @@ A fresh empty article list is valid.
 `.github/workflows/refresh-routed-feed.yml` runs every day at 05:15 UTC. It
 checks out `shared/website-tools/pipelines/news` from `koltregaskes/ai-resource-hub`,
 fetches every entry in `config/sources.json`, and applies the Stack Scout filter
-in `site-filters.json`. A successful fetch commits `data/news-feed-latest.json`,
+in `site-filters.json`. Stack Scout's source overrides use the publishers' RSS feeds
+for Google DeepMind and Ben's Bites, the official arXiv RSS host for both
+categories, and the publication dates displayed in Meta AI's article cards.
+An empty arXiv feed counts as available only when its publication date is
+current and the feed lists that day in its RSS `skipDays`.
+A successful fetch commits `data/news-feed-latest.json`,
 including a fresh empty article list when nothing matches, and the pages
 `npm run build:site` writes, including `data/updates-manifest.json`, `index.html`,
 and `updates/index.html`. If fewer than half the sources fail and no source

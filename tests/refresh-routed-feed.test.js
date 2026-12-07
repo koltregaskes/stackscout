@@ -193,7 +193,7 @@ test('an empty feed document is a successful fetch and a matched item is written
     },
   ])
   const bodies = {
-    'https://export.arxiv.org/rss/cs.AI': '<rss version="2.0"><channel><title>cs.AI</title><item><title>Outside focus</title><link>https://arxiv.org/abs/1</link><pubDate>Sun, 25 Oct 2026 21:31:16 GMT</pubDate></item></channel></rss>',
+    'https://rss.arxiv.org/rss/cs.AI': '<rss version="2.0"><channel><title>cs.AI</title><item><title>Outside focus</title><link>https://arxiv.org/abs/1</link><pubDate>Sun, 25 Oct 2026 21:31:16 GMT</pubDate></item></channel></rss>',
     'https://techcrunch.com/category/artificial-intelligence/feed/': '<rss version="2.0"><channel><item><title>Grok clip</title><link>https://techcrunch.com/2026/10/25/grok/</link><pubDate>Sun, 25 Oct 2026 21:31:16 +0000</pubDate><description>Fetched from the feed.</description></item></channel></rss>',
   }
   const result = await refreshRoutedFeed({
@@ -332,6 +332,76 @@ test('zero-entry sources warn and count against the healthy majority', async () 
  const result=await refreshRoutedFeed({pipelineDir:dir,outputPath:path.join(dir,'feed.json'),retries:1,fetchImpl:async url=>({ok:true,status:200,text:async()=>url.endsWith('healthy')?'<rss><channel><item><title>Recovered entry</title><link>https://example.com/recovered</link><pubDate>Sun, 25 Oct 2026 21:31:16 GMT</pubDate></item></channel></rss>':'<rss><channel></channel></rss>'})});
  assert.equal(result.wrote,false);assert.equal(result.failures.length,2);assert.ok(result.failures.every(f=>f.includes('zero dated entries')));
 });
+
+test('Stack Scout repairs the five shared source records without inventing articles', async (t) => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'routed-feed-'))
+  t.after(() => fs.rmSync(dir, { recursive: true, force: true }))
+  const metaUrl = 'https://ai.meta.com/blog/'
+  const sources = [
+    { id: 'deepmind-blog', url: 'https://deepmind.google/blog/', adapter: 'html' },
+    {
+      id: 'meta-ai-blog',
+      url: metaUrl,
+      adapter: 'html',
+      articleLinkPattern: '^https://ai\\.meta\\.com/blog/[^/?#]+/$',
+    },
+    { id: 'arxiv-cs-ai', url: 'https://export.arxiv.org/rss/cs.AI', adapter: 'rss' },
+    { id: 'arxiv-cs-lg', url: 'https://export.arxiv.org/rss/cs.LG', adapter: 'rss' },
+    { id: 'bens-bites', url: 'https://www.bensbites.co/', adapter: 'html' },
+  ]
+  pipeline(dir, sources.map((source) => ({ ...source, tags: ['open_source'] })))
+  const rss = '<rss><channel><item><title>Feed headline</title><link>https://example.com/story</link><pubDate>Fri, 4 Dec 2026 16:00:00 GMT</pubDate></item></channel></rss>'
+  const quiet = '<rss version="2.0"><channel><title>arXiv updates</title><pubDate>Sat, 05 Dec 2026 00:00:00 -0500</pubDate><skipDays><day>Saturday</day><day>Sunday</day></skipDays></channel></rss>'
+  const responses = new Map([
+    ['https://deepmind.google/blog/rss.xml', rss],
+    [metaUrl, `<html><body>
+      <div class="_amda _amdi"><div class="_amdc">
+        <div class="_amdj">Open Source</div>
+        <div class="_amde"><a href="/blog/release/">Meta release headline</a></div>
+        <div class="_amdj">Dec 4, 2026</div>
+      </div></div>
+      <div class="_amda"><a href="/blog/undated/">Undated Meta headline</a></div>
+      <div class="_amc_">
+        <a href="/blog/featured/">Featured Meta headline</a>
+        <div class="_amun">December 1, 2026</div>
+      </div>
+      </body></html>`],
+    ['https://rss.arxiv.org/rss/cs.AI', quiet],
+    ['https://rss.arxiv.org/rss/cs.LG', quiet],
+    ['https://www.bensbites.com/feed', rss.replace('/story', '/bens-bites')],
+  ])
+  const run = (now) => refreshRoutedFeed({
+    pipelineDir: dir,
+    now: new Date(now),
+    write: false,
+    retries: 1,
+    fetchImpl: async (url) => {
+      assert.ok(responses.has(url), `unexpected source URL: ${url}`)
+      return { ok: true, text: async () => responses.get(url) }
+    },
+  })
+
+  const weekend = await run('2026-12-05T14:30:00Z')
+  assert.equal(weekend.coverage.status, 'healthy')
+  assert.equal(weekend.coverage.attempted, 5)
+  assert.deepEqual(weekend.failures, [])
+  assert.deepEqual(weekend.feed.articles.map(({ url, date }) => [url, date]), [
+    ['https://example.com/bens-bites', '2026-12-04T16:00:00.000Z'],
+    ['https://example.com/story', '2026-12-04T16:00:00.000Z'],
+    [`${metaUrl}release/`, '2026-12-04T00:00:00.000Z'],
+    [`${metaUrl}featured/`, '2026-12-01T00:00:00.000Z'],
+  ])
+
+  responses.set('https://rss.arxiv.org/rss/cs.LG', quiet.replace('</channel>', '<item><title>Broken dates</title></item></channel>'))
+  const malformed = await run('2026-12-05T14:30:00Z')
+  assert.equal(malformed.coverage.status, 'degraded')
+  assert.equal(malformed.failures.length, 1)
+  assert.match(malformed.failures[0], /^arxiv-cs-lg .*zero dated entries/)
+
+  const weekday = await run('2026-12-07T14:30:00Z')
+  assert.equal(weekday.coverage.failed, 2)
+  assert.ok(weekday.failures.every((failure) => /zero dated entries/.test(failure)))
+})
 
 test('malformed numeric entities cannot discard an otherwise valid RSS source', () => {
   const xml = '<rss><item><title>Release &#x110000; &#xD800; &#12abc; &#x1F680;</title><link>https://example.com/release</link><pubDate>Sun, 15 Nov 2026 12:00:00 GMT</pubDate><description>&lt;img src=x onerror=&quot;alert(1)&quot;&gt;</description></item></rss>'

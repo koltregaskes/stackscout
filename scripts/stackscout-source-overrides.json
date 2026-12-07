@@ -1,0 +1,22 @@
+{
+  "deepmind-blog": {
+    "adapter": "rss",
+    "url": "https://deepmind.google/blog/rss.xml"
+  },
+  "meta-ai-blog": {
+    "htmlCardClasses": ["_amda", "_amc_"],
+    "htmlDateClasses": ["_amdj", "_amun"]
+  },
+  "arxiv-cs-ai": {
+    "url": "https://rss.arxiv.org/rss/cs.AI",
+    "rssSkipDayTimeZone": "America/New_York"
+  },
+  "arxiv-cs-lg": {
+    "url": "https://rss.arxiv.org/rss/cs.LG",
+    "rssSkipDayTimeZone": "America/New_York"
+  },
+  "bens-bites": {
+    "adapter": "rss",
+    "url": "https://www.bensbites.com/feed"
+  }
+}
