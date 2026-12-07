@@ -4,122 +4,91 @@
   "updatedAt": "2026-12-05",
   "summary": "Builder-tool updates with dates and links to their sources.",
   "sourceProvenance": {
-    "generatedAt": "2026-12-05T14:25:39.400Z",
+    "generatedAt": "2026-12-05T23:20:37.135Z",
     "news": {
       "consumerPath": "data/news-feed-latest.json",
-      "generatedAt": "2026-12-05T14:25:39.400Z",
-      "newestItemAt": "2026-12-05T13:45:48.477Z",
-      "itemCount": 15,
-      "coverage": {
-        "status": "degraded",
-        "attempted": 14,
-        "succeeded": 9,
-        "failed": 5,
-        "sources": [
-          {
-            "id": "techcrunch-ai",
-            "name": "TechCrunch AI",
-            "required": false,
-            "outcome": "success"
-          },
-          {
-            "id": "the-verge-ai",
-            "name": "The Verge AI",
-            "required": false,
-            "outcome": "success"
-          },
-          {
-            "id": "ars-technica-ai",
-            "name": "Ars Technica AI",
-            "required": false,
-            "outcome": "success"
-          },
-          {
-            "id": "anthropic-news",
-            "name": "Anthropic News",
-            "required": false,
-            "outcome": "success"
-          },
-          {
-            "id": "deepmind-blog",
-            "name": "Google DeepMind Blog",
-            "required": false,
-            "outcome": "failure"
-          },
-          {
-            "id": "meta-ai-blog",
-            "name": "Meta AI Blog",
-            "required": false,
-            "outcome": "failure"
-          },
-          {
-            "id": "hugging-face-blog",
-            "name": "Hugging Face Blog",
-            "required": false,
-            "outcome": "success"
-          },
-          {
-            "id": "huggingnews",
-            "name": "HuggingNews",
-            "required": false,
-            "outcome": "success"
-          },
-          {
-            "id": "mit-technology-review-ai",
-            "name": "MIT Technology Review AI",
-            "required": false,
-            "outcome": "success"
-          },
-          {
-            "id": "arxiv-cs-ai",
-            "name": "arXiv cs.AI",
-            "required": false,
-            "outcome": "failure"
-          },
-          {
-            "id": "arxiv-cs-lg",
-            "name": "arXiv cs.LG",
-            "required": false,
-            "outcome": "failure"
-          },
-          {
-            "id": "venturebeat-ai",
-            "name": "VentureBeat AI",
-            "required": false,
-            "outcome": "success"
-          },
-          {
-            "id": "digg-ai",
-            "name": "Digg AI",
-            "required": false,
-            "outcome": "success"
-          },
-          {
-            "id": "bens-bites",
-            "name": "Ben's Bites",
-            "required": false,
-            "outcome": "failure"
-          }
-        ]
-      },
-      "consumedItems": 1
+      "generatedAt": "2026-12-05T23:20:37.135Z",
+      "newestItemAt": "2026-12-05T17:35:13.926Z",
+      "itemCount": 11,
+      "coverage": null,
+      "consumedItems": 5
     }
   },
   "items": [
     {
-      "id": "routed-0786931095081461",
+      "id": "routed-89ff80985cce12b7",
       "toolSlug": null,
       "kind": "API update",
       "title": "Gemini API quota-tier upgrades skip the wait, @OfficialLoganK says",
-      "summary": "The account announced instant quota-tier upgrades and caching gains; sub-10-minute rate-limit increases for eligible customers were still in development.",
+      "summary": "Gemini API quota-tier upgrades skip the wait, @OfficialLoganK says",
       "publishedAt": "2026-12-05",
-      "publishedAtIso": "2026-12-05T08:24:56.861Z",
+      "publishedAtIso": "2026-12-05T17:35:13.926Z",
       "sourceLabel": "Digg AI",
       "sourceUrl": "https://www.digg.com/ai/oj84psc1",
       "projectName": "Digg AI",
       "externalSignal": true,
       "toolName": "Digg AI",
       "href": "https://www.digg.com/ai/oj84psc1"
+    },
+    {
+      "id": "routed-9eb99d23f8e22086",
+      "toolSlug": null,
+      "kind": "release",
+      "title": "Release v0.73.0-nightly.20261205.g8ba1fdb29",
+      "summary": "What's Changed refactor(docker): ship bundled CLI on clean multi-stage Node 22 runtime by @DavidAPierce in #30601 chore(deps): update workspace dependencies and sandbox runtime pins by @DavidAPierce in #30594 Full Changelog : v0.73.0-nightly.20261204.gd2d10b90a. v0.73.0-nightly.20261205.g8ba1fdb29",
+      "publishedAt": "2026-12-05",
+      "publishedAtIso": "2026-12-05T01:19:21.000Z",
+      "sourceLabel": "GitHub Releases · Gemini CLI",
+      "sourceUrl": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261205.g8ba1fdb29",
+      "projectName": "Gemini CLI",
+      "externalSignal": true,
+      "toolName": "Gemini CLI",
+      "href": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261205.g8ba1fdb29"
+    },
+    {
+      "id": "routed-d7d9cfd21c4a72cf",
+      "toolSlug": null,
+      "kind": "release",
+      "title": "nightly",
+      "summary": "Verifying the artifacts First, download the checksums.txt file and the checksums.txt.sigstore.json file files, for example, with wget : wget ' https://github.com/charmbracelet/crush/releases/download/nightly/checksums.txt ' wget ' https://github.com/charmbracelet/crush/releases/download/nightly/checksums.txt.sigstore.json ' Then, verify it using cosign :…",
+      "publishedAt": "2026-12-05",
+      "publishedAtIso": "2026-12-05T00:43:58.000Z",
+      "sourceLabel": "GitHub Releases · Crush",
+      "sourceUrl": "https://github.com/charmbracelet/crush/releases/tag/nightly",
+      "projectName": "Crush",
+      "externalSignal": true,
+      "toolName": "Crush",
+      "href": "https://github.com/charmbracelet/crush/releases/tag/nightly"
+    },
+    {
+      "id": "routed-8fbeac142425b80a",
+      "toolSlug": null,
+      "kind": "release",
+      "title": "v16.6.0-canary.4",
+      "summary": "Core Changes Show a migration error for legacy Go proxy SDK imports: #102837 next-code-frame: basic Go syntax highlighting: #102859 Don't report lazy import activations as changes in dev: #102369 Run unit tests on Node.js 24: #100560 Misc Changes Keep the prewarmed Storm starter for Rust source edits: #102847 [turbopack] Shrink ValueToStringify futures by…",
+      "publishedAt": "2026-12-04",
+      "publishedAtIso": "2026-12-04T23:43:34.000Z",
+      "sourceLabel": "GitHub Releases · Next.js 15",
+      "sourceUrl": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.4",
+      "projectName": "Next.js 15",
+      "externalSignal": true,
+      "toolName": "Next.js 15",
+      "href": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.4"
+    },
+    {
+      "id": "routed-c19ab8453a33d736",
+      "toolSlug": null,
+      "kind": "release",
+      "title": "Turborepo v2.11.14-canary.9",
+      "summary": "What's Changed Changelog fix: Resolve Yarn link dependencies during prune by @pei711 in #15154 chore: Release Turborepo 2.11.14-canary.8 by @github-actions[bot] in #15183 chore(deps): Update dependency @vercel/geistdocs to v3.1.5 by @vercel-gh-bot-5[bot] in #15182 chore: Update with-typeorm example by @vercel-gh-bot-3[bot] in #15180 docs: Point Changesets…",
+      "publishedAt": "2026-12-04",
+      "publishedAtIso": "2026-12-04T22:14:11.000Z",
+      "sourceLabel": "GitHub Releases · Turbo",
+      "sourceUrl": "https://github.com/vercel/turborepo/releases/tag/v2.11.14-canary.9",
+      "projectName": "Turbo",
+      "externalSignal": true,
+      "toolName": "Turbo",
+      "href": "https://github.com/vercel/turborepo/releases/tag/v2.11.14-canary.9"
     },
     {
       "id": "make-cli-public",
@@ -237,7 +206,7 @@
       "summary": "Perplexity's public blog framed 'The AI is the Computer' and kept tying that story to its API and device ambitions from late February.",
       "publishedAt": "2026-03-03",
       "sourceLabel": "Perplexity Hub",
-      "sourceUrl": "https://www.perplexity.ai/hub",
+      "sourceUrl": "https://www.perplexity.ai/en-GB/hub/blog/the-ai-is-the-computer",
       "toolName": "Perplexity",
       "href": "tools/perplexity/"
     },

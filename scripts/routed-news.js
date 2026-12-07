@@ -96,7 +96,54 @@ function projectName(article) {
   }
 }
 
+// Identify first-party posts by their destination and the feed that supplied them.
+const PUBLISHER_SOURCES = [
+  ['openai.com', /^openai\b/i],
+  ['developers.openai.com', /^openai\b/i],
+  ['anthropic.com', /^anthropic\b/i],
+  ['platform.claude.com', /^(?:anthropic|claude)\b/i],
+  ['docs.claude.com', /^(?:anthropic|claude)\b/i],
+  ['ai.google.dev', /^(?:google|gemini)\b/i],
+  ['aistudio.google.com', /^(?:google|gemini)\b/i],
+  ['blog.google', /^google\b/i],
+  ['blog.cloudflare.com', /^cloudflare\b/i],
+  ['developers.cloudflare.com', /^cloudflare\b/i],
+  ['vercel.com', /^vercel\b/i],
+  ['github.blog', /^github\b/i],
+  ['blog.github.com', /^github\b/i],
+  ['supabase.com', /^supabase\b/i],
+  ['huggingface.co', /^hugging face\b/i],
+  ['mistral.ai', /^mistral\b/i],
+  ['modelcontextprotocol.io', /^mcp\b/i],
+  ['blog.modelcontextprotocol.io', /^mcp\b/i],
+  ['perplexity.ai', /^perplexity\b/i],
+  ['docs.perplexity.ai', /^perplexity\b/i],
+  ['help.make.com', /^make\b/i],
+  ['docs.n8n.io', /^n8n\b/i],
+]
+
+function isReleaseFeedEntry(url, source) {
+  return url.hostname === 'github.com' &&
+    /^\/[^/]+\/[^/]+\/releases\/tag\/[^/]+\/?$/.test(url.pathname) &&
+    /^GitHub Releases\s*·\s*\S/i.test(source)
+}
+
+function isPrimaryUpdate(update) {
+  const url = new URL(update.sourceUrl)
+  if (url.protocol !== 'https:') return false
+  // The manual catalogue updates cite the publisher or project repository.
+  if (!update.externalSignal) return true
+  return isReleaseFeedEntry(url, update.sourceLabel) ||
+    PUBLISHER_SOURCES.some(([host, source]) =>
+      url.hostname.replace(/^www\./, '') === host && source.test(update.sourceLabel))
+}
+
+function selectLeadUpdate(updates) {
+  return updates.find(isPrimaryUpdate)
+}
+
 function updateKind(article, tags) {
+  if (tags.includes('github_release')) return 'release'
   if (tags.includes('api_update')) return 'API update'
   if (tags.includes('mcp')) return 'MCP update'
   if (tags.includes('open_source') && !tags.includes('product_launch')) return 'open-source tool'
@@ -194,7 +241,7 @@ function assertRoutedNewsFeed(
     : generatedAt
   if (articleDates.length > 0) {
     const newestItemAgeMs = nowDate.getTime() - newestItemAt.getTime()
-    if (newestItemAgeMs < -futureToleranceMs) {
+    if (newestItemAgeMs < 0) {
       throw new Error('Stack Scout routed news newest article timestamp is in the future.')
     }
     if (newestItemAgeMs > maxAgeMs) {
@@ -216,14 +263,28 @@ function compileRoutedNewsFeed(feed, options = {}) {
   const provenance = assertRoutedNewsFeed(feed, options)
   const coverage = feed.acquisition === undefined ? null : validateCoverage(feed.acquisition)
   if (coverage?.status === 'failed') throw new Error('Source coverage is too low to publish this feed.')
-  const articles = uniqueArticles(feed.articles.map((article) => ({
-    ...article,
-    title: cleanPublicText(article.title),
-    summary: cleanPublicText(article.summary || article.title),
-  })).filter((article) => {
-    article.editorialTags = classifyArticle(article).tags
-    return article.editorialTags.length > 0 && !article.editorialTags.some(tag => tag === 'crypto' || tag === 'research_paper')
-  }).sort((left, right) => new Date(right.date) - new Date(left.date)))
+  const byUrl = new Map()
+  for (const entry of feed.articles) {
+    const article = {
+      ...entry,
+      title: cleanPublicText(entry.title),
+      summary: cleanPublicText(entry.summary || entry.title),
+      source: cleanPublicText(entry.source),
+    }
+    const url = new URL(article.url)
+    article.editorialTags = isReleaseFeedEntry(url, article.source)
+      ? ['github_release']
+      : classifyArticle(article).tags
+    if (!article.editorialTags.length || article.editorialTags.some(tag => tag === 'crypto' || tag === 'research_paper')) continue
+
+    const primary = isPrimaryUpdate({ sourceUrl: article.url, sourceLabel: article.source, externalSignal: true })
+    const previous = byUrl.get(article.url)
+    const newer = previous && Date.parse(article.date) > Date.parse(previous.article.date)
+    if (!previous || (primary && !previous.primary) || (primary === previous.primary && newer)) {
+      byUrl.set(article.url, { article, primary })
+    }
+  }
+  const articles = uniqueArticles([...byUrl.values()].map(({ article }) => article).sort((left, right) => Date.parse(right.date) - Date.parse(left.date)))
   const updates = articles.map((article) => {
     const publishedAtIso = parseDate(article.date, 'article date').toISOString()
     const sourceProject = projectName(article)
@@ -274,6 +335,7 @@ module.exports = {
   DEFAULT_MAX_ROUTED_NEWS_AGE_DAYS,
   ROUTED_NEWS_PUBLIC_PATH,
   resolveMaxAgeDays,
+  selectLeadUpdate,
   assertRoutedNewsFeed,
   cleanPublicText,
   decodeHtmlEntities,

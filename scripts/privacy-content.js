@@ -52,7 +52,7 @@ function renderPrivacyContent(contactEmail, escapeHtml) {
           <p>Site delivery, security and answering correspondence serve legitimate interests in running the site and responding to readers. Handling statutory rights requests may also be required by law. Contact Kol using the email above to exercise your rights or ask about the basis for specific processing. You can complain to the UK's Information Commissioner's Office through <a href="https://ico.org.uk/make-a-complaint/" target="_blank" rel="noopener noreferrer">the ICO complaints route</a>.</p>
         </article>
       </div>
-      <aside class="detail-side">
+      <div class="detail-side">
         <div class="detail-panel">
           <h2>Hosts used by this version</h2>
           <p>Hosting: koltregaskes.github.io. Automatic third-party font requests:</p>
@@ -64,7 +64,7 @@ function renderPrivacyContent(contactEmail, escapeHtml) {
           <p>Metadata vocabulary and SVG namespace identifiers. Their presence does not itself make a browser request:</p>
           <ul class="text-list">${hosts(METADATA_HOSTS, 'metadata')}</ul>
         </div>
-      </aside>
+      </div>
     </section>`
 }
 

@@ -188,36 +188,20 @@ The build reads `data/news-feed-latest.json` and fails if its generated time,
 or its newest article when the list is not empty, is more than three days old.
 A fresh empty article list is valid.
 
-`.github/workflows/refresh-routed-feed.yml` runs every day at 05:15 UTC. It
-checks out `shared/website-tools/pipelines/news` from `koltregaskes/ai-resource-hub`,
-fetches every entry in `config/sources.json`, and applies the Stack Scout filter
-in `site-filters.json`. Stack Scout's source overrides use the publishers' RSS feeds
-for Google DeepMind and Ben's Bites, the official arXiv RSS host for both
-categories, and the publication dates displayed in Meta AI's article cards.
-An empty arXiv feed counts as available only when its publication date is
-current and the feed lists that day in its RSS `skipDays`.
-A successful fetch commits `data/news-feed-latest.json`,
-including a fresh empty article list when nothing matches, and the pages
-`npm run build:site` writes, including `data/updates-manifest.json`, `index.html`,
-and `updates/index.html`. If fewer than half the sources fail and no source
-marked `required` is lost, the feed is published with reduced-coverage metadata,
-a workflow warning and summary, and a visible "Some sources unavailable" notice.
-If at least half fail, any required source fails, or no sources are configured,
-the run fails and the previous feed is preserved. Published `acquisition`
-metadata lists each source outcome and the attempted/succeeded/failed counts.
-The ignored `.local/routed-feed-status.json` also records refused refreshes.
-Older feeds without coverage metadata show "Source availability: not recorded
-for this feed." A recent feed timestamp alone does not establish source health.
-After a commit, the same run requests a GitHub Pages build; this does not prove
-public delivery.
-The job does not invent articles.
+The Mac publisher imports the Stack Scout export from the central news router
+before rebuilding and publishing the site. For a local import, point
+`node scripts/import-routed-feed.js` at the directory containing the
+router's `news-feed-latest.json`. The importer validates the export before
+copying it and preserves a newer committed feed if the export is older.
+GitHub Actions checks freshness and deploys the generated pages.
 
-`.github/workflows/routed-feed-freshness.yml` remains the early signal. It runs
-at 06:30 UTC and fails once the committed feed is one day old, before the
-three-day build gate. `scripts/refresh-stackscout.ps1` still only downloads a
-feed when `STACKSCOUT_ROUTED_FEED_URL` is set, and that URL is not published.
-The shared routing file lists Stack Scout as a destination at
-`sites/stackscout/data`.
+The Wire lists relevant, dated builder updates with source links. Official
+publisher posts and GitHub release feed entries can lead the homepage.
+Independent coverage and aggregators can appear in the Wire.
+
+`.github/workflows/routed-feed-freshness.yml` runs independently at 06:30 UTC
+and fails after one day, ahead of the three-day build gate. A fresh export
+alone does not establish the health of every upstream source.
 
 `STACKSCOUT_ROUTED_FEED_MAX_AGE_DAYS` is an emergency switch only. Set it to a
 positive number of days for one run if you must publish while repairing the

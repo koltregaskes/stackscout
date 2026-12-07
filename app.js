@@ -16,17 +16,17 @@ function initTickerPause() {
   })
 }
 
-function initUtcClock() {
-  const clock = document.getElementById('utcClock')
+function initLondonClock() {
+  const clock = document.getElementById('londonClock')
   if (!clock) {
     return
   }
 
+  const time = new Intl.DateTimeFormat('en-GB', {
+    timeZone: 'Europe/London', hour: '2-digit', minute: '2-digit', timeZoneName: 'short',
+  })
   function renderClock() {
-    const now = new Date()
-    const hours = String(now.getUTCHours()).padStart(2, '0')
-    const minutes = String(now.getUTCMinutes()).padStart(2, '0')
-    clock.textContent = `Live - ${hours}:${minutes} UTC`
+    clock.textContent = time.format(new Date())
   }
 
   renderClock()
@@ -207,4 +207,4 @@ function initCatalogFilters() {
 initReveal()
 initCatalogFilters()
 initTickerPause()
-initUtcClock()
+initLondonClock()
