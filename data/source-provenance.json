@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-06T14:27:24.172Z",
+  "generatedAt": "2026-12-07T17:04:16.357Z",
   "news": {
     "consumerPath": "data/news-feed-latest.json",
-    "generatedAt": "2026-12-06T14:27:24.172Z",
-    "newestItemAt": "2026-12-06T12:54:40.481Z",
+    "generatedAt": "2026-12-07T17:04:16.357Z",
+    "newestItemAt": "2026-12-07T16:40:11.545Z",
     "itemCount": 15,
     "coverage": {
-      "status": "degraded",
+      "status": "healthy",
       "attempted": 14,
-      "succeeded": 9,
-      "failed": 5,
+      "succeeded": 14,
+      "failed": 0,
       "sources": [
         {
           "id": "techcrunch-ai",
@@ -39,13 +39,13 @@
           "id": "deepmind-blog",
           "name": "Google DeepMind Blog",
           "required": false,
-          "outcome": "failure"
+          "outcome": "success"
         },
         {
           "id": "meta-ai-blog",
           "name": "Meta AI Blog",
           "required": false,
-          "outcome": "failure"
+          "outcome": "success"
         },
         {
           "id": "hugging-face-blog",
@@ -69,13 +69,13 @@
           "id": "arxiv-cs-ai",
           "name": "arXiv cs.AI",
           "required": false,
-          "outcome": "failure"
+          "outcome": "success"
         },
         {
           "id": "arxiv-cs-lg",
           "name": "arXiv cs.LG",
           "required": false,
-          "outcome": "failure"
+          "outcome": "success"
         },
         {
           "id": "venturebeat-ai",
@@ -93,7 +93,7 @@
           "id": "bens-bites",
           "name": "Ben's Bites",
           "required": false,
-          "outcome": "failure"
+          "outcome": "success"
         }
       ]
     },
