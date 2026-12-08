@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T17:04:16.357Z",
+  "generated": "2026-12-08T16:46:14.698Z",
   "site": "Stack Scout",
   "acquisition": {
     "status": "healthy",
@@ -96,8 +96,8 @@
   "article_count": 15,
   "articles": [
     {
-      "title": "@JacobRobinsonJD warns SAFE AI Act draft would kill open-weight models",
-      "url": "https://www.digg.com/ai/dy2t2wmj",
+      "title": "redp314 says a custom Qwen4 engine runs in 6 GB on a Galaxy Z Fold 8",
+      "url": "https://www.digg.com/ai/vhijbs7p",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -111,13 +111,13 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-07T16:40:11.545Z",
-      "summary": "A sponsor touts mandatory federal safety rules; @JacobRobinsonJD warns of model-publication licensing and sweeping liability.",
+      "date": "2026-12-08T16:34:21.891Z",
+      "summary": "redp314 reports roughly 22 tokens per second with a C engine built for the phone’s NPU.",
       "category": "industry-media"
     },
     {
-      "title": "@mollycantillon introduces Caspian, a personal assistant pitched to push past “no”",
-      "url": "https://www.digg.com/ai/4x04de81",
+      "title": "Meta’s Muse Ember 1.1 gives AI busywork a price cut",
+      "url": "https://www.digg.com/ai/xzeovsjr",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -131,73 +131,13 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-07T16:39:12.210Z",
-      "summary": "@mollycantillon says Caspian makes repeated calls and works waitlists instead of accepting the first refusal.",
+      "date": "2026-12-08T16:21:32.648Z",
+      "summary": "The update brings lower token prices and a free API week; Meta also claims better agent, coding and multimodal performance.",
       "category": "industry-media"
     },
     {
-      "title": "ARGUS is hunting for AI misbehavior that slips past the watchdog",
-      "url": "https://www.digg.com/ai/6awqt5w2",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-07T16:31:57.290Z",
-      "summary": "Submissions close March 1, 2027, for a community benchmark targeting realistic AI misbehavior that’s hard for monitors to catch.",
-      "category": "industry-media"
-    },
-    {
-      "title": "OpenAI’s chief scientist says AI research could hit fast-forward within months",
-      "url": "https://www.digg.com/ai/3a1ldetw",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-07T16:18:15.936Z",
-      "summary": "Jakub Pachocki wants enforceable capability limits, but a shared progress metric isn’t an agreed safety rule.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Meta says Muse is live in the EU. Next stop: your inbox.",
-      "url": "https://www.digg.com/ai/8qzl7nlg",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-07T16:09:50.010Z",
-      "summary": "Meta’s agent promises help with digital chores, with free access for EU adults and subscriptions for more usage.",
-      "category": "industry-media"
-    },
-    {
-      "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
-      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "title": "Nori launches an AI agent to help families manage their everyday lives",
+      "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
       "source": "TechCrunch AI",
       "tags": [
         "announcement",
@@ -210,13 +150,32 @@
         "product_launch"
       ],
       "importance": 0.35,
-      "date": "2026-12-07T15:47:33.000Z",
-      "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+      "date": "2026-12-08T16:00:00.000Z",
+      "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
       "category": "industry-media"
     },
     {
-      "title": "Chicago Human+AI and CMU’s L3 line up AI reality checks for NeurIPS 2026",
-      "url": "https://www.digg.com/ai/dfsg5krt",
+      "title": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
+      "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
+      "source": "TechCrunch AI",
+      "tags": [
+        "announcement",
+        "product_launch",
+        "funding",
+        "acquisition",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "product_launch"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-08T16:00:00.000Z",
+      "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
+      "category": "industry-media"
+    },
+    {
+      "title": "FormalGen brings a proof checker to AI’s scientific LEGO set",
+      "url": "https://www.digg.com/ai/bjkdpwyf",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -230,13 +189,51 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-07T15:47:15.470Z",
-      "summary": "The labs’ schedules span Atlanta and Sydney, with Chicago also listing a Paris session on scientific verification standards.",
+      "date": "2026-12-08T15:58:19.242Z",
+      "summary": "Buehler says FormalGen generated nearly 60,000 chains of physical laws, with mathematical checks that don’t replace physical testing.",
       "category": "industry-media"
     },
     {
-      "title": "Caine Prize AI dispute gets personal in challenge to Timnit Gebru",
-      "url": "https://www.digg.com/ai/b5r4id3z",
+      "title": "Nvidia keeps finding out about chip diversion from journalists",
+      "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
+      "source": "TechCrunch AI",
+      "tags": [
+        "announcement",
+        "product_launch",
+        "funding",
+        "acquisition",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "product_launch"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-08T15:47:40.000Z",
+      "summary": "Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025",
+      "category": "industry-media"
+    },
+    {
+      "title": "Roblox brings its AI game creation tool Build to the US",
+      "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+      "source": "TechCrunch AI",
+      "tags": [
+        "announcement",
+        "product_launch",
+        "funding",
+        "acquisition",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "product_launch"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-08T15:41:08.000Z",
+      "summary": "Roblox says Build has been used by more than 1.3 million players who have used it create more than 300,000 games.",
+      "category": "industry-media"
+    },
+    {
+      "title": "LoopMap’s 3D reconstruction trick: let the transformer try again",
+      "url": "https://www.digg.com/ai/m6axna7a",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -250,13 +247,13 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-07T15:45:59.847Z",
-      "summary": "BlancheMinerva challenged Timnit Gebru’s criticism of an AI-authorship accusation, but the exchange doesn’t establish who wrote the statement.",
+      "date": "2026-12-08T15:25:51.975Z",
+      "summary": "The researchers report accuracy gains across 23 datasets by looping a shared model, rather than stopping after one pass.",
       "category": "industry-media"
     },
     {
-      "title": "Cohere launches Transcribe 2 and Nano, with an off switch for filler words",
-      "url": "https://www.digg.com/ai/3mnxgmk0",
+      "title": "NeurIPS honors a 2017 AI memory paper. Hold the victory lap.",
+      "url": "https://www.digg.com/ai/df478h1n",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -270,13 +267,13 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-07T15:30:11.629Z",
-      "summary": "Cohere’s open-weight speech models add timestamps and optional transcript cleanup, with Nano aimed at laptops, phones and edge devices.",
+      "date": "2026-12-08T15:12:12.248Z",
+      "summary": "The Sejnowski-Hinton Prize recognizes elastic weight consolidation; coauthor Raia Hadsell says continual learning remains unsolved.",
       "category": "industry-media"
     },
     {
-      "title": "Tesla, SpaceX call off merger over disagreements on valuation",
-      "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+      "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+      "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
       "source": "TechCrunch AI",
       "tags": [
         "announcement",
@@ -289,88 +286,92 @@
         "product_launch"
       ],
       "importance": 0.35,
-      "date": "2026-12-07T14:09:15.000Z",
-      "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
+      "date": "2026-12-08T15:01:22.000Z",
+      "summary": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.",
       "category": "industry-media"
     },
     {
-      "title": "Cohere updates its open-source transcription model, launches a nano version",
-      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
-      "source": "TechCrunch AI",
+      "title": "Vanta says it hit $400 million ARR—and put AI on screenshot duty",
+      "url": "https://www.digg.com/ai/pldhlea2",
+      "source": "Digg AI",
       "tags": [
         "announcement",
-        "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "product_launch"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-07T14:00:00.000Z",
-      "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation",
-      "category": "industry-media"
-    },
-    {
-      "title": "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety",
-      "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
-      "source": "TechCrunch AI",
-      "tags": [
-        "announcement",
-        "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "product_launch"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-07T13:00:00.000Z",
-      "summary": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Harness Adapters for All, Now!",
-      "url": "https://huggingface.co/blog/harness-adapters-for-all",
-      "source": "Hugging Face Blog",
-      "tags": [
-        "open_source",
         "model_release",
-        "tool_use",
-        "agentic_framework"
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
       ],
       "matching_tags": [
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-07T00:00:00.000Z",
-      "summary": "Harness Adapters for All, Now!",
-      "category": "platform-blog"
-    },
-    {
-      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-      "source": "TechCrunch AI",
-      "tags": [
-        "announcement",
-        "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "product_launch"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-06T21:42:49.000Z",
-      "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+      "date": "2026-12-08T14:56:43.411Z",
+      "summary": "Vanta reports a seven-month jump from $300 million to $400 million in annual recurring revenue, alongside rising AI usage.",
       "category": "industry-media"
     },
     {
-      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
-      "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "title": "Microsoft wants AI safety rules with an actual stop button",
+      "url": "https://www.digg.com/ai/owv04a3a",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-08T14:30:31.098Z",
+      "summary": "The company wants legislation in the first half of 2027, including government evaluations and power to halt dangerous frontier releases.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Google and Kaggle open sign-ups for an AI agent reality check",
+      "url": "https://www.digg.com/ai/vszhy6mb",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-08T14:28:56.942Z",
+      "summary": "The free, five-day online AI Evaluation Intensive runs January 25–29, 2027, for developers with agent-building experience.",
+      "category": "industry-media"
+    },
+    {
+      "title": "I dunno why I make some things",
+      "url": "https://www.bensbites.com/p/i-dunno-why-i-make-some-things",
+      "source": "Ben's Bites",
+      "tags": [
+        "announcement",
+        "product_launch",
+        "industry_move",
+        "open_source"
+      ],
+      "matching_tags": [
+        "product_launch",
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-08T14:02:42.000Z",
+      "summary": "But it’s not procrastination....",
+      "category": "newsletter"
+    },
+    {
+      "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
+      "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
       "source": "TechCrunch AI",
       "tags": [
         "announcement",
@@ -383,8 +384,8 @@
         "product_launch"
       ],
       "importance": 0.35,
-      "date": "2026-12-06T21:03:40.000Z",
-      "summary": "This was probably inevitable.",
+      "date": "2026-12-08T14:00:00.000Z",
+      "summary": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats.",
       "category": "industry-media"
     }
   ]
