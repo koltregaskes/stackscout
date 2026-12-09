@@ -1,328 +1,391 @@
 {
-  "generated": "2026-12-08T17:48:31.712Z",
+  "generated": "2026-12-09T18:59:55.328Z",
   "site": "Stack Scout",
+  "acquisition": {
+    "status": "degraded",
+    "attempted": 14,
+    "succeeded": 13,
+    "failed": 1,
+    "sources": [
+      {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch AI",
+        "required": false,
+        "outcome": "success"
+      },
+      {
+        "id": "the-verge-ai",
+        "name": "The Verge AI",
+        "required": false,
+        "outcome": "failure"
+      },
+      {
+        "id": "ars-technica-ai",
+        "name": "Ars Technica AI",
+        "required": false,
+        "outcome": "success"
+      },
+      {
+        "id": "anthropic-news",
+        "name": "Anthropic News",
+        "required": false,
+        "outcome": "success"
+      },
+      {
+        "id": "deepmind-blog",
+        "name": "Google DeepMind Blog",
+        "required": false,
+        "outcome": "success"
+      },
+      {
+        "id": "meta-ai-blog",
+        "name": "Meta AI Blog",
+        "required": false,
+        "outcome": "success"
+      },
+      {
+        "id": "hugging-face-blog",
+        "name": "Hugging Face Blog",
+        "required": false,
+        "outcome": "success"
+      },
+      {
+        "id": "huggingnews",
+        "name": "HuggingNews",
+        "required": false,
+        "outcome": "success"
+      },
+      {
+        "id": "mit-technology-review-ai",
+        "name": "MIT Technology Review AI",
+        "required": false,
+        "outcome": "success"
+      },
+      {
+        "id": "arxiv-cs-ai",
+        "name": "arXiv cs.AI",
+        "required": false,
+        "outcome": "success"
+      },
+      {
+        "id": "arxiv-cs-lg",
+        "name": "arXiv cs.LG",
+        "required": false,
+        "outcome": "success"
+      },
+      {
+        "id": "venturebeat-ai",
+        "name": "VentureBeat AI",
+        "required": false,
+        "outcome": "success"
+      },
+      {
+        "id": "digg-ai",
+        "name": "Digg AI",
+        "required": false,
+        "outcome": "success"
+      },
+      {
+        "id": "bens-bites",
+        "name": "Ben's Bites",
+        "required": false,
+        "outcome": "success"
+      }
+    ]
+  },
   "article_count": 15,
   "articles": [
     {
-      "title": "v2.1.339",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
-      "source": "GitHub: Claude Code releases",
+      "title": "World Mechanics says it raised $30M in an a16z-led pre-seed round",
+      "url": "https://www.digg.com/ai/6cbgbhtn",
+      "source": "Digg AI",
       "tags": [
-        "api_update",
-        "mcp",
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-09T18:56:09.154Z",
+      "summary": "The startup says it’s developing methods to inspect what AI models learn about objects, motion and physics.",
+      "category": "industry-media"
+    },
+    {
+      "title": "D. Scott Phoenix says AI builders fear catastrophe—and keep building anyway",
+      "url": "https://www.digg.com/ai/1z3anhp6",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-09T18:47:25.860Z",
+      "summary": "Promoting The Second Law, Phoenix argues AI developers keep racing because they fear less-careful rivals.",
+      "category": "industry-media"
+    },
+    {
+      "title": "A creator says their AI-assisted Blu-ray hologram printer works. Cue the swearing.",
+      "url": "https://www.digg.com/ai/8cat5305",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-09T18:25:53.234Z",
+      "summary": "The excited update follows @chiu_hans’s Gemini experiment, but the posts don’t explain the hardware or AI’s exact role.",
+      "category": "industry-media"
+    },
+    {
+      "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+      "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+      "source": "TechCrunch AI",
+      "tags": [
+        "announcement",
         "product_launch",
-        "developer_tool",
-        "cli_tool",
-        "tool_update",
-        "agent_tool"
+        "funding",
+        "acquisition",
+        "industry_move"
       ],
       "matching_tags": [
-        "api_update",
-        "mcp",
+        "product_launch"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-09T17:50:19.000Z",
+      "summary": "Meta's Muse is now available in Messenger's app and in Messenger on Facebook.",
+      "category": "industry-media"
+    },
+    {
+      "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+      "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+      "source": "TechCrunch AI",
+      "tags": [
+        "announcement",
         "product_launch",
-        "developer_tool",
-        "cli_tool",
-        "tool_update",
-        "agent_tool"
+        "funding",
+        "acquisition",
+        "industry_move"
       ],
-      "importance": 0.8999999999999999,
-      "date": "2026-12-07T21:23:46.000Z",
-      "summary": "What's changed Added Haiku 5.5 to /model on Bedrock, Vertex and Foundry Added a prompt in the terminal before a conversation continues on a different account or organization than it started on, with options to exit, change login or continue in a copy Added a \"don't ask again\" choice to the \"This session belongs to another account\" dialog, and CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG=1 to turn the dialog off ( #113656 ) Added Remote Control, /background and /fork to Code Mode Added View live output to running commands in Remote Control sessions Added a warning that auto mode's built-in safety...",
-      "category": "ai_tools"
+      "matching_tags": [
+        "product_launch"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-09T17:47:47.000Z",
+      "summary": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.",
+      "category": "industry-media"
     },
     {
-      "title": "openclaw 2026.12.6-beta.2",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.6-beta.2",
-      "source": "GitHub Releases · OpenClaw",
+      "title": "Ideogram 4.6 Dev brings open weights, not a commercial free-for-all",
+      "url": "https://www.digg.com/ai/1fsfsmm7",
+      "source": "Digg AI",
       "tags": [
-        "api_update",
-        "mcp",
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-09T17:36:44.179Z",
+      "summary": "Ideogram’s downloadable image model promises precise edits, but its model card puts revenue and hosting limits on commercial use.",
+      "category": "industry-media"
+    },
+    {
+      "title": "FLUX 3.1 Video debuts with leaderboard bragging rights—and BFL’s own action-scene caveat",
+      "url": "https://www.digg.com/ai/2w3jb70p",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-09T17:31:04.952Z",
+      "summary": "Intelligence reported two leaderboard wins at launch; BFL says shorter clips with a few references are the sweet spot.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Exa says it raised $500M—and now the web looks too small",
+      "url": "https://www.digg.com/ai/8kw5gmxh",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-09T17:27:02.610Z",
+      "summary": "Exa puts its valuation at $7 billion as its founder targets satellite and subsea data, not just webpages.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Zuzu wants your AI memory to survive an assistant switch",
+      "url": "https://www.digg.com/ai/0816zcnj",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-09T17:25:08.706Z",
+      "summary": "The new assistant promises ChatGPT, Claude and Muse memory imports, plus file exports, with interoperability details still thin.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Google’s Gemini agent starts going global—with AI coworkers to onboard",
+      "url": "https://www.digg.com/ai/g1zgwdg7",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-09T17:17:08.665Z",
+      "summary": "Google announces phased business access, self-serve plans and minis in preview; corporate email is no longer strictly human territory.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "source": "Hugging Face Blog",
+      "tags": [
+        "open_source",
+        "model_release",
+        "tool_use",
+        "agentic_framework"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-09T17:04:49.000Z",
+      "summary": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+      "category": "platform-blog"
+    },
+    {
+      "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+      "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+      "source": "TechCrunch AI",
+      "tags": [
+        "announcement",
         "product_launch",
-        "developer_tool",
-        "cli_tool",
-        "tool_update"
+        "funding",
+        "acquisition",
+        "industry_move"
       ],
       "matching_tags": [
-        "api_update",
-        "mcp",
+        "product_launch"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-09T17:00:00.000Z",
+      "summary": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+      "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+      "source": "TechCrunch AI",
+      "tags": [
+        "announcement",
         "product_launch",
-        "developer_tool",
-        "cli_tool",
-        "tool_update"
-      ],
-      "importance": 0.7,
-      "date": "2026-12-08T05:37:21.000Z",
-      "summary": "2026.12.6-beta.2 Highlights Keep chats going through a restart. OpenClaw preserves acknowledged follow-ups and child-agent results, and resumed work stays within the original requester's access ( #211352 , #212145 , #212137 ; related #211337 ) Thanks @daniel-lxs , @RomneyDa , and @joshavant . Stay online during certificate renewals. The Gateway keeps serving its working TLS certificate if a replacement is incomplete, not yet valid, or issued by an unexpected authority ( #212012 , #212733 , #212526 ; related #211996 , #212714 , #212514 ) Thanks @daniel-lxs . Update without losing bundled...",
-      "category": "ai_tools"
-    },
-    {
-      "title": "n8n@3.6.0",
-      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.6.0",
-      "source": "GitHub Releases · n8n",
-      "tags": [
-        "api_update",
-        "mcp",
-        "developer_tool",
-        "cli_tool",
-        "agent_tool"
+        "funding",
+        "acquisition",
+        "industry_move"
       ],
       "matching_tags": [
-        "api_update",
-        "mcp",
-        "developer_tool",
-        "cli_tool",
-        "agent_tool"
+        "product_launch"
       ],
-      "importance": 0.7,
-      "date": "2026-12-08T10:20:07.000Z",
-      "summary": "3.6.0 (2026-12-08) Bug Fixes AI Agent Node: Fix chat memory save after human-in-the-loop approval ( #45781 ) ( 6f6c543 ) ai-builder, core: Use the default node version, not the latest, in AI builders ( #46032 ) ( 6ef994a ) ai-builder: Block temperature with a reasoning effort on OpenAI reasoning models ( #45962 ) ( f927159 ) ai-builder: Clarify the credential destination card and its denial reason ( #46086 ) ( 7cae58d ) ai-builder: Create Assistant workflows through the workflow creation service ( #46543 ) ( 25a74b7 ) ai-builder: Gate the Assistant agent-builder mode by project...",
-      "category": "ai_tools"
+      "importance": 0.35,
+      "date": "2026-12-09T16:30:00.000Z",
+      "summary": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country.",
+      "category": "industry-media"
     },
     {
-      "title": "beta",
-      "url": "https://github.com/n8n-io/n8n/releases/tag/beta",
-      "source": "GitHub Releases · n8n",
+      "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+      "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+      "source": "TechCrunch AI",
       "tags": [
-        "api_update",
-        "mcp",
-        "developer_tool",
-        "cli_tool",
-        "agent_tool"
-      ],
-      "matching_tags": [
-        "api_update",
-        "mcp",
-        "developer_tool",
-        "cli_tool",
-        "agent_tool"
-      ],
-      "importance": 0.7,
-      "date": "2026-12-08T10:18:03.000Z",
-      "summary": "3.6.0 (2026-12-08) Bug Fixes AI Agent Node: Fix chat memory save after human-in-the-loop approval ( #45781 ) ( 6f6c543 ) ai-builder, core: Use the default node version, not the latest, in AI builders ( #46032 ) ( 6ef994a ) ai-builder: Block temperature with a reasoning effort on OpenAI reasoning models ( #45962 ) ( f927159 ) ai-builder: Clarify the credential destination card and its denial reason ( #46086 ) ( 7cae58d ) ai-builder: Create Assistant workflows through the workflow creation service ( #46543 ) ( 25a74b7 ) ai-builder: Gate the Assistant agent-builder mode by project...",
-      "category": "ai_tools"
-    },
-    {
-      "title": "Release v0.29.6",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.6",
-      "source": "GitHub Releases · Qwen Code",
-      "tags": [
-        "api_update",
-        "mcp",
-        "developer_tool",
-        "cli_tool",
-        "tool_update"
-      ],
-      "matching_tags": [
-        "api_update",
-        "mcp",
-        "developer_tool",
-        "cli_tool",
-        "tool_update"
-      ],
-      "importance": 0.7,
-      "date": "2026-12-07T16:15:07.000Z",
-      "summary": "Highlights Extension subagents can declare a compile-time-validated maxTurns limit enforced as a per-Turn model-round cap. ( #19280 ) Hosted Harness reliability: dead session holders close queued prompts immediately, late replies are rejected, and recovered Turns count toward limits. ( #19302 , #19385 , #19313 ) Hosted streaming and journal performance: assistant text batches into fewer journal commits and redundant JSON re-validation and store reads are cut. ( #19314 , #19305 , #19316 , #19328 ) Session catalog and restore fixes: scanning extends past 64 KiB up to 1 MiB, and cold restore...",
-      "category": "ai_tools"
-    },
-    {
-      "title": "openclaw 2026.12.5",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.5",
-      "source": "GitHub Releases · OpenClaw",
-      "tags": [
-        "mcp",
+        "announcement",
         "product_launch",
-        "developer_tool",
-        "cli_tool"
+        "funding",
+        "acquisition",
+        "industry_move"
       ],
       "matching_tags": [
-        "mcp",
+        "product_launch"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-09T15:25:26.000Z",
+      "summary": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+      "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+      "source": "TechCrunch AI",
+      "tags": [
+        "announcement",
         "product_launch",
-        "developer_tool",
-        "cli_tool"
-      ],
-      "importance": 0.7,
-      "date": "2026-12-08T13:43:11.000Z",
-      "summary": "2026.12.5 Highlights Gateway certificate renewals keep clients connected. The Gateway keeps serving its last usable certificate while a replacement chain is not yet valid, has expired, or is not suitable for server authentication. ( #212733 , #212837 , #212941 , #213287 , #213851 , #213953 ; #212714 , #212828 , #212927 , #213279 , #213840 , #213906 ) Thanks @daniel-lxs . Tool permissions follow the session. Direct Gateway requests, MCP Apps, ACP agents, and phone-call tools respect the policies of the sessions and agents that use them, and sandbox-required sessions stay off paired...",
-      "category": "ai_tools"
-    },
-    {
-      "title": "openclaw 2026.12.4",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.4",
-      "source": "GitHub Releases · OpenClaw",
-      "tags": [
-        "product_launch",
-        "developer_tool",
-        "cli_tool",
-        "tool_update"
+        "funding",
+        "acquisition",
+        "industry_move"
       ],
       "matching_tags": [
-        "product_launch",
-        "developer_tool",
-        "cli_tool",
-        "tool_update"
+        "product_launch"
       ],
-      "importance": 0.7,
-      "date": "2026-12-08T05:28:08.000Z",
-      "summary": "OpenClaw v2026.12.4 204 commits · 167 pull requests · 46 contributors Changes included in this release The release notes and changelog contain the same content, presented in two formats: Release notes — formatted for people. Changelog — plain Markdown for AI agents and tools. Thanks @651juan @Alix-007 @anmol0b @Anurag-5ingh @ArthurNie @daniel-lxs @dr1rrb @eleqtrizit @EmilienM @etzelm @evemorgen @felixjai @freeqaz-openai @garyholmgren @hpyhandsome @IsaiahStapleton @jacobtomlinson @jalehman @jerame20 @JGSphaela @jiaojiaming @joshavant @KelTech-Services @kitiyeung @LifeViwer @LiuwqGit...",
-      "category": "ai_tools"
-    },
-    {
-      "title": "Release v0.29.6-nightly.20261207.38f7c8bf",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.6-nightly.20261207.38f7c8bf",
-      "source": "GitHub Releases · Qwen Code",
-      "tags": [
-        "mcp",
-        "developer_tool",
-        "cli_tool",
-        "tool_update"
-      ],
-      "matching_tags": [
-        "mcp",
-        "developer_tool",
-        "cli_tool",
-        "tool_update"
-      ],
-      "importance": 0.7,
-      "date": "2026-12-07T22:30:41.000Z",
-      "summary": "What's Changed feat(managed-agent): enforce maxTurns for extension subagents by @doudouOUC in #19280 perf(managed-agent): deliver Hosted prompts only into free Harness Turn slots by @doudouOUC in #19289 feat(release): add linux-riscv64 native package for session-scan by @wenshao in #19284 perf(verify-pr): add cached standalone PR clone helper by @wenshao in #19136 docs(web-shell): link mobile composer screenshots from both designs by @Barzabel in #19122 Add extract tool to SerpApi in web search by @pulkitchowdry in #18647 fix(cli): restore the hosted tool turn file-size limit by...",
-      "category": "ai_tools"
-    },
-    {
-      "title": "pnpm 12.28",
-      "url": "https://github.com/pnpm/pnpm/releases/tag/v12.28.0",
-      "source": "GitHub Releases · pnpm",
-      "tags": [
-        "product_launch",
-        "developer_tool",
-        "cli_tool",
-        "tool_update"
-      ],
-      "matching_tags": [
-        "product_launch",
-        "developer_tool",
-        "cli_tool",
-        "tool_update"
-      ],
-      "importance": 0.7,
-      "date": "2026-12-07T21:14:40.000Z",
-      "summary": "This release installs aqua: and gh-release: tools globally, shows progress while pnpm resolves peer dependencies, and warns about settings that pnpm 13 will not read. It carries a security fix for a stack overflow that crafted JSON could trigger. Minor Changes pnpm add -g installs aqua: and gh-release: tools, such as pnpm add -g just@aqua:casey/just . Their commands are linked into the global bin directory as executables, and pnpm update -g , pnpm remove -g , pnpm list -g , and pnpm outdated -g handle them. pnpm now warns about settings in pnpm-workspace.yaml that pnpm 13 will not read,...",
-      "category": "ai_tools"
-    },
-    {
-      "title": "Qwen Code Desktop v0.29.6",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.29.6",
-      "source": "GitHub Releases · Qwen Code",
-      "tags": [
-        "mcp",
-        "developer_tool",
-        "cli_tool",
-        "tool_update"
-      ],
-      "matching_tags": [
-        "mcp",
-        "developer_tool",
-        "cli_tool",
-        "tool_update"
-      ],
-      "importance": 0.7,
-      "date": "2026-12-07T16:51:43.000Z",
-      "summary": "What's Changed feat(managed-agent): enforce maxTurns for extension subagents by @doudouOUC in #19280 perf(managed-agent): deliver Hosted prompts only into free Harness Turn slots by @doudouOUC in #19289 feat(release): add linux-riscv64 native package for session-scan by @wenshao in #19284 perf(verify-pr): add cached standalone PR clone helper by @wenshao in #19136 docs(web-shell): link mobile composer screenshots from both designs by @Barzabel in #19122 Add extract tool to SerpApi in web search by @pulkitchowdry in #18647 fix(cli): restore the hosted tool turn file-size limit by...",
-      "category": "ai_tools"
-    },
-    {
-      "title": "SDK TypeScript Release v0.1.47",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.47",
-      "source": "GitHub Releases · Qwen Code",
-      "tags": [
-        "api_update",
-        "github_release",
-        "developer_tool",
-        "cli_tool"
-      ],
-      "matching_tags": [
-        "api_update",
-        "github_release",
-        "developer_tool",
-        "cli_tool"
-      ],
-      "importance": 0.7,
-      "date": "2026-12-07T16:47:03.000Z",
-      "summary": "Bundled CLI Version This SDK release bundles CLI version: 0.29.6 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.29.5 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.29.4 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI 0.29.3 , built from the v0.29.3 source tag. The package was published to npm by the original release run . This GitHub release records that published version.",
-      "category": "ai_tools"
-    },
-    {
-      "title": "openclaw 2026.12.6-beta.3",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.6-beta.3",
-      "source": "GitHub Releases · OpenClaw",
-      "tags": [
-        "product_launch",
-        "developer_tool",
-        "cli_tool"
-      ],
-      "matching_tags": [
-        "product_launch",
-        "developer_tool",
-        "cli_tool"
-      ],
-      "importance": 0.7,
-      "date": "2026-12-08T07:59:03.000Z",
-      "summary": "2026.12.6-beta.3 Highlights More reliable sessions. Fresh cloud sessions keep their first queued turn, child waits stay closed after the requester finishes, and large session lists return complete pages ( #214186 , #213880 , #212095 ) Authored by @steipete . Thanks @daniel-lxs and @vincentkoc . More reliable installs and updates. Git installs verify the requested commit, npm installs stay on the selected registry and beta version, and a second OpenClaw installation no longer causes a false update refusal ( #212160 , #212158 , #212575 , #212572 , #213188 , #213510 , #213501 ) Thanks...",
-      "category": "ai_tools"
-    },
-    {
-      "title": "v1.62.0",
-      "url": "https://github.com/aaif-goose/goose/releases/tag/v1.62.0",
-      "source": "GitHub Releases · Goose",
-      "tags": [
-        "api_update",
-        "mcp",
-        "cli_tool"
-      ],
-      "matching_tags": [
-        "api_update",
-        "mcp",
-        "cli_tool"
-      ],
-      "importance": 0.7,
-      "date": "2026-12-07T16:09:32.000Z",
-      "summary": "✨ Features Show verified elicitation requesters in CLI #13926 Show verified elicitation requester in desktop #13922 Reuse existing window for recipe deep links #12919 Report the active run in session info (ACP) #12095 Add OPENAI_DAYBREAK to send access_programs.cyber #13854 Warn when reasoning consumes the output-token budget #11551 🐛 Bug Fixes Emit buffered tool call on [DONE] #13788 Preserve tool errors across session reloads #13946 Honor disabled extensions on session resume #13958 Include reasoning tokens reported outside completion_tokens (OpenAI) #13974 Handle output token limit...",
-      "category": "ai_tools"
-    },
-    {
-      "title": "v16.6.0-canary.7",
-      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.7",
-      "source": "GitHub Releases · Next.js 15",
-      "tags": [
-        "api_update",
-        "developer_tool",
-        "tool_update"
-      ],
-      "matching_tags": [
-        "api_update",
-        "developer_tool",
-        "tool_update"
-      ],
-      "importance": 0.7,
-      "date": "2026-12-07T16:04:17.000Z",
-      "summary": "Core Changes Enable lazy dynamic imports by default in development: #102863 Keep HMR working when a page reconnects before its old socket closes: #102853 Fix --debug-build-paths for dynamic segments on Windows: #102941 Avoid unused route handler imports in generated validators: #100045 docs: add an API reference page for next/dynamic: #102647 Add preload() to next/dynamic components: #102571 fix: include deployment ID on Server Action responses: #102634 Misc Changes Set the Turbopack ECMAScript runtime package license to MIT: #102984 Fix webpack loader worker pool splitting introduced in...",
-      "category": "ai_tools"
-    },
-    {
-      "title": "Release v0.73.0-nightly.20261208.g1de1add13",
-      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261208.g1de1add13",
-      "source": "GitHub Releases · Gemini CLI",
-      "tags": [
-        "cli_tool",
-        "tool_update"
-      ],
-      "matching_tags": [
-        "cli_tool",
-        "tool_update"
-      ],
-      "importance": 0.8999999999999999,
-      "date": "2026-12-08T01:25:09.000Z",
-      "summary": "What's Changed chore(gcp): tag superseded sandbox images with update-available lifecycle tags by @DavidAPierce in #30629 Full Changelog : v0.73.0-nightly.20261207.g8ba1fdb29...v0.73.0-nightly.20261208.g1de1add13",
-      "category": "ai_tools"
+      "importance": 0.35,
+      "date": "2026-12-09T14:30:00.000Z",
+      "summary": "Google has launched its own breed of cute little AI helpers.",
+      "category": "industry-media"
     }
   ]
 }
