@@ -1,392 +1,328 @@
 {
-  "generated": "2026-12-08T16:46:14.698Z",
+  "generated": "2026-12-08T17:48:31.712Z",
   "site": "Stack Scout",
-  "acquisition": {
-    "status": "healthy",
-    "attempted": 14,
-    "succeeded": 14,
-    "failed": 0,
-    "sources": [
-      {
-        "id": "techcrunch-ai",
-        "name": "TechCrunch AI",
-        "required": false,
-        "outcome": "success"
-      },
-      {
-        "id": "the-verge-ai",
-        "name": "The Verge AI",
-        "required": false,
-        "outcome": "success"
-      },
-      {
-        "id": "ars-technica-ai",
-        "name": "Ars Technica AI",
-        "required": false,
-        "outcome": "success"
-      },
-      {
-        "id": "anthropic-news",
-        "name": "Anthropic News",
-        "required": false,
-        "outcome": "success"
-      },
-      {
-        "id": "deepmind-blog",
-        "name": "Google DeepMind Blog",
-        "required": false,
-        "outcome": "success"
-      },
-      {
-        "id": "meta-ai-blog",
-        "name": "Meta AI Blog",
-        "required": false,
-        "outcome": "success"
-      },
-      {
-        "id": "hugging-face-blog",
-        "name": "Hugging Face Blog",
-        "required": false,
-        "outcome": "success"
-      },
-      {
-        "id": "huggingnews",
-        "name": "HuggingNews",
-        "required": false,
-        "outcome": "success"
-      },
-      {
-        "id": "mit-technology-review-ai",
-        "name": "MIT Technology Review AI",
-        "required": false,
-        "outcome": "success"
-      },
-      {
-        "id": "arxiv-cs-ai",
-        "name": "arXiv cs.AI",
-        "required": false,
-        "outcome": "success"
-      },
-      {
-        "id": "arxiv-cs-lg",
-        "name": "arXiv cs.LG",
-        "required": false,
-        "outcome": "success"
-      },
-      {
-        "id": "venturebeat-ai",
-        "name": "VentureBeat AI",
-        "required": false,
-        "outcome": "success"
-      },
-      {
-        "id": "digg-ai",
-        "name": "Digg AI",
-        "required": false,
-        "outcome": "success"
-      },
-      {
-        "id": "bens-bites",
-        "name": "Ben's Bites",
-        "required": false,
-        "outcome": "success"
-      }
-    ]
-  },
   "article_count": 15,
   "articles": [
     {
-      "title": "redp314 says a custom Qwen4 engine runs in 6 GB on a Galaxy Z Fold 8",
-      "url": "https://www.digg.com/ai/vhijbs7p",
-      "source": "Digg AI",
+      "title": "v2.1.339",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
+      "source": "GitHub: Claude Code releases",
       "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-08T16:34:21.891Z",
-      "summary": "redp314 reports roughly 22 tokens per second with a C engine built for the phone’s NPU.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Meta’s Muse Ember 1.1 gives AI busywork a price cut",
-      "url": "https://www.digg.com/ai/xzeovsjr",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-08T16:21:32.648Z",
-      "summary": "The update brings lower token prices and a free API week; Meta also claims better agent, coding and multimodal performance.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Nori launches an AI agent to help families manage their everyday lives",
-      "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
-      "source": "TechCrunch AI",
-      "tags": [
-        "announcement",
+        "api_update",
+        "mcp",
         "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
+        "developer_tool",
+        "cli_tool",
+        "tool_update",
+        "agent_tool"
       ],
       "matching_tags": [
-        "product_launch"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-08T16:00:00.000Z",
-      "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
-      "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
-      "source": "TechCrunch AI",
-      "tags": [
-        "announcement",
+        "api_update",
+        "mcp",
         "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
+        "developer_tool",
+        "cli_tool",
+        "tool_update",
+        "agent_tool"
       ],
-      "matching_tags": [
-        "product_launch"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-08T16:00:00.000Z",
-      "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
-      "category": "industry-media"
+      "importance": 0.8999999999999999,
+      "date": "2026-12-07T21:23:46.000Z",
+      "summary": "What's changed Added Haiku 5.5 to /model on Bedrock, Vertex and Foundry Added a prompt in the terminal before a conversation continues on a different account or organization than it started on, with options to exit, change login or continue in a copy Added a \"don't ask again\" choice to the \"This session belongs to another account\" dialog, and CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG=1 to turn the dialog off ( #113656 ) Added Remote Control, /background and /fork to Code Mode Added View live output to running commands in Remote Control sessions Added a warning that auto mode's built-in safety...",
+      "category": "ai_tools"
     },
     {
-      "title": "FormalGen brings a proof checker to AI’s scientific LEGO set",
-      "url": "https://www.digg.com/ai/bjkdpwyf",
-      "source": "Digg AI",
+      "title": "openclaw 2026.12.6-beta.2",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.6-beta.2",
+      "source": "GitHub Releases · OpenClaw",
       "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-08T15:58:19.242Z",
-      "summary": "Buehler says FormalGen generated nearly 60,000 chains of physical laws, with mathematical checks that don’t replace physical testing.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Nvidia keeps finding out about chip diversion from journalists",
-      "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
-      "source": "TechCrunch AI",
-      "tags": [
-        "announcement",
+        "api_update",
+        "mcp",
         "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
+        "developer_tool",
+        "cli_tool",
+        "tool_update"
       ],
       "matching_tags": [
-        "product_launch"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-08T15:47:40.000Z",
-      "summary": "Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025",
-      "category": "industry-media"
-    },
-    {
-      "title": "Roblox brings its AI game creation tool Build to the US",
-      "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
-      "source": "TechCrunch AI",
-      "tags": [
-        "announcement",
+        "api_update",
+        "mcp",
         "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
+        "developer_tool",
+        "cli_tool",
+        "tool_update"
       ],
-      "matching_tags": [
-        "product_launch"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-08T15:41:08.000Z",
-      "summary": "Roblox says Build has been used by more than 1.3 million players who have used it create more than 300,000 games.",
-      "category": "industry-media"
+      "importance": 0.7,
+      "date": "2026-12-08T05:37:21.000Z",
+      "summary": "2026.12.6-beta.2 Highlights Keep chats going through a restart. OpenClaw preserves acknowledged follow-ups and child-agent results, and resumed work stays within the original requester's access ( #211352 , #212145 , #212137 ; related #211337 ) Thanks @daniel-lxs , @RomneyDa , and @joshavant . Stay online during certificate renewals. The Gateway keeps serving its working TLS certificate if a replacement is incomplete, not yet valid, or issued by an unexpected authority ( #212012 , #212733 , #212526 ; related #211996 , #212714 , #212514 ) Thanks @daniel-lxs . Update without losing bundled...",
+      "category": "ai_tools"
     },
     {
-      "title": "LoopMap’s 3D reconstruction trick: let the transformer try again",
-      "url": "https://www.digg.com/ai/m6axna7a",
-      "source": "Digg AI",
+      "title": "n8n@3.6.0",
+      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.6.0",
+      "source": "GitHub Releases · n8n",
       "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
+        "api_update",
+        "mcp",
+        "developer_tool",
+        "cli_tool",
+        "agent_tool"
       ],
       "matching_tags": [
-        "open_source"
+        "api_update",
+        "mcp",
+        "developer_tool",
+        "cli_tool",
+        "agent_tool"
       ],
-      "importance": 0.35,
-      "date": "2026-12-08T15:25:51.975Z",
-      "summary": "The researchers report accuracy gains across 23 datasets by looping a shared model, rather than stopping after one pass.",
-      "category": "industry-media"
+      "importance": 0.7,
+      "date": "2026-12-08T10:20:07.000Z",
+      "summary": "3.6.0 (2026-12-08) Bug Fixes AI Agent Node: Fix chat memory save after human-in-the-loop approval ( #45781 ) ( 6f6c543 ) ai-builder, core: Use the default node version, not the latest, in AI builders ( #46032 ) ( 6ef994a ) ai-builder: Block temperature with a reasoning effort on OpenAI reasoning models ( #45962 ) ( f927159 ) ai-builder: Clarify the credential destination card and its denial reason ( #46086 ) ( 7cae58d ) ai-builder: Create Assistant workflows through the workflow creation service ( #46543 ) ( 25a74b7 ) ai-builder: Gate the Assistant agent-builder mode by project...",
+      "category": "ai_tools"
     },
     {
-      "title": "NeurIPS honors a 2017 AI memory paper. Hold the victory lap.",
-      "url": "https://www.digg.com/ai/df478h1n",
-      "source": "Digg AI",
+      "title": "beta",
+      "url": "https://github.com/n8n-io/n8n/releases/tag/beta",
+      "source": "GitHub Releases · n8n",
       "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
+        "api_update",
+        "mcp",
+        "developer_tool",
+        "cli_tool",
+        "agent_tool"
       ],
       "matching_tags": [
-        "open_source"
+        "api_update",
+        "mcp",
+        "developer_tool",
+        "cli_tool",
+        "agent_tool"
       ],
-      "importance": 0.35,
-      "date": "2026-12-08T15:12:12.248Z",
-      "summary": "The Sejnowski-Hinton Prize recognizes elastic weight consolidation; coauthor Raia Hadsell says continual learning remains unsolved.",
-      "category": "industry-media"
+      "importance": 0.7,
+      "date": "2026-12-08T10:18:03.000Z",
+      "summary": "3.6.0 (2026-12-08) Bug Fixes AI Agent Node: Fix chat memory save after human-in-the-loop approval ( #45781 ) ( 6f6c543 ) ai-builder, core: Use the default node version, not the latest, in AI builders ( #46032 ) ( 6ef994a ) ai-builder: Block temperature with a reasoning effort on OpenAI reasoning models ( #45962 ) ( f927159 ) ai-builder: Clarify the credential destination card and its denial reason ( #46086 ) ( 7cae58d ) ai-builder: Create Assistant workflows through the workflow creation service ( #46543 ) ( 25a74b7 ) ai-builder: Gate the Assistant agent-builder mode by project...",
+      "category": "ai_tools"
     },
     {
-      "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
-      "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
-      "source": "TechCrunch AI",
+      "title": "Release v0.29.6",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.6",
+      "source": "GitHub Releases · Qwen Code",
       "tags": [
-        "announcement",
+        "api_update",
+        "mcp",
+        "developer_tool",
+        "cli_tool",
+        "tool_update"
+      ],
+      "matching_tags": [
+        "api_update",
+        "mcp",
+        "developer_tool",
+        "cli_tool",
+        "tool_update"
+      ],
+      "importance": 0.7,
+      "date": "2026-12-07T16:15:07.000Z",
+      "summary": "Highlights Extension subagents can declare a compile-time-validated maxTurns limit enforced as a per-Turn model-round cap. ( #19280 ) Hosted Harness reliability: dead session holders close queued prompts immediately, late replies are rejected, and recovered Turns count toward limits. ( #19302 , #19385 , #19313 ) Hosted streaming and journal performance: assistant text batches into fewer journal commits and redundant JSON re-validation and store reads are cut. ( #19314 , #19305 , #19316 , #19328 ) Session catalog and restore fixes: scanning extends past 64 KiB up to 1 MiB, and cold restore...",
+      "category": "ai_tools"
+    },
+    {
+      "title": "openclaw 2026.12.5",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.5",
+      "source": "GitHub Releases · OpenClaw",
+      "tags": [
+        "mcp",
         "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
+        "developer_tool",
+        "cli_tool"
       ],
       "matching_tags": [
-        "product_launch"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-08T15:01:22.000Z",
-      "summary": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Vanta says it hit $400 million ARR—and put AI on screenshot duty",
-      "url": "https://www.digg.com/ai/pldhlea2",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-08T14:56:43.411Z",
-      "summary": "Vanta reports a seven-month jump from $300 million to $400 million in annual recurring revenue, alongside rising AI usage.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Microsoft wants AI safety rules with an actual stop button",
-      "url": "https://www.digg.com/ai/owv04a3a",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-08T14:30:31.098Z",
-      "summary": "The company wants legislation in the first half of 2027, including government evaluations and power to halt dangerous frontier releases.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Google and Kaggle open sign-ups for an AI agent reality check",
-      "url": "https://www.digg.com/ai/vszhy6mb",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-08T14:28:56.942Z",
-      "summary": "The free, five-day online AI Evaluation Intensive runs January 25–29, 2027, for developers with agent-building experience.",
-      "category": "industry-media"
-    },
-    {
-      "title": "I dunno why I make some things",
-      "url": "https://www.bensbites.com/p/i-dunno-why-i-make-some-things",
-      "source": "Ben's Bites",
-      "tags": [
-        "announcement",
+        "mcp",
         "product_launch",
-        "industry_move",
-        "open_source"
+        "developer_tool",
+        "cli_tool"
+      ],
+      "importance": 0.7,
+      "date": "2026-12-08T13:43:11.000Z",
+      "summary": "2026.12.5 Highlights Gateway certificate renewals keep clients connected. The Gateway keeps serving its last usable certificate while a replacement chain is not yet valid, has expired, or is not suitable for server authentication. ( #212733 , #212837 , #212941 , #213287 , #213851 , #213953 ; #212714 , #212828 , #212927 , #213279 , #213840 , #213906 ) Thanks @daniel-lxs . Tool permissions follow the session. Direct Gateway requests, MCP Apps, ACP agents, and phone-call tools respect the policies of the sessions and agents that use them, and sandbox-required sessions stay off paired...",
+      "category": "ai_tools"
+    },
+    {
+      "title": "openclaw 2026.12.4",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.4",
+      "source": "GitHub Releases · OpenClaw",
+      "tags": [
+        "product_launch",
+        "developer_tool",
+        "cli_tool",
+        "tool_update"
       ],
       "matching_tags": [
         "product_launch",
-        "open_source"
+        "developer_tool",
+        "cli_tool",
+        "tool_update"
       ],
-      "importance": 0.35,
-      "date": "2026-12-08T14:02:42.000Z",
-      "summary": "But it’s not procrastination....",
-      "category": "newsletter"
+      "importance": 0.7,
+      "date": "2026-12-08T05:28:08.000Z",
+      "summary": "OpenClaw v2026.12.4 204 commits · 167 pull requests · 46 contributors Changes included in this release The release notes and changelog contain the same content, presented in two formats: Release notes — formatted for people. Changelog — plain Markdown for AI agents and tools. Thanks @651juan @Alix-007 @anmol0b @Anurag-5ingh @ArthurNie @daniel-lxs @dr1rrb @eleqtrizit @EmilienM @etzelm @evemorgen @felixjai @freeqaz-openai @garyholmgren @hpyhandsome @IsaiahStapleton @jacobtomlinson @jalehman @jerame20 @JGSphaela @jiaojiaming @joshavant @KelTech-Services @kitiyeung @LifeViwer @LiuwqGit...",
+      "category": "ai_tools"
     },
     {
-      "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
-      "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
-      "source": "TechCrunch AI",
+      "title": "Release v0.29.6-nightly.20261207.38f7c8bf",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.6-nightly.20261207.38f7c8bf",
+      "source": "GitHub Releases · Qwen Code",
       "tags": [
-        "announcement",
-        "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
+        "mcp",
+        "developer_tool",
+        "cli_tool",
+        "tool_update"
       ],
       "matching_tags": [
-        "product_launch"
+        "mcp",
+        "developer_tool",
+        "cli_tool",
+        "tool_update"
       ],
-      "importance": 0.35,
-      "date": "2026-12-08T14:00:00.000Z",
-      "summary": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats.",
-      "category": "industry-media"
+      "importance": 0.7,
+      "date": "2026-12-07T22:30:41.000Z",
+      "summary": "What's Changed feat(managed-agent): enforce maxTurns for extension subagents by @doudouOUC in #19280 perf(managed-agent): deliver Hosted prompts only into free Harness Turn slots by @doudouOUC in #19289 feat(release): add linux-riscv64 native package for session-scan by @wenshao in #19284 perf(verify-pr): add cached standalone PR clone helper by @wenshao in #19136 docs(web-shell): link mobile composer screenshots from both designs by @Barzabel in #19122 Add extract tool to SerpApi in web search by @pulkitchowdry in #18647 fix(cli): restore the hosted tool turn file-size limit by...",
+      "category": "ai_tools"
+    },
+    {
+      "title": "pnpm 12.28",
+      "url": "https://github.com/pnpm/pnpm/releases/tag/v12.28.0",
+      "source": "GitHub Releases · pnpm",
+      "tags": [
+        "product_launch",
+        "developer_tool",
+        "cli_tool",
+        "tool_update"
+      ],
+      "matching_tags": [
+        "product_launch",
+        "developer_tool",
+        "cli_tool",
+        "tool_update"
+      ],
+      "importance": 0.7,
+      "date": "2026-12-07T21:14:40.000Z",
+      "summary": "This release installs aqua: and gh-release: tools globally, shows progress while pnpm resolves peer dependencies, and warns about settings that pnpm 13 will not read. It carries a security fix for a stack overflow that crafted JSON could trigger. Minor Changes pnpm add -g installs aqua: and gh-release: tools, such as pnpm add -g just@aqua:casey/just . Their commands are linked into the global bin directory as executables, and pnpm update -g , pnpm remove -g , pnpm list -g , and pnpm outdated -g handle them. pnpm now warns about settings in pnpm-workspace.yaml that pnpm 13 will not read,...",
+      "category": "ai_tools"
+    },
+    {
+      "title": "Qwen Code Desktop v0.29.6",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.29.6",
+      "source": "GitHub Releases · Qwen Code",
+      "tags": [
+        "mcp",
+        "developer_tool",
+        "cli_tool",
+        "tool_update"
+      ],
+      "matching_tags": [
+        "mcp",
+        "developer_tool",
+        "cli_tool",
+        "tool_update"
+      ],
+      "importance": 0.7,
+      "date": "2026-12-07T16:51:43.000Z",
+      "summary": "What's Changed feat(managed-agent): enforce maxTurns for extension subagents by @doudouOUC in #19280 perf(managed-agent): deliver Hosted prompts only into free Harness Turn slots by @doudouOUC in #19289 feat(release): add linux-riscv64 native package for session-scan by @wenshao in #19284 perf(verify-pr): add cached standalone PR clone helper by @wenshao in #19136 docs(web-shell): link mobile composer screenshots from both designs by @Barzabel in #19122 Add extract tool to SerpApi in web search by @pulkitchowdry in #18647 fix(cli): restore the hosted tool turn file-size limit by...",
+      "category": "ai_tools"
+    },
+    {
+      "title": "SDK TypeScript Release v0.1.47",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.47",
+      "source": "GitHub Releases · Qwen Code",
+      "tags": [
+        "api_update",
+        "github_release",
+        "developer_tool",
+        "cli_tool"
+      ],
+      "matching_tags": [
+        "api_update",
+        "github_release",
+        "developer_tool",
+        "cli_tool"
+      ],
+      "importance": 0.7,
+      "date": "2026-12-07T16:47:03.000Z",
+      "summary": "Bundled CLI Version This SDK release bundles CLI version: 0.29.6 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.29.5 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.29.4 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI 0.29.3 , built from the v0.29.3 source tag. The package was published to npm by the original release run . This GitHub release records that published version.",
+      "category": "ai_tools"
+    },
+    {
+      "title": "openclaw 2026.12.6-beta.3",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.6-beta.3",
+      "source": "GitHub Releases · OpenClaw",
+      "tags": [
+        "product_launch",
+        "developer_tool",
+        "cli_tool"
+      ],
+      "matching_tags": [
+        "product_launch",
+        "developer_tool",
+        "cli_tool"
+      ],
+      "importance": 0.7,
+      "date": "2026-12-08T07:59:03.000Z",
+      "summary": "2026.12.6-beta.3 Highlights More reliable sessions. Fresh cloud sessions keep their first queued turn, child waits stay closed after the requester finishes, and large session lists return complete pages ( #214186 , #213880 , #212095 ) Authored by @steipete . Thanks @daniel-lxs and @vincentkoc . More reliable installs and updates. Git installs verify the requested commit, npm installs stay on the selected registry and beta version, and a second OpenClaw installation no longer causes a false update refusal ( #212160 , #212158 , #212575 , #212572 , #213188 , #213510 , #213501 ) Thanks...",
+      "category": "ai_tools"
+    },
+    {
+      "title": "v1.62.0",
+      "url": "https://github.com/aaif-goose/goose/releases/tag/v1.62.0",
+      "source": "GitHub Releases · Goose",
+      "tags": [
+        "api_update",
+        "mcp",
+        "cli_tool"
+      ],
+      "matching_tags": [
+        "api_update",
+        "mcp",
+        "cli_tool"
+      ],
+      "importance": 0.7,
+      "date": "2026-12-07T16:09:32.000Z",
+      "summary": "✨ Features Show verified elicitation requesters in CLI #13926 Show verified elicitation requester in desktop #13922 Reuse existing window for recipe deep links #12919 Report the active run in session info (ACP) #12095 Add OPENAI_DAYBREAK to send access_programs.cyber #13854 Warn when reasoning consumes the output-token budget #11551 🐛 Bug Fixes Emit buffered tool call on [DONE] #13788 Preserve tool errors across session reloads #13946 Honor disabled extensions on session resume #13958 Include reasoning tokens reported outside completion_tokens (OpenAI) #13974 Handle output token limit...",
+      "category": "ai_tools"
+    },
+    {
+      "title": "v16.6.0-canary.7",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.7",
+      "source": "GitHub Releases · Next.js 15",
+      "tags": [
+        "api_update",
+        "developer_tool",
+        "tool_update"
+      ],
+      "matching_tags": [
+        "api_update",
+        "developer_tool",
+        "tool_update"
+      ],
+      "importance": 0.7,
+      "date": "2026-12-07T16:04:17.000Z",
+      "summary": "Core Changes Enable lazy dynamic imports by default in development: #102863 Keep HMR working when a page reconnects before its old socket closes: #102853 Fix --debug-build-paths for dynamic segments on Windows: #102941 Avoid unused route handler imports in generated validators: #100045 docs: add an API reference page for next/dynamic: #102647 Add preload() to next/dynamic components: #102571 fix: include deployment ID on Server Action responses: #102634 Misc Changes Set the Turbopack ECMAScript runtime package license to MIT: #102984 Fix webpack loader worker pool splitting introduced in...",
+      "category": "ai_tools"
+    },
+    {
+      "title": "Release v0.73.0-nightly.20261208.g1de1add13",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261208.g1de1add13",
+      "source": "GitHub Releases · Gemini CLI",
+      "tags": [
+        "cli_tool",
+        "tool_update"
+      ],
+      "matching_tags": [
+        "cli_tool",
+        "tool_update"
+      ],
+      "importance": 0.8999999999999999,
+      "date": "2026-12-08T01:25:09.000Z",
+      "summary": "What's Changed chore(gcp): tag superseded sandbox images with update-available lifecycle tags by @DavidAPierce in #30629 Full Changelog : v0.73.0-nightly.20261207.g8ba1fdb29...v0.73.0-nightly.20261208.g1de1add13",
+      "category": "ai_tools"
     }
   ]
 }
