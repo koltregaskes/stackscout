@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T18:59:55.328Z",
+  "generated": "2026-12-10T20:55:56.143Z",
   "site": "Stack Scout",
   "acquisition": {
     "status": "degraded",
@@ -96,8 +96,8 @@
   "article_count": 15,
   "articles": [
     {
-      "title": "World Mechanics says it raised $30M in an a16z-led pre-seed round",
-      "url": "https://www.digg.com/ai/6cbgbhtn",
+      "title": "Bland says Oatmeal-1 is open to everyone, interruptions included",
+      "url": "https://www.digg.com/ai/hbbtlph5",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -111,13 +111,13 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-09T18:56:09.154Z",
-      "summary": "The startup says it’s developing methods to inspect what AI models learn about objects, motion and physics.",
+      "date": "2026-12-10T19:22:55.198Z",
+      "summary": "Bland says Oatmeal-1 tests voice agents with simulated callers who interrupt, mumble, and bring background noise.",
       "category": "industry-media"
     },
     {
-      "title": "D. Scott Phoenix says AI builders fear catastrophe—and keep building anyway",
-      "url": "https://www.digg.com/ai/1z3anhp6",
+      "title": "Async Attention authors say using results late can make attention decoding faster",
+      "url": "https://www.digg.com/ai/bq4r4qmk",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -131,13 +131,13 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-09T18:47:25.860Z",
-      "summary": "Promoting The Second Law, Phoenix argues AI developers keep racing because they fear less-careful rivals.",
+      "date": "2026-12-10T19:20:48.320Z",
+      "summary": "The authors report faster attention decoding with delayed outputs and a 0.3-percentage-point drop in average accuracy.",
       "category": "industry-media"
     },
     {
-      "title": "A creator says their AI-assisted Blu-ray hologram printer works. Cue the swearing.",
-      "url": "https://www.digg.com/ai/8cat5305",
+      "title": "Tom Davidson says he’s joining Safe AI Forum—with a US-China-sized research brief",
+      "url": "https://www.digg.com/ai/gc8nyask",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -151,151 +151,13 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-09T18:25:53.234Z",
-      "summary": "The excited update follows @chiu_hans’s Gemini experiment, but the posts don’t explain the hardware or AI’s exact role.",
+      "date": "2026-12-10T19:19:02.332Z",
+      "summary": "He’s recruiting researchers for AI risk-reduction proposals meant to work for both the US and China, not just on paper.",
       "category": "industry-media"
     },
     {
-      "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
-      "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
-      "source": "TechCrunch AI",
-      "tags": [
-        "announcement",
-        "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "product_launch"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-09T17:50:19.000Z",
-      "summary": "Meta's Muse is now available in Messenger's app and in Messenger on Facebook.",
-      "category": "industry-media"
-    },
-    {
-      "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
-      "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
-      "source": "TechCrunch AI",
-      "tags": [
-        "announcement",
-        "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "product_launch"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-09T17:47:47.000Z",
-      "summary": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Ideogram 4.6 Dev brings open weights, not a commercial free-for-all",
-      "url": "https://www.digg.com/ai/1fsfsmm7",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-09T17:36:44.179Z",
-      "summary": "Ideogram’s downloadable image model promises precise edits, but its model card puts revenue and hosting limits on commercial use.",
-      "category": "industry-media"
-    },
-    {
-      "title": "FLUX 3.1 Video debuts with leaderboard bragging rights—and BFL’s own action-scene caveat",
-      "url": "https://www.digg.com/ai/2w3jb70p",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-09T17:31:04.952Z",
-      "summary": "Intelligence reported two leaderboard wins at launch; BFL says shorter clips with a few references are the sweet spot.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Exa says it raised $500M—and now the web looks too small",
-      "url": "https://www.digg.com/ai/8kw5gmxh",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-09T17:27:02.610Z",
-      "summary": "Exa puts its valuation at $7 billion as its founder targets satellite and subsea data, not just webpages.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Zuzu wants your AI memory to survive an assistant switch",
-      "url": "https://www.digg.com/ai/0816zcnj",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-09T17:25:08.706Z",
-      "summary": "The new assistant promises ChatGPT, Claude and Muse memory imports, plus file exports, with interoperability details still thin.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Google’s Gemini agent starts going global—with AI coworkers to onboard",
-      "url": "https://www.digg.com/ai/g1zgwdg7",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-09T17:17:08.665Z",
-      "summary": "Google announces phased business access, self-serve plans and minis in preview; corporate email is no longer strictly human territory.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "title": "The Open Data Behind Nemotron Models",
+      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
       "source": "Hugging Face Blog",
       "tags": [
         "open_source",
@@ -307,13 +169,13 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-09T17:04:49.000Z",
-      "summary": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+      "date": "2026-12-10T19:15:09.000Z",
+      "summary": "The Open Data Behind Nemotron Models",
       "category": "platform-blog"
     },
     {
-      "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
-      "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+      "title": "Gemini in Chrome can now automatically apply saved AI skills",
+      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
       "source": "TechCrunch AI",
       "tags": [
         "announcement",
@@ -326,51 +188,131 @@
         "product_launch"
       ],
       "importance": 0.35,
-      "date": "2026-12-09T17:00:00.000Z",
-      "summary": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
+      "date": "2026-12-10T18:49:39.000Z",
+      "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
       "category": "industry-media"
     },
     {
-      "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
-      "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
-      "source": "TechCrunch AI",
+      "title": "Zyphra’s ZAYA1.5 races itself—and claims up to 2.1x the decoding speed",
+      "url": "https://www.digg.com/ai/1ire827w",
+      "source": "Digg AI",
       "tags": [
         "announcement",
-        "product_launch",
-        "funding",
-        "acquisition",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
         "industry_move"
       ],
       "matching_tags": [
-        "product_launch"
+        "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-09T16:30:00.000Z",
-      "summary": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country.",
+      "date": "2026-12-10T18:21:16.194Z",
+      "summary": "Zyphra claims ZAYA1.5 decodes up to 2.1x as fast as its autoregressive mode on one Nvidia B200 graphics processor.",
       "category": "industry-media"
     },
     {
-      "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
-      "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
-      "source": "TechCrunch AI",
+      "title": "Meta says one Rubin rack hits 10 million total tokens a second. Don’t drop the “total.”",
+      "url": "https://www.digg.com/ai/t6ya3d30",
+      "source": "Digg AI",
       "tags": [
         "announcement",
-        "product_launch",
-        "funding",
-        "acquisition",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
         "industry_move"
       ],
       "matching_tags": [
-        "product_launch"
+        "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-09T15:25:26.000Z",
-      "summary": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
+      "date": "2026-12-10T18:16:53.753Z",
+      "summary": "Meta’s single-rack claim of 10 million total tokens per second doesn’t establish how fast one chatbot can generate text.",
       "category": "industry-media"
     },
     {
-      "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
-      "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+      "title": "Meta says its brain decoder gets the movie’s gist—not a perfect replay",
+      "url": "https://www.digg.com/ai/44k60203",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-10T17:47:07.044Z",
+      "summary": "Meta says its AI reconstructs movie scenes from brain scans, but the precomputed outputs can omit or invent details.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Lightfield announces an assistant that wants to make the next ping useful",
+      "url": "https://www.digg.com/ai/hyerp1gw",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-10T17:35:51.488Z",
+      "summary": "A new Lightfield assistant aims to surface role-specific priorities for commercial teams, according to a December 10 announcement.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Parallel wants AI agents off browser duty for flights and shopping",
+      "url": "https://www.digg.com/ai/c9jqnns1",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-10T17:31:35.990Z",
+      "summary": "The search expansion covers shopping, flights, hotels and local places, with big speed claims from Parallel’s own tests.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
+      "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
+      "source": "Ars Technica AI",
+      "tags": [
+        "research_paper",
+        "open_source",
+        "hardware",
+        "policy"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-10T17:25:57.000Z",
+      "summary": "Google’s model upgrade promises faster and better answers in Gemini Notebook.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Instinct brings its AI agent to Google Messages with RCS support",
+      "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
       "source": "TechCrunch AI",
       "tags": [
         "announcement",
@@ -383,9 +325,65 @@
         "product_launch"
       ],
       "importance": 0.35,
-      "date": "2026-12-09T14:30:00.000Z",
-      "summary": "Google has launched its own breed of cute little AI helpers.",
+      "date": "2026-12-10T16:39:55.000Z",
+      "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
       "category": "industry-media"
+    },
+    {
+      "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+      "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+      "source": "TechCrunch AI",
+      "tags": [
+        "announcement",
+        "product_launch",
+        "funding",
+        "acquisition",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "product_launch"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-10T16:00:00.000Z",
+      "summary": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+      "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+      "source": "TechCrunch AI",
+      "tags": [
+        "announcement",
+        "product_launch",
+        "funding",
+        "acquisition",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "product_launch"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-10T15:20:13.000Z",
+      "summary": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Training the next Olmo with Google Cloud TPUs",
+      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "source": "Hugging Face Blog",
+      "tags": [
+        "open_source",
+        "model_release",
+        "tool_use",
+        "agentic_framework"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-10T15:05:52.000Z",
+      "summary": "Training the next Olmo with Google Cloud TPUs",
+      "category": "platform-blog"
     }
   ]
 }
