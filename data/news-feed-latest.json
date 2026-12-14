@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T19:58:23.525Z",
+  "generated": "2026-12-14T22:45:39.771Z",
   "site": "Stack Scout",
   "acquisition": {
     "status": "degraded",
@@ -96,8 +96,26 @@
   "article_count": 15,
   "articles": [
     {
-      "title": "@ysu_nlp pitches Symbolic World Models to help AI agents learn on the job",
-      "url": "https://www.digg.com/ai/xth2ejka",
+      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+      "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "source": "Hugging Face Blog",
+      "tags": [
+        "open_source",
+        "model_release",
+        "tool_use",
+        "agentic_framework"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-14T21:49:44.000Z",
+      "summary": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+      "category": "platform-blog"
+    },
+    {
+      "title": "Gemini 4 Neon turned a fake-apocalypse weather check into a survivor search, miu21590 says",
+      "url": "https://www.digg.com/ai/3mbd9t6a",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -111,13 +129,13 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-13T19:39:55.201Z",
-      "summary": "With Symbolic World Models, small models match Opus 5.5 on sophisticated knowledge work at 1/90 the cost, @ysu_nlp claims.",
+      "date": "2026-12-14T21:36:59.494Z",
+      "summary": "miu21590 says Gemini 4 Neon set alarms and sought survivors in a simulated human-extinction scenario.",
       "category": "industry-media"
     },
     {
-      "title": "Claude users’ biggest request is AI safety",
-      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "title": "Perplexity raises at $35 billion valuation with participation from Nvidia",
+      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
       "source": "TechCrunch AI",
       "tags": [
         "announcement",
@@ -130,153 +148,13 @@
         "product_launch"
       ],
       "importance": 0.35,
-      "date": "2026-12-13T19:33:17.000Z",
-      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+      "date": "2026-12-14T20:41:52.000Z",
+      "summary": "Perplexity's pivot to enterprise AI is working.",
       "category": "industry-media"
     },
     {
-      "title": "Gavin Baker criticizes Senate over Chinese farmland purchases",
-      "url": "https://www.digg.com/ai/vc9lp7d9",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-13T19:27:29.791Z",
-      "summary": "Baker argues U.S. restrictions on older GPUs for China clash with the Senate’s approach to farmland purchases.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Cybersecurity stocks soar on a gloomy AI bet",
-      "url": "https://www.digg.com/ai/9ce4l4gj",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-13T18:17:57.265Z",
-      "summary": "Palo Alto Networks, CrowdStrike and Fortinet shares had more than doubled as investors bet AI threats would boost security spending.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Anthropic and OpenAI staff eye compounds on $10M–$20M budgets, Rohan Paul says, citing Fortune",
-      "url": "https://www.digg.com/ai/377g5m49",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-13T17:36:09.836Z",
-      "summary": "Rohan Paul, citing Fortune, says Anthropic and OpenAI employees are seeking gated Bay Area family compounds.",
-      "category": "industry-media"
-    },
-    {
-      "title": "3D AI, short runway: @nmwsharp flagged UW PhD recruitment",
-      "url": "https://www.digg.com/ai/t3tx08mf",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-13T17:36:04.999Z",
-      "summary": "In his December 13, 2026 UW PhD recruitment reminder, @nmwsharp said the deadline was about two days away.",
-      "category": "industry-media"
-    },
-    {
-      "title": "@ziv_ravid says they've hit 10,000 citations—and jokingly thanks the agents",
-      "url": "https://www.digg.com/ai/5sevoc4g",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-13T17:34:01.283Z",
-      "summary": "The celebratory post thanks collaborators, students and mentors before saving its punchline for agents that write and review papers.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Muse Ember 1.1’s early-stopping woes are fixed, says alexandr_wang",
-      "url": "https://www.digg.com/ai/u6wrvbdm",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-13T16:56:48.402Z",
-      "summary": "shenbokui says inference changes address early stopping and cache-hit issues, and gives December 15 as the free-access deadline.",
-      "category": "industry-media"
-    },
-    {
-      "title": "AI-written job applications may push hiring toward referrals, researchers cited by a16z argue",
-      "url": "https://www.digg.com/ai/xokvk97x",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-13T16:42:01.000Z",
-      "summary": "a16z-linked posts, amplified by Polymarket, argue AI-written applications are overwhelming employers and pushing hiring toward referrals, to the detriment of entry-level applicants.",
-      "category": "industry-media"
-    },
-    {
-      "title": "There’s more to the AI viking slop that’s circulating the internet",
-      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
       "source": "TechCrunch AI",
       "tags": [
         "announcement",
@@ -289,13 +167,13 @@
         "product_launch"
       ],
       "importance": 0.35,
-      "date": "2026-12-13T16:00:00.000Z",
-      "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+      "date": "2026-12-14T19:38:11.000Z",
+      "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
       "category": "industry-media"
     },
     {
-      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+      "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
       "source": "TechCrunch AI",
       "tags": [
         "announcement",
@@ -308,13 +186,171 @@
         "product_launch"
       ],
       "importance": 0.35,
-      "date": "2026-12-13T15:00:00.000Z",
-      "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+      "date": "2026-12-14T19:32:28.000Z",
+      "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
       "category": "industry-media"
     },
     {
-      "title": "Google may have paused its work with data labeling startup Mercor",
-      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "title": "AI agent reportedly completes an associate's degree at an accredited online college",
+      "url": "https://www.digg.com/ai/yyfmfiph",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-14T18:54:44.954Z",
+      "summary": "An X user says their AI agent earned an associate's degree at an accredited online college.",
+      "category": "industry-media"
+    },
+    {
+      "title": "GPT-6.3 Astra reconstructed Meghan Markle’s handwriting from 2019 video, @skalskip92 claims",
+      "url": "https://www.digg.com/ai/yyhdm5zv",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-14T18:47:11.624Z",
+      "summary": "Nick Dobos responds: “Ok cool so never write anything on video camera ever again.”",
+      "category": "industry-media"
+    },
+    {
+      "title": "ChatGPT drops the Chat–Work divide. Codex now shares the meter.",
+      "url": "https://www.digg.com/ai/e57y9n5l",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-14T18:41:06.298Z",
+      "summary": "OpenAI’s rollout brings Work tools into chats while pooling ChatGPT and Codex allowances on Plus, Pro and Business.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Claude can now make Home Screen widgets. Yes, even for pickleball.",
+      "url": "https://www.digg.com/ai/qn9iz1ag",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-14T18:40:47.042Z",
+      "summary": "Claude’s widget beta supports iPhone, iPad and Android on paid plans, but background requests to Claude count toward usage limits.",
+      "category": "industry-media"
+    },
+    {
+      "title": "teortaxesTex on a Kling 4.5 Preview demo: “I'm never watching anime again”",
+      "url": "https://www.digg.com/ai/7rrqrduc",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-14T18:29:53.034Z",
+      "summary": "The creator describes a one-image, one-prompt test; Kling separately announced subscriber access to the preview.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Mohit Bansal adds IEEE Fellow to an already crowded résumé",
+      "url": "https://www.digg.com/ai/me0lsx92",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-14T18:20:02.050Z",
+      "summary": "The UNC professor’s citation recognizes multimodal AI foundations, factual language generation and summarization, and model interpretability.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Fish Audio’s Realtime1-Mini has open weights—and takes a beat to say hello",
+      "url": "https://www.digg.com/ai/z0sefu3p",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-14T17:55:17.664Z",
+      "summary": "Fish Audio’s new voice-agent model costs $1.20 per conversation hour, with licensing strings attached to its downloadable weights.",
+      "category": "industry-media"
+    },
+    {
+      "title": "The free Gemini Agent begins rolling out in Gemini app today",
+      "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+      "source": "Ars Technica AI",
+      "tags": [
+        "research_paper",
+        "open_source",
+        "hardware",
+        "policy"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-14T17:00:04.000Z",
+      "summary": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Google’s new Gemini agent takes on Muse and Instinct",
+      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
       "source": "TechCrunch AI",
       "tags": [
         "announcement",
@@ -327,13 +363,13 @@
         "product_launch"
       ],
       "importance": 0.35,
-      "date": "2026-12-12T20:50:56.000Z",
-      "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+      "date": "2026-12-14T17:00:00.000Z",
+      "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
       "category": "industry-media"
     },
     {
-      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+      "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
       "source": "TechCrunch AI",
       "tags": [
         "announcement",
@@ -346,46 +382,8 @@
         "product_launch"
       ],
       "importance": 0.35,
-      "date": "2026-12-12T18:00:00.000Z",
-      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
-      "category": "industry-media"
-    },
-    {
-      "title": "OpenAI reportedly sees major revenue slowdown",
-      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-      "source": "TechCrunch AI",
-      "tags": [
-        "announcement",
-        "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "product_launch"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-12T17:27:55.000Z",
-      "summary": "OpenAI reportedly missed most of its revenue targets in November.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
-      "source": "TechCrunch AI",
-      "tags": [
-        "announcement",
-        "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "product_launch"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-12T00:11:21.000Z",
-      "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+      "date": "2026-12-14T17:00:00.000Z",
+      "summary": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
       "category": "industry-media"
     }
   ]
