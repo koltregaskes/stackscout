@@ -1,0 +1,322 @@
+{
+  "generated": "2026-12-15T05:40:19.697Z",
+  "site": "Stack Scout",
+  "article_count": 15,
+  "articles": [
+    {
+      "title": "Release v0.30.1",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.1",
+      "source": "GitHub Releases · Qwen Code",
+      "tags": [
+        "api_update",
+        "mcp",
+        "product_launch",
+        "developer_tool",
+        "cli_tool",
+        "tool_update"
+      ],
+      "matching_tags": [
+        "api_update",
+        "mcp",
+        "product_launch",
+        "developer_tool",
+        "cli_tool",
+        "tool_update"
+      ],
+      "importance": 0.7,
+      "date": "2026-12-15T05:18:07.000Z",
+      "summary": "Highlights Managed Agent approval modes are now consistent across session creation, readback, and policy changes, with unsupported modes returning the available list. ( #20341 , #20371 ) Web Shell adds stacked sub-session worktrees with PR lineage, batch cleanup wizard, and a Live Monitor Wall for watching 12-20+ sessions at once. ( #20296 , #20427 , #20440 ) Hosted Sessions now load saved arguments, output, diffs, and errors for every expanded tool card, with cached details shown instantly on reopen. ( #20386 , #20486 ) Daemon-served chat markdown now displays remote images, including in...",
+      "category": "ai_tools"
+    },
+    {
+      "title": "v4.0.550",
+      "url": "https://github.com/remotion-dev/remotion/releases/tag/v4.0.550",
+      "source": "GitHub Releases · Remotion",
+      "tags": [
+        "api_update",
+        "mcp",
+        "product_launch",
+        "developer_tool",
+        "cli_tool",
+        "tool_update"
+      ],
+      "matching_tags": [
+        "api_update",
+        "mcp",
+        "product_launch",
+        "developer_tool",
+        "cli_tool",
+        "tool_update"
+      ],
+      "importance": 0.7,
+      "date": "2026-12-14T14:19:08.000Z",
+      "summary": "What's Changed Set markers on the timeline by @JonnyBurger in #13981 @remotion/luts : Add a library of color grade LUTs by @samohovets in #13757 @remotion/captions : Add serializeVtt() for WebVTT export by @niujunr in #13858 @remotion/minimax-code-plugin : Add MiniMax Code plugin by @SaladDay in #13892 Rename Cursor to Grok Build by @JonnyBurger in #13826 @remotion/browser-bundler : Add runtime.selectComposition() to replace createBrowserCompositionObserver() by @samohovets in #13935 @remotion/captions : Count grapheme clusters in ensureMaxCharactersPerLine() by @lutfur-rahman-build in...",
+      "category": "ai_tools"
+    },
+    {
+      "title": "openclaw 2026.12.12-beta.3",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.12-beta.3",
+      "source": "GitHub Releases · OpenClaw",
+      "tags": [
+        "api_update",
+        "mcp",
+        "product_launch",
+        "developer_tool",
+        "cli_tool",
+        "tool_update"
+      ],
+      "matching_tags": [
+        "api_update",
+        "mcp",
+        "product_launch",
+        "developer_tool",
+        "cli_tool",
+        "tool_update"
+      ],
+      "importance": 0.7,
+      "date": "2026-12-14T05:30:00.000Z",
+      "summary": "2026.12.12-beta.3 Highlights Persistent reasoning: Keep GPT-6.3 Astra chats responding when switching Persistent reasoning on or off, restore the deadline when reopening a compacted conversation, and deliver completed tool results to the original response after compaction. ( #218793 , #218783 , #218799 , #218796 , #219929 ) Thanks @vyctorbrzezowski and @IWhatsskill . Gateway and Control UI: Prioritize sends during restart recovery, reconnect chats when requests stop getting answers, and show saved replies while the connection recovers. ( #217642 , #217651 , #217655 , #217668 , #217488 ,...",
+      "category": "ai_tools"
+    },
+    {
+      "title": "openclaw 2026.11.33",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.11.33",
+      "source": "GitHub Releases · OpenClaw",
+      "tags": [
+        "api_update",
+        "mcp",
+        "product_launch",
+        "developer_tool",
+        "cli_tool",
+        "tool_update"
+      ],
+      "matching_tags": [
+        "api_update",
+        "mcp",
+        "product_launch",
+        "developer_tool",
+        "cli_tool",
+        "tool_update"
+      ],
+      "importance": 0.7,
+      "date": "2026-12-14T04:02:51.000Z",
+      "summary": "This is a gateway-only extended-stable release, which is our current equivalent to LTS. This release is OpenClaw from the end of November 2026, plus critical security updates, reliability and performance fixes, and features like new model support. The latest version of OpenClaw at the time of this release is 2026.12.10 2026.11.33 This extended-stable release brings cumulative Gateway and plugin improvements since 2026.10.34, plus selected maintenance fixes on the signed 2026.11.13 product baseline. Distribution covers the core npm package, matching official npm plugins, and Gateway Docker...",
+      "category": "ai_tools"
+    },
+    {
+      "title": "Release v0.29.10-nightly.20261215.96f6b408",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.10-nightly.20261215.96f6b408",
+      "source": "GitHub Releases · Qwen Code",
+      "tags": [
+        "api_update",
+        "mcp",
+        "developer_tool",
+        "cli_tool",
+        "tool_update"
+      ],
+      "matching_tags": [
+        "api_update",
+        "mcp",
+        "developer_tool",
+        "cli_tool",
+        "tool_update"
+      ],
+      "importance": 0.7,
+      "date": "2026-12-15T01:36:04.000Z",
+      "summary": "What's Changed feat(managed-agent): align approval-mode capabilities and rejection details by @yiliang114 in #20341 test(core): share the batch gh stub scaffolding and control the repo-level predicate by @wenshao in #20354 perf(serve): stream dir fingerprints, remember unsupported dirs and fix the offload threshold by @wenshao in #20294 test(managed-agent): inject a real journal gap during Hosted restart by @Sumire-no-kai in #20414 test(ci): measure release PR-labeling concurrency without a shared lockfile by @wenshao in #20408 feat(managed-agent): allow approval policy changes on cleanly...",
+      "category": "ai_tools"
+    },
+    {
+      "title": "v2.1.347",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+      "source": "GitHub: Claude Code releases",
+      "tags": [
+        "api_update",
+        "mcp",
+        "developer_tool",
+        "cli_tool"
+      ],
+      "matching_tags": [
+        "api_update",
+        "mcp",
+        "developer_tool",
+        "cli_tool"
+      ],
+      "importance": 0.8999999999999999,
+      "date": "2026-12-14T19:55:28.000Z",
+      "summary": "What's changed Added /eval-builder (beta on paid Claude plans) to test /code-review on your past pull requests and see if a REVIEW.md change helps Added a prompt to allow an action that auto mode blocked, shown when Claude stops without it. For a command in the terminal, press ctrl+x y to always allow it or ctrl+x o to allow it once Added a prompt in VS Code and background sessions before a conversation continues on a different account or organization than it started on (rolling out) Added a check on macOS, Linux and WSL that refuses to rm your home folder, the whole disk or a top-level...",
+      "category": "ai_tools"
+    },
+    {
+      "title": "DeepSeek releases V4.1-Flash-1214 with better computer use",
+      "url": "https://www.testingcatalog.com/deepseek-releases-v4-1-flash-1214-with-better-computer-use/",
+      "source": "TestingCatalog (AI leaks and rumours)",
+      "tags": [
+        "api_update",
+        "product_launch",
+        "open_source",
+        "agent_tool"
+      ],
+      "matching_tags": [
+        "api_update",
+        "product_launch",
+        "open_source",
+        "agent_tool"
+      ],
+      "importance": 0.7999999999999999,
+      "date": "2026-12-14T21:03:27.000Z",
+      "summary": "DeepSeek-V4.1-Flash-1214 is live on Web, App and API with parallel tool calls, computer use, open weights and unchanged pricing.",
+      "category": "ai_tools"
+    },
+    {
+      "title": "v16.6.0-canary.19",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.19",
+      "source": "GitHub Releases · Next.js 15",
+      "tags": [
+        "api_update",
+        "mcp",
+        "developer_tool",
+        "cli_tool"
+      ],
+      "matching_tags": [
+        "api_update",
+        "mcp",
+        "developer_tool",
+        "cli_tool"
+      ],
+      "importance": 0.7,
+      "date": "2026-12-14T23:50:20.000Z",
+      "summary": "Core Changes Use TypeScript 7 for workspace builds and type checks: #103313 Remove the Prettier fallback and format the repository with oxfmt: #103310 Turbopack: hand worker threads to the request that created them: #103030 [mcp] get_errors: also return build and server errors without a browser: #102897 Run Next.js declaration emit, runtime bundling and docs conversion concurrently: #103311 Publish Switchyard binaries in @next/swc-* packages: #103287 Parse the cookies of a NextRequest when they are first read (-7.7% route handler CPU with 12 cookies): #101456 [perf] Defer unused config...",
+      "category": "ai_tools"
+    },
+    {
+      "title": "openclaw 2026.12.11",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.11",
+      "source": "GitHub Releases · OpenClaw",
+      "tags": [
+        "product_launch",
+        "developer_tool",
+        "cli_tool",
+        "tool_update"
+      ],
+      "matching_tags": [
+        "product_launch",
+        "developer_tool",
+        "cli_tool",
+        "tool_update"
+      ],
+      "importance": 0.7,
+      "date": "2026-12-14T16:00:08.000Z",
+      "summary": "OpenClaw v2026.12.11 226 commits · 164 pull requests · 67 contributors Changes included in this release The release notes and changelog contain the same content, presented in two formats: Release notes — formatted for people. Changelog — plain Markdown for AI agents and tools. Thanks @615Works @Ade-hale @ajmtrz @alexph-dev @Alix-007 @anmol0b @ArthurNie @barbarhan @BKF-Gitty @blankjw @brandon-julio-t @ceo633 @coygeek @crabanagent @daniel-lxs @davidcittadini @ericcaiwx-star @etzelm @eulrich101618 @exGeni @fuller-stack-dev @gabrielexito-stack @giangthb @hannesrudolph @HeZ2z @hvhoon...",
+      "category": "ai_tools"
+    },
+    {
+      "title": "sqlite-utils 4.4",
+      "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
+      "source": "Simon Willison's Blog",
+      "tags": [
+        "api_update",
+        "product_launch",
+        "tool_update"
+      ],
+      "matching_tags": [
+        "api_update",
+        "product_launch",
+        "tool_update"
+      ],
+      "importance": 0.7999999999999999,
+      "date": "2026-12-14T22:41:58.000Z",
+      "summary": "Release: sqlite-utils 4.4 table.transform() and table.extract() now accept a before_swap= callback. You can use this to inspect or modify the replacement table after the rows have been copied but before it takes the place of the original. ( #1064 ) That feature was suggested by GPT-6.3 Astra to help resolve an edge case in the implementation of column extraction for Datasette . Tags: sqlite-utils , annotated-release-notes",
+      "category": "ai_tools"
+    },
+    {
+      "title": "DeepSeek-V4.1-Flash-1214 Adds Computer Use and Parallel Tool Calls",
+      "url": "https://www.marktechpost.com/2026/12/14/deepseek-v4-1-flash-1214-computer-use/",
+      "source": "MarkTechPost",
+      "tags": [
+        "api_update",
+        "cli_tool",
+        "agent_tool"
+      ],
+      "matching_tags": [
+        "api_update",
+        "cli_tool",
+        "agent_tool"
+      ],
+      "importance": 0.7999999999999999,
+      "date": "2026-12-14T18:23:33.000Z",
+      "summary": "DeepSeek-V4.1-Flash-1214 is an MIT-licensed update to V4.1-Flash that adds desktop computer use and parallel tool calls. It scores 61.1 on Terminal-Bench 4.1, up from 39.2, at unchanged API prices. The post DeepSeek-V4.1-Flash-1214 Adds Computer Use and Parallel Tool Calls appeared first on MarkTechPost .",
+      "category": "ai_research"
+    },
+    {
+      "title": "Turborepo v2.11.15-canary.6",
+      "url": "https://github.com/vercel/turborepo/releases/tag/v2.11.15-canary.6",
+      "source": "GitHub Releases · Turbo",
+      "tags": [
+        "api_update",
+        "cli_tool",
+        "tool_update"
+      ],
+      "matching_tags": [
+        "api_update",
+        "cli_tool",
+        "tool_update"
+      ],
+      "importance": 0.7,
+      "date": "2026-12-14T15:53:44.000Z",
+      "summary": "What's Changed Changelog chore: Release Turborepo 2.11.15-canary.5 by @github-actions[bot] in #15356 Update REVIEW.md by @anthonyshew in #15359 ci: Use origin/main as the Rust test base on Vercel CI by @anthonyshew in #15364 test: Compile the query integration tests as one cli test program by @anthonyshew in #15365 test: Keep CLI snapshot changes from selecting JavaScript conformance tests by @anthonyshew in #15367 fix: Distinguish Rust temporary files from repository inputs by @anthonyshew in #15358 Update REVIEW.md by @anthonyshew in #15370 test: Test that every input-selection path...",
+      "category": "ai_tools"
+    },
+    {
+      "title": "Release v0.75.0-nightly.20261215.ga637190d5",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261215.ga637190d5",
+      "source": "GitHub Releases · Gemini CLI",
+      "tags": [
+        "cli_tool",
+        "tool_update"
+      ],
+      "matching_tags": [
+        "cli_tool",
+        "tool_update"
+      ],
+      "importance": 0.8999999999999999,
+      "date": "2026-12-15T01:21:43.000Z",
+      "summary": "What's Changed fix(core): show either exit code or signal in list_background_processes by @luisfelipe-alt in #30802 fix(core): validate base64 options and paths in command safety by @jvargassanchez-dot in #30738 fix(core,cli): include bounded sanitized subagent context in /bug reports by @ssabat94 in #30736 New Contributors @ssabat94 made their first contribution in #30736 Full Changelog : v0.75.0-nightly.20261214.g1ae374fd5...v0.75.0-nightly.20261215.ga637190d5",
+      "category": "ai_tools"
+    },
+    {
+      "title": "Release v0.74.0-preview.1",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0-preview.1",
+      "source": "GitHub Releases · Gemini CLI",
+      "tags": [
+        "cli_tool",
+        "tool_update"
+      ],
+      "matching_tags": [
+        "cli_tool",
+        "tool_update"
+      ],
+      "importance": 0.8999999999999999,
+      "date": "2026-12-15T00:47:53.000Z",
+      "summary": "What's Changed fix(patch): cherry-pick 35ffa2f to release/v0.74.0-preview.0-pr-30711 to patch version v0.74.0-preview.0 and create version 0.74.0-preview.1 by @gemini-cli-robot in #30836 Full Changelog : v0.74.0-preview.0...v0.74.0-preview.1",
+      "category": "ai_tools"
+    },
+    {
+      "title": "PMI-OE: Propagating Decision Uncertainty to Final Outcomes in Multi-Step LLM Systems",
+      "url": "https://arxiv.org/abs/2612.17799",
+      "source": "arXiv CS.AI",
+      "tags": [
+        "developer_tool",
+        "cli_tool"
+      ],
+      "matching_tags": [
+        "developer_tool",
+        "cli_tool"
+      ],
+      "importance": 0.8999999999999999,
+      "date": "2026-12-14T05:00:00.000Z",
+      "summary": "arXiv:2612.17799v1 Announce Type: new Abstract: LLM agents solve complex tasks through multi-step decision processes, including intermediate reasoning and interactions with tools or environments, before producing a final answer or terminal state. Existing uncertainty quantification methods primarily measure uncertainty at the token, action, or trajectory level. Such uncertainty need not reflect uncertainty in the final outcome: behaviorally different trajectories may be outcome-equivalent, while locally confident decisions may lead to systematic failure. We introduce PMI-Outcome-Entropy...",
+      "category": "ai_research"
+    }
+  ]
+}

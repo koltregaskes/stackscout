@@ -1,0 +1,188 @@
+{
+  "generated": "2026-12-14T05:39:04.716Z",
+  "site": "Stack Scout",
+  "article_count": 9,
+  "articles": [
+    {
+      "title": "openclaw 2026.11.33",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.11.33",
+      "source": "GitHub Releases · OpenClaw",
+      "tags": [
+        "api_update",
+        "mcp",
+        "product_launch",
+        "developer_tool",
+        "cli_tool",
+        "tool_update"
+      ],
+      "matching_tags": [
+        "api_update",
+        "mcp",
+        "product_launch",
+        "developer_tool",
+        "cli_tool",
+        "tool_update"
+      ],
+      "importance": 0.7,
+      "date": "2026-12-14T04:02:51.000Z",
+      "summary": "This is a gateway-only extended-stable release, which is our current equivalent to LTS. This release is OpenClaw from the end of November 2026, plus critical security updates, reliability and performance fixes, and features like new model support. The latest version of OpenClaw at the time of this release is 2026.12.10 2026.11.33 This extended-stable release brings cumulative Gateway and plugin improvements since 2026.10.34, plus selected maintenance fixes on the signed 2026.11.13 product baseline. Distribution covers the core npm package, matching official npm plugins, and Gateway Docker...",
+      "category": "ai_tools"
+    },
+    {
+      "title": "Release v0.30.0",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.0",
+      "source": "GitHub Releases · Qwen Code",
+      "tags": [
+        "api_update",
+        "mcp",
+        "product_launch",
+        "developer_tool",
+        "cli_tool",
+        "tool_update"
+      ],
+      "matching_tags": [
+        "api_update",
+        "mcp",
+        "product_launch",
+        "developer_tool",
+        "cli_tool",
+        "tool_update"
+      ],
+      "importance": 0.7,
+      "date": "2026-12-13T19:23:19.000Z",
+      "summary": "Highlights Web Shell sidebar rename adds an on-demand AI title generation button that fills the draft for review without overwriting existing titles. ( #19845 ) Hooks gain persistent per-hook disabling, session-scoped circuit breaking with recovery, and read-only health diagnosis via status surfaces. ( #19955 ) qwen serve shards active sessions across multiple ACP child processes, defaulting to 8 sessions per child, configurable via --max-sessions-per-child. ( #19983 ) Web Shell cross-session search runs as one streaming daemon request with progress, supports up to 256 workspaces, and...",
+      "category": "ai_tools"
+    },
+    {
+      "title": "Qwen Code Desktop v0.30.0",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.30.0",
+      "source": "GitHub Releases · Qwen Code",
+      "tags": [
+        "api_update",
+        "mcp",
+        "developer_tool",
+        "cli_tool",
+        "tool_update"
+      ],
+      "matching_tags": [
+        "api_update",
+        "mcp",
+        "developer_tool",
+        "cli_tool",
+        "tool_update"
+      ],
+      "importance": 0.7,
+      "date": "2026-12-13T20:01:25.000Z",
+      "summary": "What's Changed test: retry web-shell smoke boots and pin the in-band retraction assertion by @yiliang114 in #20061 ci(release): reconcile assigned and merged-PR-linked stale failure issues by @yiliang114 in #19952 feat(web-shell): add on-demand AI title generation to sidebar rename by @wenshao in #19845 fix(core,cli,sdk): distinguish unavailable native scanner causes in daemon status by @wenshao in #19867 fix(sdk-python): harden validation, pipe draining, and query lifecycle by @doudouOUC in #20050 fix(web-shell): keep the workspace picker beside the scope tabs in mobile settings by...",
+      "category": "ai_tools"
+    },
+    {
+      "title": "SDK TypeScript Release v0.1.52",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.52",
+      "source": "GitHub Releases · Qwen Code",
+      "tags": [
+        "api_update",
+        "github_release",
+        "developer_tool",
+        "cli_tool"
+      ],
+      "matching_tags": [
+        "api_update",
+        "github_release",
+        "developer_tool",
+        "cli_tool"
+      ],
+      "importance": 0.7,
+      "date": "2026-12-13T19:42:07.000Z",
+      "summary": "Bundled CLI Version This SDK release bundles CLI version: 0.30.0 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.29.10 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.29.9 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.29.8 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.29.7 Source: CLI built from source (same branch/ref as...",
+      "category": "ai_tools"
+    },
+    {
+      "title": "OpenAI Releases GPT-6.3 Astra: 67.3% on Terminal-Bench 4.1 at Same Price",
+      "url": "https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/",
+      "source": "MarkTechPost",
+      "tags": [
+        "api_update",
+        "product_launch",
+        "cli_tool"
+      ],
+      "matching_tags": [
+        "api_update",
+        "product_launch",
+        "cli_tool"
+      ],
+      "importance": 0.7999999999999999,
+      "date": "2026-12-13T03:17:46.000Z",
+      "summary": "OpenAI released GPT-6.3 Astra, its new flagship for coding, design and professional work. It keeps $8/$40 API pricing, adds a 24-hour persistent reasoning mode, and reports 67.3% on Terminal-Bench 4.1. The post OpenAI Releases GPT-6.3 Astra: 67.3% on Terminal-Bench 4.1 at Same Price appeared first on MarkTechPost .",
+      "category": "ai_research"
+    },
+    {
+      "title": "Release v0.75.0-nightly.20261214.g1ae374fd5",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261214.g1ae374fd5",
+      "source": "GitHub Releases · Gemini CLI",
+      "tags": [
+        "cli_tool",
+        "tool_update"
+      ],
+      "matching_tags": [
+        "cli_tool",
+        "tool_update"
+      ],
+      "importance": 0.8999999999999999,
+      "date": "2026-12-14T01:16:10.000Z",
+      "summary": "What's Changed fix(core): align shell comment and line-continuation parsing with bash word boundaries by @luisfelipe-alt in #30748 Full Changelog : v0.75.0-nightly.20261213.g2ecf9dce4...v0.75.0-nightly.20261214.g1ae374fd5",
+      "category": "ai_tools"
+    },
+    {
+      "title": "Turborepo v2.11.15-canary.5",
+      "url": "https://github.com/vercel/turborepo/releases/tag/v2.11.15-canary.5",
+      "source": "GitHub Releases · Turbo",
+      "tags": [
+        "cli_tool",
+        "tool_update"
+      ],
+      "matching_tags": [
+        "cli_tool",
+        "tool_update"
+      ],
+      "importance": 0.7,
+      "date": "2026-12-14T01:32:14.000Z",
+      "summary": "What's Changed Changelog docs: Distinguish hash input values from cache key computation by @anthonyshew in #15346 chore: Release Turborepo 2.11.15-canary.4 by @github-actions[bot] in #15345 feat: Run affected Cargo integration test binaries by @anthonyshew in #15344 fix: Keep Windows test selection active around unrelated directory links by @anthonyshew in #15349 fix: Cap the literal size static URL evaluation can grow by @anthonyshew in #15303 fix: Stop a long absolute path from exhausting memory in the trace graph by @anthonyshew in #15328 fix: Stop interpolating fixture metadata into...",
+      "category": "ai_tools"
+    },
+    {
+      "title": "nightly",
+      "url": "https://github.com/charmbracelet/crush/releases/tag/nightly",
+      "source": "GitHub Releases · Crush",
+      "tags": [
+        "product_launch",
+        "cli_tool"
+      ],
+      "matching_tags": [
+        "product_launch",
+        "cli_tool"
+      ],
+      "importance": 0.7,
+      "date": "2026-12-14T00:53:49.000Z",
+      "summary": "Verifying the artifacts First, download the checksums.txt file and the checksums.txt.sigstore.json file files, for example, with wget : wget ' https://github.com/charmbracelet/crush/releases/download/nightly/checksums.txt ' wget ' https://github.com/charmbracelet/crush/releases/download/nightly/checksums.txt.sigstore.json ' Then, verify it using cosign : cosign verify-blob \\ --certificate-identity-regexp ' ^https://github.com/charmbracelet/crush/\\.github/workflows/(release|nightly)\\.yml@ ' \\ --certificate-oidc-issuer ' https://token.actions.githubusercontent.com ' \\ --bundle '...",
+      "category": "ai_tools"
+    },
+    {
+      "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+      "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+      "source": "Simon Willison's Blog",
+      "tags": [
+        "api_update",
+        "cli_tool"
+      ],
+      "matching_tags": [
+        "api_update",
+        "cli_tool"
+      ],
+      "importance": 0.5599999999999999,
+      "date": "2026-12-13T23:45:15.000Z",
+      "summary": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web pages from the terminal. shot-scraper video uses a YAML format to describe a sequence of actions to be taken against a website while recording a video. The format is designed to be easy for agents to write, after first reading the shot-scraper video --help output to learn the syntax. Tags: youtube , shot-scraper , coding-agents",
+      "category": "ai_tools"
+    }
+  ]
+}

@@ -1,0 +1,334 @@
+{
+  "generated": "2026-12-09T05:37:38.646Z",
+  "site": "Stack Scout",
+  "article_count": 15,
+  "articles": [
+    {
+      "title": "v2.1.340",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
+      "source": "GitHub: Claude Code releases",
+      "tags": [
+        "api_update",
+        "mcp",
+        "github_release",
+        "developer_tool",
+        "cli_tool",
+        "tool_update",
+        "agent_tool"
+      ],
+      "matching_tags": [
+        "api_update",
+        "mcp",
+        "github_release",
+        "developer_tool",
+        "cli_tool",
+        "tool_update",
+        "agent_tool"
+      ],
+      "importance": 0.8999999999999999,
+      "date": "2026-12-08T22:05:51.000Z",
+      "summary": "What's changed Added lockedEffortLevel to managed settings, so admins can lock the effort level for their organization Added Google sign-in in /login for organizations that use Vertex AI and are managed in Anthropic's Enterprise Admin Console; it's used instead of your own gcloud credentials Added warnings when a plugin that your organization set up can't be installed, and when claude -p can't save its transcript Gateway: Added managed.require_loaded_settings , which refuses requests from people whose Claude Code hasn't loaded your organization's settings Gateway: Added sign-ins, and each...",
+      "category": "ai_tools"
+    },
+    {
+      "title": "Release v0.29.7",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.7",
+      "source": "GitHub Releases · Qwen Code",
+      "tags": [
+        "api_update",
+        "mcp",
+        "product_launch",
+        "developer_tool",
+        "cli_tool",
+        "tool_update"
+      ],
+      "matching_tags": [
+        "api_update",
+        "mcp",
+        "product_launch",
+        "developer_tool",
+        "cli_tool",
+        "tool_update"
+      ],
+      "importance": 0.7,
+      "date": "2026-12-08T16:53:02.000Z",
+      "summary": "Highlights Hosted Hook inputs over 60 KiB are chunked or externally referenced, with combined input and message snapshots capped at 8 MiB. ( #19393 ) The ephemeral runner manager can control a remote Docker daemon over SSH while keeping GitHub credentials out of child environments. ( #19356 ) The Managed Agent /acp endpoint now supports standard ACP capabilities and returns unified JSON-RPC 2.0 error envelopes with request IDs and HTTP status codes. ( #19391 , #19396 , #19480 ) Web Shell now opens linked daemon sub-sessions from session links, batches multi-workspace polling, and shows a...",
+      "category": "ai_tools"
+    },
+    {
+      "title": "openclaw 2026.12.6-beta.2",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.6-beta.2",
+      "source": "GitHub Releases · OpenClaw",
+      "tags": [
+        "api_update",
+        "mcp",
+        "product_launch",
+        "developer_tool",
+        "cli_tool",
+        "tool_update"
+      ],
+      "matching_tags": [
+        "api_update",
+        "mcp",
+        "product_launch",
+        "developer_tool",
+        "cli_tool",
+        "tool_update"
+      ],
+      "importance": 0.7,
+      "date": "2026-12-08T05:37:21.000Z",
+      "summary": "2026.12.6-beta.2 Highlights Keep chats going through a restart. OpenClaw preserves acknowledged follow-ups and child-agent results, and resumed work stays within the original requester's access ( #211352 , #212145 , #212137 ; related #211337 ) Thanks @daniel-lxs , @RomneyDa , and @joshavant . Stay online during certificate renewals. The Gateway keeps serving its working TLS certificate if a replacement is incomplete, not yet valid, or issued by an unexpected authority ( #212012 , #212733 , #212526 ; related #211996 , #212714 , #212514 ) Thanks @daniel-lxs . Update without losing bundled...",
+      "category": "ai_tools"
+    },
+    {
+      "title": "Release v0.73.0",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0",
+      "source": "GitHub Releases · Gemini CLI",
+      "tags": [
+        "api_update",
+        "mcp",
+        "developer_tool",
+        "cli_tool",
+        "tool_update"
+      ],
+      "matching_tags": [
+        "api_update",
+        "mcp",
+        "developer_tool",
+        "cli_tool",
+        "tool_update"
+      ],
+      "importance": 0.8999999999999999,
+      "date": "2026-12-08T22:45:44.000Z",
+      "summary": "What's Changed Changelog for v0.71.0 by @gemini-cli-robot in #30426 chore(release): bump version to 0.73.0-nightly.20261123.gaafdfdfb5 by @gemini-cli-robot in #30428 fix(core): quote IDE CLI command path on Windows for cmd.exe by @urielefrenvirtusa in #30390 fix(core): normalize hook command names with leading environment variable assignments by @jesussamuel-byte in #30448 fix(core): inspect shell wrapper variants for command substitution and policy checks by @duvanka-prasad in #30451 fix(cli): cover all extension content in install and update consent by @luisfelipe-alt in #30441...",
+      "category": "ai_tools"
+    },
+    {
+      "title": "Release v0.29.7-preview.0",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.7-preview.0",
+      "source": "GitHub Releases · Qwen Code",
+      "tags": [
+        "api_update",
+        "mcp",
+        "developer_tool",
+        "cli_tool",
+        "tool_update"
+      ],
+      "matching_tags": [
+        "api_update",
+        "mcp",
+        "developer_tool",
+        "cli_tool",
+        "tool_update"
+      ],
+      "importance": 0.7,
+      "date": "2026-12-08T18:27:13.000Z",
+      "summary": "What's Changed fix(managed-agent): chunk Hosted Hook inputs above 60 KiB within the 8 MiB budget by @doudouOUC in #19393 feat(ci): support remote SSH Docker control for ephemeral runner manager by @yiliang114 in #19356 perf(managed-agent): batch Hosted work-poll body and workspace reads by @doudouOUC in #19405 feat(vscode): search persisted conversation content from the companion history list by @yiliang114 in #19360 feat(managed-agent): align /acp with standard Daemon ACP capabilities (P0) by @doudouOUC in #19391 fix(core): add transient failure cooldown for session scanner and avoid...",
+      "category": "ai_tools"
+    },
+    {
+      "title": "n8n@3.6.0",
+      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.6.0",
+      "source": "GitHub Releases · n8n",
+      "tags": [
+        "api_update",
+        "mcp",
+        "developer_tool",
+        "cli_tool",
+        "agent_tool"
+      ],
+      "matching_tags": [
+        "api_update",
+        "mcp",
+        "developer_tool",
+        "cli_tool",
+        "agent_tool"
+      ],
+      "importance": 0.7,
+      "date": "2026-12-08T10:20:07.000Z",
+      "summary": "3.6.0 (2026-12-08) Bug Fixes AI Agent Node: Fix chat memory save after human-in-the-loop approval ( #45781 ) ( 6f6c543 ) ai-builder, core: Use the default node version, not the latest, in AI builders ( #46032 ) ( 6ef994a ) ai-builder: Block temperature with a reasoning effort on OpenAI reasoning models ( #45962 ) ( f927159 ) ai-builder: Clarify the credential destination card and its denial reason ( #46086 ) ( 7cae58d ) ai-builder: Create Assistant workflows through the workflow creation service ( #46543 ) ( 25a74b7 ) ai-builder: Gate the Assistant agent-builder mode by project...",
+      "category": "ai_tools"
+    },
+    {
+      "title": "beta",
+      "url": "https://github.com/n8n-io/n8n/releases/tag/beta",
+      "source": "GitHub Releases · n8n",
+      "tags": [
+        "api_update",
+        "mcp",
+        "developer_tool",
+        "cli_tool",
+        "agent_tool"
+      ],
+      "matching_tags": [
+        "api_update",
+        "mcp",
+        "developer_tool",
+        "cli_tool",
+        "agent_tool"
+      ],
+      "importance": 0.7,
+      "date": "2026-12-08T10:18:03.000Z",
+      "summary": "3.6.0 (2026-12-08) Bug Fixes AI Agent Node: Fix chat memory save after human-in-the-loop approval ( #45781 ) ( 6f6c543 ) ai-builder, core: Use the default node version, not the latest, in AI builders ( #46032 ) ( 6ef994a ) ai-builder: Block temperature with a reasoning effort on OpenAI reasoning models ( #45962 ) ( f927159 ) ai-builder: Clarify the credential destination card and its denial reason ( #46086 ) ( 7cae58d ) ai-builder: Create Assistant workflows through the workflow creation service ( #46543 ) ( 25a74b7 ) ai-builder: Gate the Assistant agent-builder mode by project...",
+      "category": "ai_tools"
+    },
+    {
+      "title": "openclaw 2026.12.5",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.5",
+      "source": "GitHub Releases · OpenClaw",
+      "tags": [
+        "mcp",
+        "product_launch",
+        "developer_tool",
+        "cli_tool"
+      ],
+      "matching_tags": [
+        "mcp",
+        "product_launch",
+        "developer_tool",
+        "cli_tool"
+      ],
+      "importance": 0.7,
+      "date": "2026-12-08T19:00:49.000Z",
+      "summary": "2026.12.5 Highlights Gateway certificate renewals keep clients connected. The Gateway keeps serving its last usable certificate while a replacement chain is not yet valid, has expired, or is not suitable for server authentication. ( #212733 , #212837 , #212941 , #213287 , #213851 , #213953 ; #212714 , #212828 , #212927 , #213279 , #213840 , #213906 ) Thanks @daniel-lxs . Tool permissions follow the session. Direct Gateway requests, MCP Apps, ACP agents, and phone-call tools respect the policies of the sessions and agents that use them, and sandbox-required sessions stay off paired...",
+      "category": "ai_tools"
+    },
+    {
+      "title": "SDK TypeScript Release v0.1.48",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.48",
+      "source": "GitHub Releases · Qwen Code",
+      "tags": [
+        "api_update",
+        "github_release",
+        "developer_tool",
+        "cli_tool"
+      ],
+      "matching_tags": [
+        "api_update",
+        "github_release",
+        "developer_tool",
+        "cli_tool"
+      ],
+      "importance": 0.7,
+      "date": "2026-12-08T17:29:27.000Z",
+      "summary": "Bundled CLI Version This SDK release bundles CLI version: 0.29.7 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.29.6 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.29.5 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.29.4 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI 0.29.3 , built from the v0.29.3 source tag. The package was...",
+      "category": "ai_tools"
+    },
+    {
+      "title": "openclaw 2026.12.4",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.4",
+      "source": "GitHub Releases · OpenClaw",
+      "tags": [
+        "product_launch",
+        "developer_tool",
+        "cli_tool",
+        "tool_update"
+      ],
+      "matching_tags": [
+        "product_launch",
+        "developer_tool",
+        "cli_tool",
+        "tool_update"
+      ],
+      "importance": 0.7,
+      "date": "2026-12-08T05:28:08.000Z",
+      "summary": "OpenClaw v2026.12.4 204 commits · 167 pull requests · 46 contributors Changes included in this release The release notes and changelog contain the same content, presented in two formats: Release notes — formatted for people. Changelog — plain Markdown for AI agents and tools. Thanks @651juan @Alix-007 @anmol0b @Anurag-5ingh @ArthurNie @daniel-lxs @dr1rrb @eleqtrizit @EmilienM @etzelm @evemorgen @felixjai @freeqaz-openai @garyholmgren @hpyhandsome @IsaiahStapleton @jacobtomlinson @jalehman @jerame20 @JGSphaela @jiaojiaming @joshavant @KelTech-Services @kitiyeung @LifeViwer @LiuwqGit...",
+      "category": "ai_tools"
+    },
+    {
+      "title": "Google launches Nano Banana 3 with layers and object editing",
+      "url": "https://www.testingcatalog.com/google-launches-nano-banana-3-with-layers-and-object-editing/",
+      "source": "TestingCatalog (AI leaks and rumours)",
+      "tags": [
+        "api_update",
+        "product_launch",
+        "tool_update"
+      ],
+      "matching_tags": [
+        "api_update",
+        "product_launch",
+        "tool_update"
+      ],
+      "importance": 0.7999999999999999,
+      "date": "2026-12-08T20:59:22.000Z",
+      "summary": "Google launched Nano Banana 3, an image model with object isolation, layers and transparency, now in Gemini, Search, Flow and the API.",
+      "category": "ai_tools"
+    },
+    {
+      "title": "v16.6.0-canary.10",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.6.0-canary.10",
+      "source": "GitHub Releases · Next.js 15",
+      "tags": [
+        "api_update",
+        "developer_tool",
+        "cli_tool"
+      ],
+      "matching_tags": [
+        "api_update",
+        "developer_tool",
+        "cli_tool"
+      ],
+      "importance": 0.7,
+      "date": "2026-12-08T23:48:06.000Z",
+      "summary": "Core Changes replace immediate queue with intrusive linked list: #103064 Omit sourcesContent from next-server runtime bundle source maps: #103079 Remove test-only HMR socket-close logs from dev hot reloaders: #103009 Don't drop server component changes made while there are compilation errors (Turbopack dev): #102852 Reload a stylesheet that was removed and added again while HMR updates were held (Turbopack dev): #102854 Name the third-party package in sync IO prerender errors: #102471 fix(next/image): Don't use minimumCacheTTL for a failed image revalidation: #102999 Clarify the...",
+      "category": "ai_tools"
+    },
+    {
+      "title": "Release v0.29.6-nightly.20261208.833e2a4b",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.6-nightly.20261208.833e2a4b",
+      "source": "GitHub Releases · Qwen Code",
+      "tags": [
+        "mcp",
+        "cli_tool",
+        "tool_update"
+      ],
+      "matching_tags": [
+        "mcp",
+        "cli_tool",
+        "tool_update"
+      ],
+      "importance": 0.7,
+      "date": "2026-12-08T22:29:58.000Z",
+      "summary": "What's Changed fix(serve,core): harden cold catalog sidecar retries, reuse org stamp on ETag misses, and complete cache-key/LRU tests by @wenshao in #19529 perf(managed-agent): reduce external Shell RTTs and preserve container HOME by @doudouOUC in #19542 fix(serve): refresh bound PR states in a workspace that resolves no repository by @wenshao in #18914 test(browser-use): prevent uncaught stdin EPIPE in native-host test helper by @whosedream in #19500 docs: distinguish agent prompt sources in verification by @Barzabel in #19207 docs(web-fetch): clarify when Markdown is returned directly,...",
+      "category": "ai_tools"
+    },
+    {
+      "title": "openclaw 2026.12.6-beta.3",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.6-beta.3",
+      "source": "GitHub Releases · OpenClaw",
+      "tags": [
+        "product_launch",
+        "developer_tool",
+        "cli_tool"
+      ],
+      "matching_tags": [
+        "product_launch",
+        "developer_tool",
+        "cli_tool"
+      ],
+      "importance": 0.7,
+      "date": "2026-12-08T07:59:03.000Z",
+      "summary": "2026.12.6-beta.3 Highlights More reliable sessions. Fresh cloud sessions keep their first queued turn, child waits stay closed after the requester finishes, and large session lists return complete pages ( #214186 , #213880 , #212095 ) Authored by @steipete . Thanks @daniel-lxs and @vincentkoc . More reliable installs and updates. Git installs verify the requested commit, npm installs stay on the selected registry and beta version, and a second OpenClaw installation no longer causes a false update refusal ( #212160 , #212158 , #212575 , #212572 , #213188 , #213510 , #213501 ) Thanks...",
+      "category": "ai_tools"
+    },
+    {
+      "title": "v7.7.1 Release of PowerShell",
+      "url": "https://github.com/PowerShell/PowerShell/releases/tag/v7.7.1",
+      "source": "GitHub Releases · PowerShell",
+      "tags": [
+        "api_update",
+        "developer_tool",
+        "cli_tool"
+      ],
+      "matching_tags": [
+        "api_update",
+        "developer_tool",
+        "cli_tool"
+      ],
+      "importance": 0.62,
+      "date": "2026-12-08T19:29:32.000Z",
+      "summary": "7.7.1 Build and Packaging Improvements Update to .NET SDK 11.0.101 Add 1ES pipeline entry points ( #28566 ) Update license URL and README for global tool RID packages ( #28560 ) Localized file check-in by OneLocBuild Task: Build definition ID 13420: Build ID 2805126 ( #28556 ) Bump the codeql group across 1 directory with 3 updates ( #28552 ) Use latest compression for macOS pkg ( #28546 ) Add StrContains for language modes used in resource strings ( #28543 ) Fix runtime-specific global tool package metadata ( #28544 ) Localized file check-in by OneLocBuild Task: Build definition ID...",
+      "category": "ai_tools"
+    }
+  ]
+}
