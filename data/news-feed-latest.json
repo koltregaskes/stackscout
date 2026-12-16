@@ -1,334 +1,389 @@
 {
-  "generated": "2026-12-16T05:38:05.323Z",
+  "generated": "2026-12-16T16:00:51.688Z",
   "site": "Stack Scout",
+  "acquisition": {
+    "status": "degraded",
+    "attempted": 14,
+    "succeeded": 13,
+    "failed": 1,
+    "sources": [
+      {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch AI",
+        "required": false,
+        "outcome": "success"
+      },
+      {
+        "id": "the-verge-ai",
+        "name": "The Verge AI",
+        "required": false,
+        "outcome": "failure"
+      },
+      {
+        "id": "ars-technica-ai",
+        "name": "Ars Technica AI",
+        "required": false,
+        "outcome": "success"
+      },
+      {
+        "id": "anthropic-news",
+        "name": "Anthropic News",
+        "required": false,
+        "outcome": "success"
+      },
+      {
+        "id": "deepmind-blog",
+        "name": "Google DeepMind Blog",
+        "required": false,
+        "outcome": "success"
+      },
+      {
+        "id": "meta-ai-blog",
+        "name": "Meta AI Blog",
+        "required": false,
+        "outcome": "success"
+      },
+      {
+        "id": "hugging-face-blog",
+        "name": "Hugging Face Blog",
+        "required": false,
+        "outcome": "success"
+      },
+      {
+        "id": "huggingnews",
+        "name": "HuggingNews",
+        "required": false,
+        "outcome": "success"
+      },
+      {
+        "id": "mit-technology-review-ai",
+        "name": "MIT Technology Review AI",
+        "required": false,
+        "outcome": "success"
+      },
+      {
+        "id": "arxiv-cs-ai",
+        "name": "arXiv cs.AI",
+        "required": false,
+        "outcome": "success"
+      },
+      {
+        "id": "arxiv-cs-lg",
+        "name": "arXiv cs.LG",
+        "required": false,
+        "outcome": "success"
+      },
+      {
+        "id": "venturebeat-ai",
+        "name": "VentureBeat AI",
+        "required": false,
+        "outcome": "success"
+      },
+      {
+        "id": "digg-ai",
+        "name": "Digg AI",
+        "required": false,
+        "outcome": "success"
+      },
+      {
+        "id": "bens-bites",
+        "name": "Ben's Bites",
+        "required": false,
+        "outcome": "success"
+      }
+    ]
+  },
   "article_count": 15,
   "articles": [
     {
-      "title": "openclaw 2026.12.15-beta.1",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.15-beta.1",
-      "source": "GitHub Releases · OpenClaw",
+      "title": "Ramp’s valuation nearly doubles in six months with $3B raise",
+      "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+      "source": "TechCrunch AI",
       "tags": [
-        "api_update",
-        "mcp",
+        "announcement",
         "product_launch",
-        "developer_tool",
-        "cli_tool",
-        "tool_update"
+        "funding",
+        "acquisition",
+        "industry_move"
       ],
       "matching_tags": [
-        "api_update",
-        "mcp",
+        "product_launch"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-16T15:54:58.000Z",
+      "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Four states sue OpenAI, Anthropic and other AI companies to halt new-model training, Axios reports",
+      "url": "https://www.digg.com/ai/j6ote0dt",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-16T15:54:31.011Z",
+      "summary": "According to Axios, the states want a training freeze and court-appointed monitors, not financial penalties.",
+      "category": "industry-media"
+    },
+    {
+      "title": "π₁’s maker claims longer robot tasks, with espresso on the side",
+      "url": "https://www.digg.com/ai/jtirvsbd",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-16T15:42:21.642Z",
+      "summary": "@physical_int reports a 6:53 task horizon for π₁, versus 39 seconds for its best model eight months earlier.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+      "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+      "source": "TechCrunch AI",
+      "tags": [
+        "announcement",
         "product_launch",
-        "developer_tool",
-        "cli_tool",
-        "tool_update"
+        "funding",
+        "acquisition",
+        "industry_move"
       ],
-      "importance": 0.7,
-      "date": "2026-12-15T13:53:21.000Z",
-      "summary": "2026.12.15-beta.1 Highlights On iPhone, open Side Chat from a saved chat to ask a question about the conversation without interrupting the agent’s work. ( #220405 ) Related #220404 Thanks @vyctorbrzezowski . Send a correction while an ACP agent is working and it can act on the message mid-turn if it supports steering. ( #218270 ) Thanks @obviyus . Download a local model directly from Settings → Models using llmman or Ollama on the Gateway host. ( #212713 ) Thanks @ericcurtin and @obviyus . When a reply fails, the Control UI explains what went wrong and offers recovery actions right in the...",
-      "category": "ai_tools"
+      "matching_tags": [
+        "product_launch"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-16T15:34:04.000Z",
+      "summary": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
+      "category": "industry-media"
     },
     {
-      "title": "Release v0.30.1",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.1",
-      "source": "GitHub Releases · Qwen Code",
+      "title": "Polyphron announces $82M for AI drug models. First, grow the tissue.",
+      "url": "https://www.digg.com/ai/ta2wdb5e",
+      "source": "Digg AI",
       "tags": [
-        "api_update",
-        "mcp",
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-16T15:30:47.714Z",
+      "summary": "The startup plans a bigger tissue foundry to train drug-response models, but simulating people remains an open research question.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Chinese military buyers sought restricted AI chips at least 79 times, Rohan Paul says, citing WSJ",
+      "url": "https://www.digg.com/ai/7mwckttw",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-16T15:10:12.193Z",
+      "summary": "Rohan Paul’s WSJ summary says Chinese-made chip tenders more than doubled, while Nvidia requests showed no significant decline.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+      "source": "TechCrunch AI",
+      "tags": [
+        "announcement",
         "product_launch",
-        "developer_tool",
-        "cli_tool",
-        "tool_update"
+        "funding",
+        "acquisition",
+        "industry_move"
       ],
       "matching_tags": [
-        "api_update",
-        "mcp",
+        "product_launch"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-16T14:00:00.000Z",
+      "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Databricks announces $4 billion round—and a company rulebook for AI agents",
+      "url": "https://www.digg.com/ai/t9hbxis1",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-16T13:57:18.506Z",
+      "summary": "Unity Ontology is Databricks’ pitch for giving AI agents company context, from official numbers to who approves changes.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Hugging Face Memo Series",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "source": "Hugging Face Blog",
+      "tags": [
+        "open_source",
+        "model_release",
+        "tool_use",
+        "agentic_framework"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-16T12:20:44.000Z",
+      "summary": "Hugging Face Memo Series",
+      "category": "platform-blog"
+    },
+    {
+      "title": "Arena Physica launches Heaviside-2 to tackle hardware design’s waiting game",
+      "url": "https://www.digg.com/ai/snoz8ltt",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-16T11:08:00.192Z",
+      "summary": "Arena Physica says its billion-parameter model targets antennas and chip links; Atlas Fields Studio offers a limited beta preview.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Neuralink says Alex uses its implant to build after a spinal cord injury",
+      "url": "https://www.digg.com/ai/69j9k1zm",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-16T10:40:11.313Z",
+      "summary": "The company is highlighting his experience after a spinal cord injury, while stressing that its devices remain investigational.",
+      "category": "industry-media"
+    },
+    {
+      "title": "ChrisGe05 says a KL penalty can make models contradict their own chain of thought",
+      "url": "https://www.digg.com/ai/l77wijnn",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-16T09:37:06.871Z",
+      "summary": "ChrisGe05 reports “dissociated reasoning” during reinforcement learning and says a small GRPO change fixes it.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+      "source": "TechCrunch AI",
+      "tags": [
+        "announcement",
         "product_launch",
-        "developer_tool",
-        "cli_tool",
-        "tool_update"
-      ],
-      "importance": 0.7,
-      "date": "2026-12-15T05:18:07.000Z",
-      "summary": "Highlights Managed Agent approval modes are now consistent across session creation, readback, and policy changes, with unsupported modes returning the available list. ( #20341 , #20371 ) Web Shell adds stacked sub-session worktrees with PR lineage, batch cleanup wizard, and a Live Monitor Wall for watching 12-20+ sessions at once. ( #20296 , #20427 , #20440 ) Hosted Sessions now load saved arguments, output, diffs, and errors for every expanded tool card, with cached details shown instantly on reopen. ( #20386 , #20486 ) Daemon-served chat markdown now displays remote images, including in...",
-      "category": "ai_tools"
-    },
-    {
-      "title": "Release v0.30.2",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.2",
-      "source": "GitHub Releases · Qwen Code",
-      "tags": [
-        "api_update",
-        "mcp",
-        "developer_tool",
-        "cli_tool",
-        "tool_update"
+        "funding",
+        "acquisition",
+        "industry_move"
       ],
       "matching_tags": [
-        "api_update",
-        "mcp",
-        "developer_tool",
-        "cli_tool",
-        "tool_update"
+        "product_launch"
       ],
-      "importance": 0.7,
-      "date": "2026-12-15T17:11:49.000Z",
-      "summary": "Highlights Goal verifier feedback is retained until the continuation carrying it reaches the model, so rejected completions keep their reason. ( #20597 ) Adds a one-click Care Mode preset with high-contrast colors and thick focus rings, persisted locally and synced across tabs without affecting host page styles. ( #20455 ) Adds a Read aloud button to assistant messages and Read aloud settings under Settings → UI, with on-device text-to-speech and automatic voice matching. ( #20376 ) Adds an Event Inbox workbench in Web Shell pairing a prioritized triage inbox with an in-place interactive...",
-      "category": "ai_tools"
+      "importance": 0.35,
+      "date": "2026-12-16T03:42:00.000Z",
+      "summary": "Muse app will be available only on iOS in India at launch",
+      "category": "industry-media"
     },
     {
-      "title": "Qwen Code Desktop v0.30.1",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.30.1",
-      "source": "GitHub Releases · Qwen Code",
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "source": "Hugging Face Blog",
       "tags": [
-        "api_update",
-        "mcp",
-        "developer_tool",
-        "cli_tool",
-        "tool_update"
+        "open_source",
+        "model_release",
+        "tool_use",
+        "agentic_framework"
       ],
       "matching_tags": [
-        "api_update",
-        "mcp",
-        "developer_tool",
-        "cli_tool",
-        "tool_update"
+        "open_source"
       ],
-      "importance": 0.7,
-      "date": "2026-12-15T05:53:45.000Z",
-      "summary": "What's Changed feat(managed-agent): align approval-mode capabilities and rejection details by @yiliang114 in #20341 test(core): share the batch gh stub scaffolding and control the repo-level predicate by @wenshao in #20354 perf(serve): stream dir fingerprints, remember unsupported dirs and fix the offload threshold by @wenshao in #20294 test(managed-agent): inject a real journal gap during Hosted restart by @Sumire-no-kai in #20414 test(ci): measure release PR-labeling concurrency without a shared lockfile by @wenshao in #20408 feat(managed-agent): allow approval policy changes on cleanly...",
-      "category": "ai_tools"
+      "importance": 0.35,
+      "date": "2026-12-16T00:00:00.000Z",
+      "summary": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "category": "platform-blog"
     },
     {
-      "title": "v2.1.348",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348",
-      "source": "GitHub: Claude Code releases",
+      "title": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "source": "Anthropic News",
       "tags": [
+        "model_release",
         "api_update",
-        "mcp",
-        "developer_tool",
-        "cli_tool"
+        "ai_agents",
+        "ai_safety"
       ],
       "matching_tags": [
-        "api_update",
-        "mcp",
-        "developer_tool",
-        "cli_tool"
+        "api_update"
       ],
-      "importance": 0.8999999999999999,
-      "date": "2026-12-15T20:07:02.000Z",
-      "summary": "What's changed Added attachments to the input of UserPromptSubmit hooks: the images and documents sent with the prompt, with a file path for each image Added keys to select text and open links in fullscreen mode: Shift+Left at an empty prompt shows a cursor to select from, and Ctrl+] opens the link under it Added CLAUDE_CODE_RESTORE_CONFIG_FROM_BACKUP : with it set, claude -p restores a damaged ~/.claude.json from its newest good backup instead of exiting Added a warning on stderr when claude -p continues although a managed hook couldn't run, timed out or returned invalid JSON (on...",
-      "category": "ai_tools"
-    },
-    {
-      "title": "Release v0.30.3",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.3",
-      "source": "GitHub Releases · Qwen Code",
-      "tags": [
-        "api_update",
-        "developer_tool",
-        "cli_tool",
-        "tool_update"
-      ],
-      "matching_tags": [
-        "api_update",
-        "developer_tool",
-        "cli_tool",
-        "tool_update"
-      ],
-      "importance": 0.7,
-      "date": "2026-12-15T21:52:06.000Z",
-      "summary": "Highlights Session PR detail cards gain Update branch and Dismiss requested changes actions, plus single-PR refresh in the conversation header PR entry. ( #20346 ) Sessions auto-compact once and retry the pending request when a provider rejects repetitive tool calls, even below the normal token threshold. ( #20686 ) ACP reports hook system messages as separate notices, keeping channel replies, SDK results, voice output, and Web Shell answers free of hook diagnostics. ( #20698 ) Usage dashboard timeouts on busy local daemons are eliminated via CPU and cache fast paths,...",
-      "category": "ai_tools"
-    },
-    {
-      "title": "Release v0.30.2-preview.0",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.2-preview.0",
-      "source": "GitHub Releases · Qwen Code",
-      "tags": [
-        "mcp",
-        "developer_tool",
-        "cli_tool",
-        "tool_update"
-      ],
-      "matching_tags": [
-        "mcp",
-        "developer_tool",
-        "cli_tool",
-        "tool_update"
-      ],
-      "importance": 0.7,
-      "date": "2026-12-15T21:23:26.000Z",
-      "summary": "What's Changed fix(core): keep Goal verifier feedback that never reached the model by @qqqys in #20597 fix(web-shell): close V1-V4 cross-mode Managed Web Shell P1 parity gaps by @wenshao in #20605 fix(serve,gate): close PR #20327 post-merge non-blocking follow-ups by @wenshao in #20620 feat(managed-local): add dev:managed-local launcher, managed.javaHome, and release hardening by @wenshao in #20607 Settle ACP prompts before flushing terminal frames and stabilize main CI tests by @yiliang114 in #20638 perf(cli): migrate lightweight core barrel imports and guard inline type side effects...",
-      "category": "ai_tools"
-    },
-    {
-      "title": "SDK TypeScript Release v0.1.55",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.55",
-      "source": "GitHub Releases · Qwen Code",
-      "tags": [
-        "api_update",
-        "github_release",
-        "developer_tool",
-        "cli_tool"
-      ],
-      "matching_tags": [
-        "api_update",
-        "github_release",
-        "developer_tool",
-        "cli_tool"
-      ],
-      "importance": 0.7,
-      "date": "2026-12-15T20:26:20.000Z",
-      "summary": "Bundled CLI Version This SDK release bundles CLI version: 0.30.3 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.30.2 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.30.1 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.30.0 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.29.10 Source: CLI built from source (same branch/ref as...",
-      "category": "ai_tools"
-    },
-    {
-      "title": "Turborepo v2.11.15",
-      "url": "https://github.com/vercel/turborepo/releases/tag/v2.11.15",
-      "source": "GitHub Releases · Turbo",
-      "tags": [
-        "api_update",
-        "developer_tool",
-        "cli_tool",
-        "tool_update"
-      ],
-      "matching_tags": [
-        "api_update",
-        "developer_tool",
-        "cli_tool",
-        "tool_update"
-      ],
-      "importance": 0.7,
-      "date": "2026-12-15T19:00:42.000Z",
-      "summary": "What's Changed Changelog chore: Release Turborepo 2.11.14 by @github-actions[bot] in #15220 fix: Stop setup plans from downloading and running uv to plan Python by @anthonyshew in #15227 fix: Refuse structured log paths that escape the repository by @anthonyshew in #15228 docs: Fix verb forms in caching guide by @Brilliancoder in #15222 fix: Read the global block in no-undeclared-env-vars by @martijn00 in #15224 fix: Resolve a task's per-toolchain command map against each package's own toolchain by @anthonyshew in #15232 fix: Bind the with-otel example's ports to localhost by @anthonyshew...",
-      "category": "ai_tools"
-    },
-    {
-      "title": "Qwen Code Desktop v0.30.2",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.30.2",
-      "source": "GitHub Releases · Qwen Code",
-      "tags": [
-        "mcp",
-        "developer_tool",
-        "cli_tool",
-        "tool_update"
-      ],
-      "matching_tags": [
-        "mcp",
-        "developer_tool",
-        "cli_tool",
-        "tool_update"
-      ],
-      "importance": 0.7,
-      "date": "2026-12-15T17:23:56.000Z",
-      "summary": "What's Changed fix(core): keep Goal verifier feedback that never reached the model by @qqqys in #20597 fix(web-shell): close V1-V4 cross-mode Managed Web Shell P1 parity gaps by @wenshao in #20605 fix(serve,gate): close PR #20327 post-merge non-blocking follow-ups by @wenshao in #20620 feat(managed-local): add dev:managed-local launcher, managed.javaHome, and release hardening by @wenshao in #20607 Settle ACP prompts before flushing terminal frames and stabilize main CI tests by @yiliang114 in #20638 perf(cli): migrate lightweight core barrel imports and guard inline type side effects...",
-      "category": "ai_tools"
-    },
-    {
-      "title": "openclaw 2026.12.12",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.12",
-      "source": "GitHub Releases · OpenClaw",
-      "tags": [
-        "product_launch",
-        "developer_tool",
-        "cli_tool",
-        "tool_update"
-      ],
-      "matching_tags": [
-        "product_launch",
-        "developer_tool",
-        "cli_tool",
-        "tool_update"
-      ],
-      "importance": 0.7,
-      "date": "2026-12-15T15:21:39.000Z",
-      "summary": "OpenClaw v2026.12.12 2,017 commits · 1,278 pull requests · 200 contributors Changes included in this release The release notes and changelog contain the same content, presented in two formats: Release notes — formatted for people. Changelog — plain Markdown for AI agents and tools. Tagged contribution record Thanks @1052326311 @4140leal-cw @aatreya @abacha @Agent-Aurelius @ainucleus555 @alexph-dev @Alix-007 @angristan @Animeoogway @anmol0b @antoinegaubil @aosolao @ArcueidMP @bajiaoshan @barnaby-coder @blackneoo @blexibot @boeingchoco @borealisalastor-byte @brandon-julio-t @brandonulrich...",
-      "category": "ai_tools"
-    },
-    {
-      "title": "SDK TypeScript Release v0.1.54",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.54",
-      "source": "GitHub Releases · Qwen Code",
-      "tags": [
-        "api_update",
-        "github_release",
-        "developer_tool",
-        "cli_tool"
-      ],
-      "matching_tags": [
-        "api_update",
-        "github_release",
-        "developer_tool",
-        "cli_tool"
-      ],
-      "importance": 0.7,
-      "date": "2026-12-15T15:20:00.000Z",
-      "summary": "Bundled CLI Version This SDK release bundles CLI version: 0.30.2 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.30.1 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.30.0 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.29.10 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.29.9 Source: CLI built from source (same branch/ref as...",
-      "category": "ai_tools"
-    },
-    {
-      "title": "v8.0.1-dev.73: docs(drive): close the additions-that-break project (#31436)",
-      "url": "https://github.com/prisma/orm/releases/tag/v8.0.1-dev.73",
-      "source": "GitHub Releases · Prisma",
-      "tags": [
-        "api_update",
-        "developer_tool",
-        "cli_tool",
-        "tool_update"
-      ],
-      "matching_tags": [
-        "api_update",
-        "developer_tool",
-        "cli_tool",
-        "tool_update"
-      ],
-      "importance": 0.7,
-      "date": "2026-12-15T10:26:24.000Z",
-      "summary": "Linked issue n/a — close-out of a project. Summary The \"Additions that break\" project is finished, so this pull request removes its working folder and records what it taught us. The project made sure that a later 8.x release can add an error code, a value to a set of values, a client member, a collection member or a query operation without breaking code written against 8.0. What a close-out is Larger work in this repository runs as a project under projects/ / , using a process called Drive. The folder holds the project's spec and plan while the work is in progress. The work itself ships...",
-      "category": "ai_tools"
-    },
-    {
-      "title": "v8.0.1-dev.69: feat(cli)!: Prisma 8 no longer supports Deno (#31430)",
-      "url": "https://github.com/prisma/orm/releases/tag/v8.0.1-dev.69",
-      "source": "GitHub Releases · Prisma",
-      "tags": [
-        "api_update",
-        "developer_tool",
-        "cli_tool",
-        "tool_update"
-      ],
-      "matching_tags": [
-        "api_update",
-        "developer_tool",
-        "cli_tool",
-        "tool_update"
-      ],
-      "importance": 0.7,
-      "date": "2026-12-15T07:57:49.000Z",
-      "summary": "Linked issue Refs TML-4018 ( Linear ), whose scope no longer includes Deno. At a glance docs/Supported Versions.md before and after: | Node.js | 24 | | Bun | 1.2 | - | Deno | 2.0 | - Node.js is the primary supported runtime. Bun and Deno are supported on a best-effort basis; ... + Node.js is the primary supported runtime. Bun is supported on a best-effort basis; ... + + Deno is not supported. Nothing tests Prisma 8 on Deno, some commands such as `prisma orm init` fail there, and Deno-specific issues will not be fixed. Summary Our version support policy ( ADR 222 ) named Deno 2.0 as the...",
-      "category": "ai_tools"
-    },
-    {
-      "title": "SDK TypeScript Release v0.1.53",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.53",
-      "source": "GitHub Releases · Qwen Code",
-      "tags": [
-        "api_update",
-        "github_release",
-        "developer_tool",
-        "cli_tool"
-      ],
-      "matching_tags": [
-        "api_update",
-        "github_release",
-        "developer_tool",
-        "cli_tool"
-      ],
-      "importance": 0.7,
-      "date": "2026-12-15T05:54:20.000Z",
-      "summary": "Bundled CLI Version This SDK release bundles CLI version: 0.30.1 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.30.0 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.29.10 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.29.9 Source: CLI built from source (same branch/ref as SDK) Bundled CLI Version This SDK release bundles CLI version: 0.29.8 Source: CLI built from source (same branch/ref as...",
-      "category": "ai_tools"
+      "importance": 0.35,
+      "date": "2026-12-16T00:00:00.000Z",
+      "summary": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.",
+      "category": "provider-blog"
     }
   ]
 }
