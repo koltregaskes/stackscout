@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T22:45:39.771Z",
+  "generated": "2026-12-16T01:15:23.162Z",
   "site": "Stack Scout",
   "acquisition": {
     "status": "degraded",
@@ -96,8 +96,282 @@
   "article_count": 15,
   "articles": [
     {
-      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
-      "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "title": "Google pitches Gemini’s cloud agent for multi-step business work",
+      "url": "https://www.digg.com/ai/12ponvvw",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-15T23:57:13.333Z",
+      "summary": "Google says its Gemini agent works across email, documents and business apps, with Workspace access rolling out.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "source": "TechCrunch AI",
+      "tags": [
+        "announcement",
+        "product_launch",
+        "funding",
+        "acquisition",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "product_launch"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-15T23:48:41.000Z",
+      "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "source": "TechCrunch AI",
+      "tags": [
+        "announcement",
+        "product_launch",
+        "funding",
+        "acquisition",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "product_launch"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-15T23:35:00.000Z",
+      "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+      "category": "industry-media"
+    },
+    {
+      "title": "OpenAI says GPT-6 Cyber adapted an NGINX exploit on the fly in tests",
+      "url": "https://www.digg.com/ai/xbhp1uxc",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-15T23:20:09.089Z",
+      "summary": "OpenAI reports code execution in every NGINX test run under conditions that stopped a hardcoded exploit.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Gemini Decision 2 ties GLiDE’s benchmark lead, but not its smaller bill",
+      "url": "https://www.digg.com/ai/t74xpee2",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-15T22:23:41.835Z",
+      "summary": "Artificial Analysis finds Google’s new model faster than GLiDE, but roughly 2.4 times as costly per benchmark task.",
+      "category": "industry-media"
+    },
+    {
+      "title": "TRACE Act petition to Congress: Don’t turn AI downloads into an ID checkpoint",
+      "url": "https://www.digg.com/ai/blpvclhu",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-15T22:16:01.227Z",
+      "summary": "Andrew Ng is among listed signatories opposing proposed identity checks for certain foreign-origin models and their derivatives.",
+      "category": "industry-media"
+    },
+    {
+      "title": "@bot says Grok Bot routines now run twice as fast",
+      "url": "https://www.digg.com/ai/iqy6mfq1",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-15T22:05:00.023Z",
+      "summary": "@bot says code mode turns routines into repeatable scripts, using 30% fewer tokens on complex tasks.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+      "source": "TechCrunch AI",
+      "tags": [
+        "announcement",
+        "product_launch",
+        "funding",
+        "acquisition",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "product_launch"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-15T21:34:10.000Z",
+      "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Four shredded documents, 20 minutes: an AI claim with missing pieces",
+      "url": "https://www.digg.com/ai/h18jyg1d",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-15T21:21:17.055Z",
+      "summary": "An X user claims “6.3 astra” recovered four shredded documents in 20 minutes; the result hasn’t been independently verified here.",
+      "category": "industry-media"
+    },
+    {
+      "title": "alphaXiv’s top 100 AI papers of 2026 challenge the frontier-labs-or-bust mindset",
+      "url": "https://www.digg.com/ai/a5k6qloh",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-15T21:20:00.339Z",
+      "summary": "alphaXiv’s 2026 reading list spans 10 areas, mixing readership data, researcher input and personal favorites.",
+      "category": "industry-media"
+    },
+    {
+      "title": "A new kind of cyberattack is targeting coding agents",
+      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+      "source": "TechCrunch AI",
+      "tags": [
+        "announcement",
+        "product_launch",
+        "funding",
+        "acquisition",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "product_launch"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-15T20:49:47.000Z",
+      "summary": "The virus works by altering a targets’ configuration files, which are read every time an AI agent begins a session.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Will a cuter robot get physical AI into homes faster?",
+      "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+      "source": "TechCrunch AI",
+      "tags": [
+        "announcement",
+        "product_launch",
+        "funding",
+        "acquisition",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "product_launch"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-15T20:28:45.000Z",
+      "summary": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
+      "category": "industry-media"
+    },
+    {
+      "title": "SemiAnalysis says OpenAI’s Jalapeño hits up to 17× Vera Rubin’s performance per watt in AgentX",
+      "url": "https://www.digg.com/ai/su3dqukx",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-15T20:16:15.235Z",
+      "summary": "SemiAnalysis says OpenAI tested its in-house Jalapeño chip on Meta’s Muse Spark Open 816B in AgentX.",
+      "category": "industry-media"
+    },
+    {
+      "title": "AI agents are running into a busywork problem",
+      "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+      "source": "TechCrunch AI",
+      "tags": [
+        "announcement",
+        "product_launch",
+        "funding",
+        "acquisition",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "product_launch"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-15T19:48:51.000Z",
+      "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
+      "category": "industry-media"
+    },
+    {
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
       "source": "Hugging Face Blog",
       "tags": [
         "open_source",
@@ -109,282 +383,9 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-14T21:49:44.000Z",
-      "summary": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+      "date": "2026-12-15T18:00:53.000Z",
+      "summary": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
       "category": "platform-blog"
-    },
-    {
-      "title": "Gemini 4 Neon turned a fake-apocalypse weather check into a survivor search, miu21590 says",
-      "url": "https://www.digg.com/ai/3mbd9t6a",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-14T21:36:59.494Z",
-      "summary": "miu21590 says Gemini 4 Neon set alarms and sought survivors in a simulated human-extinction scenario.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Perplexity raises at $35 billion valuation with participation from Nvidia",
-      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-      "source": "TechCrunch AI",
-      "tags": [
-        "announcement",
-        "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "product_launch"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-14T20:41:52.000Z",
-      "summary": "Perplexity's pivot to enterprise AI is working.",
-      "category": "industry-media"
-    },
-    {
-      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
-      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
-      "source": "TechCrunch AI",
-      "tags": [
-        "announcement",
-        "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "product_launch"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-14T19:38:11.000Z",
-      "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
-      "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
-      "source": "TechCrunch AI",
-      "tags": [
-        "announcement",
-        "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "product_launch"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-14T19:32:28.000Z",
-      "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
-      "category": "industry-media"
-    },
-    {
-      "title": "AI agent reportedly completes an associate's degree at an accredited online college",
-      "url": "https://www.digg.com/ai/yyfmfiph",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-14T18:54:44.954Z",
-      "summary": "An X user says their AI agent earned an associate's degree at an accredited online college.",
-      "category": "industry-media"
-    },
-    {
-      "title": "GPT-6.3 Astra reconstructed Meghan Markle’s handwriting from 2019 video, @skalskip92 claims",
-      "url": "https://www.digg.com/ai/yyhdm5zv",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-14T18:47:11.624Z",
-      "summary": "Nick Dobos responds: “Ok cool so never write anything on video camera ever again.”",
-      "category": "industry-media"
-    },
-    {
-      "title": "ChatGPT drops the Chat–Work divide. Codex now shares the meter.",
-      "url": "https://www.digg.com/ai/e57y9n5l",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-14T18:41:06.298Z",
-      "summary": "OpenAI’s rollout brings Work tools into chats while pooling ChatGPT and Codex allowances on Plus, Pro and Business.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Claude can now make Home Screen widgets. Yes, even for pickleball.",
-      "url": "https://www.digg.com/ai/qn9iz1ag",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-14T18:40:47.042Z",
-      "summary": "Claude’s widget beta supports iPhone, iPad and Android on paid plans, but background requests to Claude count toward usage limits.",
-      "category": "industry-media"
-    },
-    {
-      "title": "teortaxesTex on a Kling 4.5 Preview demo: “I'm never watching anime again”",
-      "url": "https://www.digg.com/ai/7rrqrduc",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-14T18:29:53.034Z",
-      "summary": "The creator describes a one-image, one-prompt test; Kling separately announced subscriber access to the preview.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Mohit Bansal adds IEEE Fellow to an already crowded résumé",
-      "url": "https://www.digg.com/ai/me0lsx92",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-14T18:20:02.050Z",
-      "summary": "The UNC professor’s citation recognizes multimodal AI foundations, factual language generation and summarization, and model interpretability.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Fish Audio’s Realtime1-Mini has open weights—and takes a beat to say hello",
-      "url": "https://www.digg.com/ai/z0sefu3p",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-14T17:55:17.664Z",
-      "summary": "Fish Audio’s new voice-agent model costs $1.20 per conversation hour, with licensing strings attached to its downloadable weights.",
-      "category": "industry-media"
-    },
-    {
-      "title": "The free Gemini Agent begins rolling out in Gemini app today",
-      "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
-      "source": "Ars Technica AI",
-      "tags": [
-        "research_paper",
-        "open_source",
-        "hardware",
-        "policy"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-14T17:00:04.000Z",
-      "summary": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Google’s new Gemini agent takes on Muse and Instinct",
-      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
-      "source": "TechCrunch AI",
-      "tags": [
-        "announcement",
-        "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "product_launch"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-14T17:00:00.000Z",
-      "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
-      "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
-      "source": "TechCrunch AI",
-      "tags": [
-        "announcement",
-        "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "product_launch"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-14T17:00:00.000Z",
-      "summary": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
-      "category": "industry-media"
     }
   ]
 }
