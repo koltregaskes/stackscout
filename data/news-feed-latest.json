@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-17T11:42:45.771Z",
+  "generated": "2026-12-18T11:22:35.255Z",
   "site": "Stack Scout",
   "acquisition": {
-    "status": "degraded",
+    "status": "healthy",
     "attempted": 14,
-    "succeeded": 13,
-    "failed": 1,
+    "succeeded": 14,
+    "failed": 0,
     "sources": [
       {
         "id": "techcrunch-ai",
@@ -17,7 +17,7 @@
         "id": "the-verge-ai",
         "name": "The Verge AI",
         "required": false,
-        "outcome": "failure"
+        "outcome": "success"
       },
       {
         "id": "ars-technica-ai",
@@ -96,8 +96,26 @@
   "article_count": 15,
   "articles": [
     {
-      "title": "Strogatz's AI 'singularity in miniature' has a very long decimal",
-      "url": "https://www.digg.com/ai/lrhby4q5",
+      "title": "debuting it in 2024",
+      "url": "https://www.theverge.com/2024/12/12/24319808/hey-santa-are-you-real-or-just-a-chatbot",
+      "source": "The Verge AI",
+      "tags": [
+        "announcement",
+        "product_launch",
+        "policy",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "product_launch"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-18T10:44:54.000Z",
+      "summary": "debuting it in 2024",
+      "category": "industry-media"
+    },
+    {
+      "title": "HeyGen announces Seedance 2.6—with a beta-sized asterisk",
+      "url": "https://www.digg.com/ai/a3dausoq",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -111,13 +129,13 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-17T09:36:37.767Z",
-      "summary": "Strogatz says AI-assisted research settled a 20-year synchronization problem by proving a known lower bound is the exact threshold.",
+      "date": "2026-12-18T08:10:29.743Z",
+      "summary": "HeyGen touts native 4K and multi-shot video, but says the rollout is in beta and queues may run long.",
       "category": "industry-media"
     },
     {
-      "title": "Talos Engine wants AI agents making games, not waiting for the editor",
-      "url": "https://www.digg.com/ai/7iiwkwzh",
+      "title": "Researchers report faster speculative decoding by locking in randomness",
+      "url": "https://www.digg.com/ai/bidhtstw",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -131,13 +149,13 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-17T08:58:46.668Z",
-      "summary": "Sean Pinnock’s Rust-based engine promises faster AI development, but access is invitation-only and its speed claims are developer-reported.",
+      "date": "2026-12-18T07:57:03.599Z",
+      "summary": "Zero Entropy researchers report 1.15× DFlash-2’s throughput in exact-decoding tests, with a faster variant relaxing exactness.",
       "category": "industry-media"
     },
     {
-      "title": "Keyboard optional? Localghost says Astra 6.3 understood their typing",
-      "url": "https://www.digg.com/ai/y6i3fwhk",
+      "title": "Adjudicator backs @DKokotajlo’s AI engineer-replacement prediction; @geoffreyirving disagrees",
+      "url": "https://www.digg.com/ai/wguwqcwj",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -151,13 +169,71 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-17T05:57:38.519Z",
-      "summary": "Astra 6.3 recognized intended typing despite misplaced fingers and wrong-key taps, according to localghost.",
+      "date": "2026-12-18T06:06:53.800Z",
+      "summary": "@nabla_theta backs Daniel’s prediction that AI could replace a circa-2023 OpenAI engineer; @geoffreyirving disagrees.",
       "category": "industry-media"
     },
     {
-      "title": "How Higgsfield built a fast-growing business around AI video",
-      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "source": "Hugging Face Blog",
+      "tags": [
+        "open_source",
+        "model_release",
+        "tool_use",
+        "agentic_framework"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-18T05:00:13.000Z",
+      "summary": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "category": "platform-blog"
+    },
+    {
+      "title": "Musk’s Grok 4.8 pitch: next week, but “not yet a leading model”",
+      "url": "https://www.digg.com/ai/r31sy0xs",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-18T03:00:25.800Z",
+      "summary": "Musk pencils in Grok 4.9 for roughly January 2027 and Christmas Eve training for Grok 3.6T, not a festive launch.",
+      "category": "industry-media"
+    },
+    {
+      "title": "ChatGPT says its dots are coming to Apple Watch, calls and all",
+      "url": "https://www.digg.com/ai/h3p2f42g",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-18T02:50:12.705Z",
+      "summary": "ChatGPT announces dot messaging and calls on Apple Watch, plus iPhone app connections and Mac menu-bar access.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
       "source": "TechCrunch AI",
       "tags": [
         "announcement",
@@ -170,13 +246,32 @@
         "product_launch"
       ],
       "importance": 0.35,
-      "date": "2026-12-17T04:53:24.000Z",
-      "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+      "date": "2026-12-18T01:32:25.000Z",
+      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
       "category": "industry-media"
     },
     {
-      "title": "Saffron Huang shares Vol. II of Letters from a Young Technologist",
-      "url": "https://www.digg.com/ai/ati41eyo",
+      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+      "source": "TechCrunch AI",
+      "tags": [
+        "announcement",
+        "product_launch",
+        "funding",
+        "acquisition",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "product_launch"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-18T01:02:00.000Z",
+      "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Andon Labs says Astra hit ‘quindecillionaire’ status—in benchmark dollars",
+      "url": "https://www.digg.com/ai/7qbzprye",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -190,13 +285,13 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-17T04:30:28.968Z",
-      "summary": "Huang says the seven-essay collection explores craft, science, public service and what matters amid AI’s advance.",
+      "date": "2026-12-18T00:25:53.190Z",
+      "summary": "The lab claims an “infinite money glitch” sent GPT-6.3 Astra past Vending-Bench 2’s previous $16,843 record.",
       "category": "industry-media"
     },
     {
-      "title": "Sabi launches Noema-1.5, claiming the open-weight crown below 30B parameters",
-      "url": "https://www.digg.com/ai/qk246nal",
+      "title": "@alexmichael quotes Amodei: Mythos could have crushed Anthropic’s rivals",
+      "url": "https://www.digg.com/ai/dsriwdsp",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -210,13 +305,13 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-17T02:17:38.264Z",
-      "summary": "@rohanpaul_ai says the 27B model runs its middle layers twice per token without adding weights.",
+      "date": "2026-12-18T00:20:36.885Z",
+      "summary": "According to @alexmichael, Amodei says Anthropic passed up the chance to turn Mythos into a money machine.",
       "category": "industry-media"
     },
     {
-      "title": "Trump says Amazon and Microsoft can sign White House Super Intelligence accord",
-      "url": "https://www.digg.com/ai/ztqc7n02",
+      "title": "Alpöge boycott claim gets a “pathetic” verdict from @martin_casado",
+      "url": "https://www.digg.com/ai/v1a15glw",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -230,33 +325,13 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-17T02:12:39.921Z",
-      "summary": "Microsoft says it will implement the accord and work with its task force on safety and national security.",
+      "date": "2026-12-18T00:17:30.495Z",
+      "summary": "An alleged Alpöge boycott draws @martin_casado’s scorn, while @mvernal asks whether AI or flouted academic norms explain the anger.",
       "category": "industry-media"
     },
     {
-      "title": "BX3D creator says Codex helped build a 3D engine for the original NES",
-      "url": "https://www.digg.com/ai/x880tfzt",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-17T01:43:48.411Z",
-      "summary": "Using MMC5, BX3D runs on original NES hardware without 3D acceleration, according to its creator.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
       "source": "TechCrunch AI",
       "tags": [
         "announcement",
@@ -269,13 +344,13 @@
         "product_launch"
       ],
       "importance": 0.35,
-      "date": "2026-12-17T01:09:22.000Z",
-      "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+      "date": "2026-12-17T22:16:36.000Z",
+      "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
       "category": "industry-media"
     },
     {
-      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "title": "Mercor acknowledges customers paused projects after security incident",
+      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
       "source": "TechCrunch AI",
       "tags": [
         "announcement",
@@ -288,33 +363,13 @@
         "product_launch"
       ],
       "importance": 0.35,
-      "date": "2026-12-17T00:21:58.000Z",
-      "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+      "date": "2026-12-17T20:58:38.000Z",
+      "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
       "category": "industry-media"
     },
     {
-      "title": "Anna’s Archive says server lockout may mark its end",
-      "url": "https://www.digg.com/ai/qf8easth",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-16T22:50:07.965Z",
-      "summary": "Anna’s Archive says an apparent enforcement action has locked it out of servers, halting operations.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Google launches Titanium, its first dedicated frontier cyber model",
-      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
       "source": "TechCrunch AI",
       "tags": [
         "announcement",
@@ -327,65 +382,8 @@
         "product_launch"
       ],
       "importance": 0.35,
-      "date": "2026-12-16T22:01:11.000Z",
-      "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
-      "category": "industry-media"
-    },
-    {
-      "title": "State AGs say they don’t need new laws to rein in frontier AI",
-      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-      "source": "TechCrunch AI",
-      "tags": [
-        "announcement",
-        "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "product_launch"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-16T20:48:54.000Z",
-      "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
-      "category": "industry-media"
-    },
-    {
-      "title": "The unfolding Jensen Huang scandal: a timeline",
-      "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-      "source": "TechCrunch AI",
-      "tags": [
-        "announcement",
-        "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "product_launch"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-16T20:40:00.000Z",
-      "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Muse arrives on Meta AI glasses in the US",
-      "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
-      "source": "TechCrunch AI",
-      "tags": [
-        "announcement",
-        "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "product_launch"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-16T20:38:07.000Z",
-      "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
+      "date": "2026-12-17T20:52:29.000Z",
+      "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
       "category": "industry-media"
     }
   ]
