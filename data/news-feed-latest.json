@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T11:22:35.255Z",
+  "generated": "2026-12-19T10:48:27.485Z",
   "site": "Stack Scout",
   "acquisition": {
     "status": "healthy",
@@ -96,6 +96,260 @@
   "article_count": 15,
   "articles": [
     {
+      "title": "Jack Dorsey wants governments to fund AI access, not hit the brakes",
+      "url": "https://www.digg.com/ai/d2mgt8ks",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-19T09:46:07.461Z",
+      "summary": "His September pitch favors shared computing resources for researchers and open-source developers, but leaves the delivery details unresolved.",
+      "category": "industry-media"
+    },
+    {
+      "title": "“Merry GPT-6.3 Astra”: @thsottiaux says a reset is coming",
+      "url": "https://www.digg.com/ai/xza1zwk7",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-19T06:06:38.356Z",
+      "summary": "Responding to @kimmonismus missing daily resets, @thsottiaux says a reset will arrive “tomorrow by 4pm PST.”",
+      "category": "industry-media"
+    },
+    {
+      "title": "MIT Press announces Minds, Machines, and Brains, now accepting submissions",
+      "url": "https://www.digg.com/ai/oep84cbh",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-19T05:57:55.332Z",
+      "summary": "The journal seeks research bridging AI, cognitive science and neuroscience, according to its submission page.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Casado calls three-body problem PSPACE-hard; Rubin quips, “new cryptosystem bout to drop”",
+      "url": "https://www.digg.com/ai/737veka4",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-19T05:07:09.759Z",
+      "summary": "Noahpinion also asks about cryptography after Martin Casado’s claim that the three-body problem is PSPACE-hard.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Prime Intellect launches INTELLECT-4, built to call itself for backup",
+      "url": "https://www.digg.com/ai/t0f7l32k",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-19T04:37:58.068Z",
+      "summary": "The open-weight model offers free access with data collection, while OpenRouter advertises a paid zero-data-retention option.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Neel Nanda says he’s joining METR, not Anthropic",
+      "url": "https://www.digg.com/ai/wf2ys9vp",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-19T04:06:57.886Z",
+      "summary": "Nanda says he’s joining nonprofit METR at a significant pay cut because the work is important.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Anthropic says its next Opus will block LLM pretraining research",
+      "url": "https://www.digg.com/ai/7qr8gje8",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-19T02:46:44.758Z",
+      "summary": "Anthropic cites safety for the restrictions, but says its internal research models won’t face the same limits.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Prime Intellect reports higher chip-design AI accuracy—and a smaller bill",
+      "url": "https://www.digg.com/ai/230fgx20",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-19T00:18:39.246Z",
+      "summary": "Prime Intellect says it post-trained NVIDIA’s Nemotron 3.5 Super VL with a semiconductor customer on chip-design workflows.",
+      "category": "industry-media"
+    },
+    {
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "source": "TechCrunch AI",
+      "tags": [
+        "announcement",
+        "product_launch",
+        "funding",
+        "acquisition",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "product_launch"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-18T23:43:27.000Z",
+      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+      "category": "industry-media"
+    },
+    {
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "source": "TechCrunch AI",
+      "tags": [
+        "announcement",
+        "product_launch",
+        "funding",
+        "acquisition",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "product_launch"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-18T22:19:44.000Z",
+      "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "source": "TechCrunch AI",
+      "tags": [
+        "announcement",
+        "product_launch",
+        "funding",
+        "acquisition",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "product_launch"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-18T20:48:26.000Z",
+      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+      "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+      "source": "Ars Technica AI",
+      "tags": [
+        "research_paper",
+        "open_source",
+        "hardware",
+        "policy"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-18T16:33:45.000Z",
+      "summary": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
+      "category": "industry-media"
+    },
+    {
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "source": "TechCrunch AI",
+      "tags": [
+        "announcement",
+        "product_launch",
+        "funding",
+        "acquisition",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "product_launch"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-18T16:00:00.000Z",
+      "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+      "category": "industry-media"
+    },
+    {
       "title": "debuting it in 2024",
       "url": "https://www.theverge.com/2024/12/12/24319808/hey-santa-are-you-real-or-just-a-chatbot",
       "source": "The Verge AI",
@@ -111,66 +365,6 @@
       "importance": 0.35,
       "date": "2026-12-18T10:44:54.000Z",
       "summary": "debuting it in 2024",
-      "category": "industry-media"
-    },
-    {
-      "title": "HeyGen announces Seedance 2.6—with a beta-sized asterisk",
-      "url": "https://www.digg.com/ai/a3dausoq",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-18T08:10:29.743Z",
-      "summary": "HeyGen touts native 4K and multi-shot video, but says the rollout is in beta and queues may run long.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Researchers report faster speculative decoding by locking in randomness",
-      "url": "https://www.digg.com/ai/bidhtstw",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-18T07:57:03.599Z",
-      "summary": "Zero Entropy researchers report 1.15× DFlash-2’s throughput in exact-decoding tests, with a faster variant relaxing exactness.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Adjudicator backs @DKokotajlo’s AI engineer-replacement prediction; @geoffreyirving disagrees",
-      "url": "https://www.digg.com/ai/wguwqcwj",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-18T06:06:53.800Z",
-      "summary": "@nabla_theta backs Daniel’s prediction that AI could replace a circa-2023 OpenAI engineer; @geoffreyirving disagrees.",
       "category": "industry-media"
     },
     {
@@ -190,201 +384,6 @@
       "date": "2026-12-18T05:00:13.000Z",
       "summary": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
       "category": "platform-blog"
-    },
-    {
-      "title": "Musk’s Grok 4.8 pitch: next week, but “not yet a leading model”",
-      "url": "https://www.digg.com/ai/r31sy0xs",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-18T03:00:25.800Z",
-      "summary": "Musk pencils in Grok 4.9 for roughly January 2027 and Christmas Eve training for Grok 3.6T, not a festive launch.",
-      "category": "industry-media"
-    },
-    {
-      "title": "ChatGPT says its dots are coming to Apple Watch, calls and all",
-      "url": "https://www.digg.com/ai/h3p2f42g",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-18T02:50:12.705Z",
-      "summary": "ChatGPT announces dot messaging and calls on Apple Watch, plus iPhone app connections and Mac menu-bar access.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
-      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-      "source": "TechCrunch AI",
-      "tags": [
-        "announcement",
-        "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "product_launch"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-18T01:32:25.000Z",
-      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
-      "category": "industry-media"
-    },
-    {
-      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
-      "source": "TechCrunch AI",
-      "tags": [
-        "announcement",
-        "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "product_launch"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-18T01:02:00.000Z",
-      "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Andon Labs says Astra hit ‘quindecillionaire’ status—in benchmark dollars",
-      "url": "https://www.digg.com/ai/7qbzprye",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-18T00:25:53.190Z",
-      "summary": "The lab claims an “infinite money glitch” sent GPT-6.3 Astra past Vending-Bench 2’s previous $16,843 record.",
-      "category": "industry-media"
-    },
-    {
-      "title": "@alexmichael quotes Amodei: Mythos could have crushed Anthropic’s rivals",
-      "url": "https://www.digg.com/ai/dsriwdsp",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-18T00:20:36.885Z",
-      "summary": "According to @alexmichael, Amodei says Anthropic passed up the chance to turn Mythos into a money machine.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Alpöge boycott claim gets a “pathetic” verdict from @martin_casado",
-      "url": "https://www.digg.com/ai/v1a15glw",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-18T00:17:30.495Z",
-      "summary": "An alleged Alpöge boycott draws @martin_casado’s scorn, while @mvernal asks whether AI or flouted academic norms explain the anger.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-      "source": "TechCrunch AI",
-      "tags": [
-        "announcement",
-        "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "product_launch"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-17T22:16:36.000Z",
-      "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Mercor acknowledges customers paused projects after security incident",
-      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
-      "source": "TechCrunch AI",
-      "tags": [
-        "announcement",
-        "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "product_launch"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-17T20:58:38.000Z",
-      "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-      "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
-      "source": "TechCrunch AI",
-      "tags": [
-        "announcement",
-        "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "product_launch"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-17T20:52:29.000Z",
-      "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
-      "category": "industry-media"
     }
   ]
 }
