@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T10:48:27.485Z",
+  "generated": "2026-12-20T10:52:12.873Z",
   "site": "Stack Scout",
   "acquisition": {
     "status": "healthy",
@@ -96,8 +96,8 @@
   "article_count": 15,
   "articles": [
     {
-      "title": "Jack Dorsey wants governments to fund AI access, not hit the brakes",
-      "url": "https://www.digg.com/ai/d2mgt8ks",
+      "title": "@elder_plinius claims a 422B-model jailbreak fits in a QR code",
+      "url": "https://www.digg.com/ai/pqplyciu",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -111,13 +111,13 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-19T09:46:07.461Z",
-      "summary": "His September pitch favors shared computing resources for researchers and open-source developers, but leaves the delivery details unresolved.",
+      "date": "2026-12-20T07:45:06.175Z",
+      "summary": "@elder_plinius says a 2,817-byte patch raised hard-prompt compliance from 0% to 90% on a 422B model.",
       "category": "industry-media"
     },
     {
-      "title": "“Merry GPT-6.3 Astra”: @thsottiaux says a reset is coming",
-      "url": "https://www.digg.com/ai/xza1zwk7",
+      "title": "CoderBak pitches Anagram as an AI text detector small enough for your browser",
+      "url": "https://www.digg.com/ai/h2zbygzo",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -131,13 +131,13 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-19T06:06:38.356Z",
-      "summary": "Responding to @kimmonismus missing daily resets, @thsottiaux says a reset will arrive “tomorrow by 4pm PST.”",
+      "date": "2026-12-20T07:35:32.488Z",
+      "summary": "CoderBak claims the open-source Anagram detector matches Pangram 4.1 on benchmarks despite its browser-friendly size.",
       "category": "industry-media"
     },
     {
-      "title": "MIT Press announces Minds, Machines, and Brains, now accepting submissions",
-      "url": "https://www.digg.com/ai/oep84cbh",
+      "title": "Timothée Chalamet pleads for AI guardrails on SNL, Consequence reports",
+      "url": "https://www.digg.com/ai/34qixp39",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -151,13 +151,13 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-19T05:57:55.332Z",
-      "summary": "The journal seeks research bridging AI, cognitive science and neuroscience, according to its submission page.",
+      "date": "2026-12-20T07:06:00.474Z",
+      "summary": "Consequence reports Timothée Chalamet closed SNL’s Christmas episode by urging those in power to impose AI guardrails.",
       "category": "industry-media"
     },
     {
-      "title": "Casado calls three-body problem PSPACE-hard; Rubin quips, “new cryptosystem bout to drop”",
-      "url": "https://www.digg.com/ai/737veka4",
+      "title": "Gabbard calls Anthropic’s AI-treatment stance “insanity,” @itsmikeluso reports",
+      "url": "https://www.digg.com/ai/1idsb3fr",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -171,13 +171,13 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-19T05:07:09.759Z",
-      "summary": "Noahpinion also asks about cryptography after Martin Casado’s claim that the three-body problem is PSPACE-hard.",
+      "date": "2026-12-20T06:56:30.159Z",
+      "summary": "According to @itsmikeluso, Gabbard criticized Anthropic’s reported ban on abusive AI treatment at AmericaFest in Phoenix.",
       "category": "industry-media"
     },
     {
-      "title": "Prime Intellect launches INTELLECT-4, built to call itself for backup",
-      "url": "https://www.digg.com/ai/t0f7l32k",
+      "title": "Nvidia posts six words on research. Cue the ‘civil war’ talk.",
+      "url": "https://www.digg.com/ai/vv26f9nc",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -191,13 +191,13 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-19T04:37:58.068Z",
-      "summary": "The open-weight model offers free access with data collection, while OpenRouter advertises a paid zero-data-retention option.",
+      "date": "2026-12-20T06:46:17.338Z",
+      "summary": "Polymarket framed Nvidia’s research comment as an apparent jab at Anthropic, but the caption doesn’t name the company.",
       "category": "industry-media"
     },
     {
-      "title": "Neel Nanda says he’s joining METR, not Anthropic",
-      "url": "https://www.digg.com/ai/wf2ys9vp",
+      "title": "Hassabis outlines AI’s homework loop: generate problems, solve them, train again",
+      "url": "https://www.digg.com/ai/7b5orwmf",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -211,13 +211,13 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-19T04:06:57.886Z",
-      "summary": "Nanda says he’s joining nonprofit METR at a significant pay cut because the work is important.",
+      "date": "2026-12-20T06:25:11.200Z",
+      "summary": "In quotes shared by Rohan Paul, Hassabis links synthetic training data to problems with checkable answers.",
       "category": "industry-media"
     },
     {
-      "title": "Anthropic says its next Opus will block LLM pretraining research",
-      "url": "https://www.digg.com/ai/7qr8gje8",
+      "title": "xQc hands FL Studio’s controls to ‘Skydive,’ drahirt says",
+      "url": "https://www.digg.com/ai/4u7z8qos",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -231,13 +231,13 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-19T02:46:44.758Z",
-      "summary": "Anthropic cites safety for the restrictions, but says its internal research models won’t face the same limits.",
+      "date": "2026-12-20T05:15:49.396Z",
+      "summary": "Bloomjpg says OpenAI’s “Skydive” doubles as xQc’s singing coach while producing a song in FL Studio.",
       "category": "industry-media"
     },
     {
-      "title": "Prime Intellect reports higher chip-design AI accuracy—and a smaller bill",
-      "url": "https://www.digg.com/ai/230fgx20",
+      "title": "‘MIT + NO CLAUDE’ license tells Anthropic: this code isn’t for you",
+      "url": "https://www.digg.com/ai/g3j9jqm3",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -251,8 +251,46 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-19T00:18:39.246Z",
-      "summary": "Prime Intellect says it post-trained NVIDIA’s Nemotron 3.5 Super VL with a semiconductor customer on chip-design workflows.",
+      "date": "2026-12-20T03:22:43.072Z",
+      "summary": "The Shop’s license protests Anthropic’s planned research limits with a company-specific exclusion, making it source-available rather than open source.",
+      "category": "industry-media"
+    },
+    {
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "source": "TechCrunch AI",
+      "tags": [
+        "announcement",
+        "product_launch",
+        "funding",
+        "acquisition",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "product_launch"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-19T20:43:28.000Z",
+      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "category": "industry-media"
+    },
+    {
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "source": "TechCrunch AI",
+      "tags": [
+        "announcement",
+        "product_launch",
+        "funding",
+        "acquisition",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "product_launch"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-19T20:05:57.000Z",
+      "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
       "category": "industry-media"
     },
     {
@@ -348,42 +386,6 @@
       "date": "2026-12-18T16:00:00.000Z",
       "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
       "category": "industry-media"
-    },
-    {
-      "title": "debuting it in 2024",
-      "url": "https://www.theverge.com/2024/12/12/24319808/hey-santa-are-you-real-or-just-a-chatbot",
-      "source": "The Verge AI",
-      "tags": [
-        "announcement",
-        "product_launch",
-        "policy",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "product_launch"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-18T10:44:54.000Z",
-      "summary": "debuting it in 2024",
-      "category": "industry-media"
-    },
-    {
-      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-      "source": "Hugging Face Blog",
-      "tags": [
-        "open_source",
-        "model_release",
-        "tool_use",
-        "agentic_framework"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-18T05:00:13.000Z",
-      "summary": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-      "category": "platform-blog"
     }
   ]
 }
