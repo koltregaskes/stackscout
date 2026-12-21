@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T10:52:12.873Z",
+  "generated": "2026-12-21T13:02:42.802Z",
   "site": "Stack Scout",
   "acquisition": {
     "status": "healthy",
@@ -96,8 +96,8 @@
   "article_count": 15,
   "articles": [
     {
-      "title": "@elder_plinius claims a 422B-model jailbreak fits in a QR code",
-      "url": "https://www.digg.com/ai/pqplyciu",
+      "title": "Muon’s up-to-5.53× speedup claim needs a look under the hood",
+      "url": "https://www.digg.com/ai/zqrm2z5g",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -111,13 +111,13 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-20T07:45:06.175Z",
-      "summary": "@elder_plinius says a 2,817-byte patch raised hard-prompt compliance from 0% to 90% on a 422B model.",
+      "date": "2026-12-21T11:35:43.076Z",
+      "summary": "yigitkxk reports faster Muon benchmarks on B200, but the announcement doesn’t establish faster end-to-end AI training.",
       "category": "industry-media"
     },
     {
-      "title": "CoderBak pitches Anagram as an AI text detector small enough for your browser",
-      "url": "https://www.digg.com/ai/h2zbygzo",
+      "title": "All Purpose reportedly hit a $1 billion-plus valuation. Revenue hadn’t arrived.",
+      "url": "https://www.digg.com/ai/2oiusi5u",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -131,13 +131,13 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-20T07:35:32.488Z",
-      "summary": "CoderBak claims the open-source Anagram detector matches Pangram 4.1 on benchmarks despite its browser-friendly size.",
+      "date": "2026-12-21T11:24:33.912Z",
+      "summary": "All Purpose has raised $180 million and says it’s building infrastructure to make specialist AI models play nicely together.",
       "category": "industry-media"
     },
     {
-      "title": "Timothée Chalamet pleads for AI guardrails on SNL, Consequence reports",
-      "url": "https://www.digg.com/ai/34qixp39",
+      "title": "lasse_ai reports “dead neurons” in a second Mistral model",
+      "url": "https://www.digg.com/ai/dmgrl0jm",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -151,13 +151,13 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-20T07:06:00.474Z",
-      "summary": "Consequence reports Timothée Chalamet closed SNL’s Christmas episode by urging those in power to impose AI guardrails.",
+      "date": "2026-12-21T10:25:49.851Z",
+      "summary": "The scan found “dead neurons” in Mistral’s 95B model but none in three others, lasse_ai says.",
       "category": "industry-media"
     },
     {
-      "title": "Gabbard calls Anthropic’s AI-treatment stance “insanity,” @itsmikeluso reports",
-      "url": "https://www.digg.com/ai/1idsb3fr",
+      "title": "Lanyon says it found 10-plus algorithms. An audit challenges the “verified” part",
+      "url": "https://www.digg.com/ai/4cmd5wix",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -171,13 +171,13 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-20T06:56:30.159Z",
-      "summary": "According to @itsmikeluso, Gabbard criticized Anthropic’s reported ban on abusive AI treatment at AmericaFest in Phoenix.",
+      "date": "2026-12-21T10:04:57.595Z",
+      "summary": "An audit reports rejected Lean proofs and solver-specification errors, challenging Lanyon’s claim of formally verified code.",
       "category": "industry-media"
     },
     {
-      "title": "Nvidia posts six words on research. Cue the ‘civil war’ talk.",
-      "url": "https://www.digg.com/ai/vv26f9nc",
+      "title": "Musk says Grok Bot needs its blooper reel, not more easy wins",
+      "url": "https://www.digg.com/ai/p6xllf9m",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -191,13 +191,13 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-20T06:46:17.338Z",
-      "summary": "Polymarket framed Nvidia’s research comment as an apparent jab at Anthropic, but the caption doesn’t name the company.",
+      "date": "2026-12-21T09:45:23.016Z",
+      "summary": "Musk compares the priority to Tesla FSD, but his post doesn’t spell out how user data is handled.",
       "category": "industry-media"
     },
     {
-      "title": "Hassabis outlines AI’s homework loop: generate problems, solve them, train again",
-      "url": "https://www.digg.com/ai/7b5orwmf",
+      "title": "Claudn’t’s ‘research preview’ comes with a reputation for saying no",
+      "url": "https://www.digg.com/ai/l9qpuzg4",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -211,13 +211,13 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-20T06:25:11.200Z",
-      "summary": "In quotes shared by Rohan Paul, Hassabis links synthetic training data to problems with checkable answers.",
+      "date": "2026-12-21T08:15:05.128Z",
+      "summary": "Littmath’s announcement borrows AI-safety language; posters describe a parody chatbot whose big trick is refusing every request.",
       "category": "industry-media"
     },
     {
-      "title": "xQc hands FL Studio’s controls to ‘Skydive,’ drahirt says",
-      "url": "https://www.digg.com/ai/4u7z8qos",
+      "title": "Google Research unveils Model Specializer to tackle model-tuning grunt work",
+      "url": "https://www.digg.com/ai/8xnu52eh",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -231,13 +231,13 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-20T05:15:49.396Z",
-      "summary": "Bloomjpg says OpenAI’s “Skydive” doubles as xQc’s singing coach while producing a song in FL Studio.",
+      "date": "2026-12-21T07:55:34.173Z",
+      "summary": "Google says its experimental agent automates data checks, prompt optimization and fine-tuning for domain experts.",
       "category": "industry-media"
     },
     {
-      "title": "‘MIT + NO CLAUDE’ license tells Anthropic: this code isn’t for you",
-      "url": "https://www.digg.com/ai/g3j9jqm3",
+      "title": "Daniel Dumbrill accuses Anthropic of canceling his subscription in retaliation for critical videos",
+      "url": "https://www.digg.com/ai/q1by7u6b",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -251,8 +251,103 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-20T03:22:43.072Z",
-      "summary": "The Shop’s license protests Anthropic’s planned research limits with a company-specific exclusion, making it source-available rather than open source.",
+      "date": "2026-12-21T05:15:36.217Z",
+      "summary": "Dumbrill says Anthropic refused refunds for his unused subscription and an additional $200 in API credits.",
+      "category": "industry-media"
+    },
+    {
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "source": "TechCrunch AI",
+      "tags": [
+        "announcement",
+        "product_launch",
+        "funding",
+        "acquisition",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "product_launch"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-21T01:00:00.000Z",
+      "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+      "category": "industry-media"
+    },
+    {
+      "title": "‘Dune’ director says ‘there’s no AI in the film’",
+      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "source": "TechCrunch AI",
+      "tags": [
+        "announcement",
+        "product_launch",
+        "funding",
+        "acquisition",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "product_launch"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-20T21:48:42.000Z",
+      "summary": "\"If it replaces human creativity, then there's a problem.\"",
+      "category": "industry-media"
+    },
+    {
+      "title": "US Senate passes new chip export controls",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "source": "TechCrunch AI",
+      "tags": [
+        "announcement",
+        "product_launch",
+        "funding",
+        "acquisition",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "product_launch"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-20T21:05:06.000Z",
+      "summary": "The House could take up the bill on Monday.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "source": "TechCrunch AI",
+      "tags": [
+        "announcement",
+        "product_launch",
+        "funding",
+        "acquisition",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "product_launch"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-20T17:26:34.000Z",
+      "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+      "category": "industry-media"
+    },
+    {
+      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "source": "TechCrunch AI",
+      "tags": [
+        "announcement",
+        "product_launch",
+        "funding",
+        "acquisition",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "product_launch"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-20T16:10:00.000Z",
+      "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
       "category": "industry-media"
     },
     {
@@ -291,100 +386,6 @@
       "importance": 0.35,
       "date": "2026-12-19T20:05:57.000Z",
       "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
-      "category": "industry-media"
-    },
-    {
-      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-      "source": "TechCrunch AI",
-      "tags": [
-        "announcement",
-        "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "product_launch"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-18T23:43:27.000Z",
-      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
-      "category": "industry-media"
-    },
-    {
-      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-      "source": "TechCrunch AI",
-      "tags": [
-        "announcement",
-        "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "product_launch"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-18T22:19:44.000Z",
-      "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-      "source": "TechCrunch AI",
-      "tags": [
-        "announcement",
-        "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "product_launch"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-18T20:48:26.000Z",
-      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
-      "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
-      "source": "Ars Technica AI",
-      "tags": [
-        "research_paper",
-        "open_source",
-        "hardware",
-        "policy"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-18T16:33:45.000Z",
-      "summary": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
-      "category": "industry-media"
-    },
-    {
-      "title": "OpenAI adds live video chat to ChatGPT",
-      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-      "source": "TechCrunch AI",
-      "tags": [
-        "announcement",
-        "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "product_launch"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-18T16:00:00.000Z",
-      "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
       "category": "industry-media"
     }
   ]
