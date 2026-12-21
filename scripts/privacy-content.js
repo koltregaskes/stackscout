@@ -1,4 +1,4 @@
-const FONT_HOSTS = ['fonts.googleapis.com', 'fonts.gstatic.com']
+const FONT_HOSTS = []
 const LINK_HOSTS = [
   'blog.n8n.io', 'cli.github.com', 'developers.cloudflare.com', 'developers.openai.com',
   'docs.anthropic.com', 'docs.github.com', 'docs.n8n.io', 'elusionworks.com', 'github.com',
@@ -29,8 +29,8 @@ function renderPrivacyContent(contactEmail, escapeHtml) {
         </article>
         <article class="detail-panel">
           <h2>Fonts and other connections</h2>
-          <p>Pages load Archivo, Public Sans and Martian Mono through Google Fonts. Loading a page connects to fonts.googleapis.com for styles and fonts.gstatic.com for font files. Google can receive your IP address, browser information and request metadata. The page sets a strict-origin-when-cross-origin referrer policy. Google Fonts is an external request even though this site has no analytics.</p>
-          <p>See <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's privacy policy</a> for its handling and any international transfers. Its current retention periods have not been verified here. No other third-party script, image, video, embedded widget or analytics host is loaded by the current built pages. The host lists below distinguish font requests from links and metadata.</p>
+          <p>Pages use self-hosted Archivo, Public Sans and Martian Mono font files served with the site, so loading a page makes no font requests to third parties. The page sets a strict-origin-when-cross-origin referrer policy. There is no analytics request even though this site has no analytics.</p>
+          <p>No third-party script, image, video, embedded widget, font or analytics host is loaded by the current built pages. The host lists below distinguish external links and metadata from resource requests.</p>
         </article>
         <article class="detail-panel">
           <h2>Service worker and browser storage</h2>
