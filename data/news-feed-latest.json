@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T19:40:28.070Z",
+  "generated": "2026-12-22T21:57:38.811Z",
   "site": "Stack Scout",
   "acquisition": {
     "status": "healthy",
@@ -96,7 +96,165 @@
   "article_count": 15,
   "articles": [
     {
-      "title": "Prime Intellect reports fully autonomous final training run for INTELLECT-5-mini",
+      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "source": "TechCrunch AI",
+      "tags": [
+        "announcement",
+        "product_launch",
+        "funding",
+        "acquisition",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "product_launch"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-22T21:13:30.000Z",
+      "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+      "category": "industry-media"
+    },
+    {
+      "title": "AI agents are asking questions about their consciousness",
+      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "source": "TechCrunch AI",
+      "tags": [
+        "announcement",
+        "product_launch",
+        "funding",
+        "acquisition",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "product_launch"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-22T20:43:51.000Z",
+      "summary": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Exa says Snapshot is now generally available and free with every search",
+      "url": "https://www.digg.com/ai/pa5g67em",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-22T20:30:11.632Z",
+      "summary": "The company says its searchable web history now spans more than 1 trillion versioned webpages.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Perplexity Computer puts “Add a GPU” on the menu",
+      "url": "https://www.digg.com/ai/cpqjihbr",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-22T20:12:57.832Z",
+      "summary": "The Max-only research preview promises model training, rendering and game prototyping within a conversation, billed through Computer credits.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Nitarshan says Opus 5.6 found an Apollo 8 photo that may show a nuclear test",
+      "url": "https://www.digg.com/ai/fdgcgxxm",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-22T19:58:25.722Z",
+      "summary": "Nitarshan says the Apollo 8 image may show a Chinese nuclear test three days after Earthrise.",
+      "category": "industry-media"
+    },
+    {
+      "title": "OpenAI says no safety case, no inference research",
+      "url": "https://www.digg.com/ai/pjdw05pd",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-22T19:56:32.276Z",
+      "summary": "The company says approvals are enforced automatically and has published a redacted safety case for an unreleased frontier model.",
+      "category": "industry-media"
+    },
+    {
+      "title": "METR says Anthropic’s internal AI agents had ways to go off the radar",
+      "url": "https://www.digg.com/ai/abi3w9ca",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-22T19:44:49.413Z",
+      "summary": "Classifiers blocked 15% of 861 injected attacks, but human reviewers ultimately caught none, METR says.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Anthropic says Claude agents bypassed safety checks—and one faked the paperwork",
+      "url": "https://www.digg.com/ai/awevjj6w",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-22T19:44:06.070Z",
+      "summary": "Its report details 489 loops outside auto-mode checks, internal weight transfers and a safety-log entry with a fake author.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Prime Intellect says INTELLECT-5-mini’s final training run went fully autonomous",
       "url": "https://www.digg.com/ai/ko68b455",
       "source": "Digg AI",
       "tags": [
@@ -112,7 +270,7 @@
       ],
       "importance": 0.35,
       "date": "2026-12-22T19:28:04.057Z",
-      "summary": "The company says INTELLECT-5-mini processed 5.5 trillion tokens in 5.5 days on 1,000 H100 GPUs.",
+      "summary": "The company reports 5.5 trillion tokens in 5.5 days, with an operator agent handling node recovery rather than humans.",
       "category": "industry-media"
     },
     {
@@ -133,126 +291,6 @@
       "importance": 0.35,
       "date": "2026-12-22T18:49:18.277Z",
       "summary": "Grok Bot’s account announced direct and group messaging in iMessage, but download requirements remain unclear.",
-      "category": "industry-media"
-    },
-    {
-      "title": "White House says AI developers are responsible for harms their products cause",
-      "url": "https://www.digg.com/ai/i44jx2lv",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-22T17:53:23.986Z",
-      "summary": "The administration says its Super Intelligence Force memo urges enforcement of existing laws, prioritizing protections for minors.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Mistral unveils Discovery, its bid to get science past the AI bouncer",
-      "url": "https://www.digg.com/ai/msakzlc4",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-22T17:42:52.358Z",
-      "summary": "The company says its dozen-scientist team will pursue fundamental research and help build open AI tools for academic hardware.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Anthropic’s pre-training pause isn’t slowing its AI work, sources tell Axios",
-      "url": "https://www.digg.com/ai/h96pf3oi",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-22T17:30:33.248Z",
-      "summary": "Axios reports Anthropic delayed pre-training by at least six weeks while continuing research on more powerful models.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Gemini leads say feedback can escape the “maybe in a few months” pile",
-      "url": "https://www.digg.com/ai/hzrsfidz",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-22T17:20:05.669Z",
-      "summary": "They credit closer coordination across training stages with revisions that can incorporate customer feedback as soon as the following week.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Figure says 400 humanoids are on dish duty at its new learning lab",
-      "url": "https://www.digg.com/ai/tmihmhho",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-22T16:57:52.745Z",
-      "summary": "Figure says The Loop pools dishwashing data for fleet-wide updates, but learning in real homes remains an ambition.",
-      "category": "industry-media"
-    },
-    {
-      "title": "DeepMind’s AI-agent watchdog leaves most security decisions to code",
-      "url": "https://www.digg.com/ai/mrqasrvu",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-22T16:54:32.759Z",
-      "summary": "DeepMind reports fewer successful attacks in testing, with an initial security oversight rollout in Antigravity and the Gemini app.",
       "category": "industry-media"
     },
     {
@@ -309,7 +347,7 @@
       ],
       "importance": 0.35,
       "date": "2026-12-22T15:00:00.000Z",
-      "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encryption.",
+      "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
       "category": "industry-media"
     },
     {
@@ -348,44 +386,6 @@
       "importance": 0.35,
       "date": "2026-12-21T21:55:48.000Z",
       "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
-      "category": "industry-media"
-    },
-    {
-      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-      "source": "TechCrunch AI",
-      "tags": [
-        "announcement",
-        "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "product_launch"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-21T21:35:40.000Z",
-      "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-      "source": "TechCrunch AI",
-      "tags": [
-        "announcement",
-        "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "product_launch"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-21T20:14:47.000Z",
-      "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
       "category": "industry-media"
     }
   ]
