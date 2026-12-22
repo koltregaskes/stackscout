@@ -9,6 +9,7 @@ on:
 permissions:
   contents: write
   actions: write
+  pull-requests: write
 
 concurrency:
   group: refresh-routed-feed
@@ -74,9 +75,9 @@ jobs:
           sparse-checkout-cone-mode: true
           persist-credentials: false
 
-      # The push below is the production deploy for this repo (Pages builds
+      # The merge below is the production deploy for this repo (Pages builds
       # main directly), so the working tree must pass the gate before it lands.
-      - name: Gate the release before pushing to main
+      - name: Gate the release before publishing to main
         if: steps.commit.outputs.committed == 'true'
         run: >
           node .release-gate/shared/website-tools/release-gate/gate.mjs
@@ -85,9 +86,13 @@ jobs:
           --stale warn
           --report release-gate-report.json
 
-      - name: Push the refreshed feed
+      # main requires the release-gate check, so bot commits publish through a
+      # gated pull request instead of pushing to main directly (GH006).
+      - name: Publish the refreshed feed through the release gate
         if: steps.commit.outputs.committed == 'true'
-        run: git push origin "HEAD:${GITHUB_REF_NAME}"
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash scripts/publish-via-gate.sh "chore: refresh routed news feed" refresh-routed-feed
 
       - name: Dispatch the single Pages workflow
         if: steps.commit.outputs.committed == 'true'
