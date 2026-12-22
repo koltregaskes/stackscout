@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T12:44:40.167Z",
+  "generated": "2026-12-22T19:40:28.070Z",
   "site": "Stack Scout",
   "acquisition": {
     "status": "healthy",
@@ -96,8 +96,8 @@
   "article_count": 15,
   "articles": [
     {
-      "title": "Claude hits the brakes on tokenizer work, @mlech26l claims",
-      "url": "https://www.digg.com/ai/zmp1uinq",
+      "title": "Prime Intellect reports fully autonomous final training run for INTELLECT-5-mini",
+      "url": "https://www.digg.com/ai/ko68b455",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -111,13 +111,13 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-22T11:26:08.470Z",
-      "summary": "@mlech26l says attempts to add n-gram embeddings to a tokenizer trainer trigger Claude restrictions.",
+      "date": "2026-12-22T19:28:04.057Z",
+      "summary": "The company says INTELLECT-5-mini processed 5.5 trillion tokens in 5.5 days on 1,000 H100 GPUs.",
       "category": "industry-media"
     },
     {
-      "title": "Claude leads 51% of Anthropic’s AI R&D work, @AndrewCurran_ says",
-      "url": "https://www.digg.com/ai/azltn5tw",
+      "title": "Grok Bot wants to settle your iMessage dinner debate",
+      "url": "https://www.digg.com/ai/4phsox4w",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -131,13 +131,13 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-22T10:05:45.422Z",
-      "summary": "“Claude leads” still means humans supervise, course-correct and approve outputs, according to the definition @AndrewCurran_ shares.",
+      "date": "2026-12-22T18:49:18.277Z",
+      "summary": "Grok Bot’s account announced direct and group messaging in iMessage, but download requirements remain unclear.",
       "category": "industry-media"
     },
     {
-      "title": "Anthropic’s AI speed limit had a human override",
-      "url": "https://www.digg.com/ai/4xbb94bh",
+      "title": "White House says AI developers are responsible for harms their products cause",
+      "url": "https://www.digg.com/ai/i44jx2lv",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -151,13 +151,13 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-22T10:05:25.249Z",
-      "summary": "Anthropic says its 14-day Model 8 restrictions largely worked, but enforcement leaned on staff judgment rather than technical barriers.",
+      "date": "2026-12-22T17:53:23.986Z",
+      "summary": "The administration says its Super Intelligence Force memo urges enforcement of existing laws, prioritizing protections for minors.",
       "category": "industry-media"
     },
     {
-      "title": "BritGPT may need allies to help pick up the tab",
-      "url": "https://www.digg.com/ai/43q445jo",
+      "title": "Mistral unveils Discovery, its bid to get science past the AI bouncer",
+      "url": "https://www.digg.com/ai/msakzlc4",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -171,13 +171,13 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-22T09:55:25.154Z",
-      "summary": "British officials are reportedly exploring AI partnerships, with costs, computing shortages and copyright complicating the push for UK control.",
+      "date": "2026-12-22T17:42:52.358Z",
+      "summary": "The company says its dozen-scientist team will pursue fundamental research and help build open AI tools for academic hardware.",
       "category": "industry-media"
     },
     {
-      "title": "Kimi K3.2 Flash rolls out with an efficiency pitch—and a token-count catch",
-      "url": "https://www.digg.com/ai/h05kon4h",
+      "title": "Anthropic’s pre-training pause isn’t slowing its AI work, sources tell Axios",
+      "url": "https://www.digg.com/ai/h96pf3oi",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -191,13 +191,13 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-22T02:29:08.993Z",
-      "summary": "Kimi’s smaller model targets everyday work, but benchmark token use complicates its efficiency pitch; API access and weights are planned.",
+      "date": "2026-12-22T17:30:33.248Z",
+      "summary": "Axios reports Anthropic delayed pre-training by at least six weeks while continuing research on more powerful models.",
       "category": "industry-media"
     },
     {
-      "title": "MattBeton says 6.3-astra can play vinyl with an iPhone camera",
-      "url": "https://www.digg.com/ai/wzgt52ta",
+      "title": "Gemini leads say feedback can escape the “maybe in a few months” pile",
+      "url": "https://www.digg.com/ai/hzrsfidz",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -211,8 +211,124 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-21T22:19:20.524Z",
-      "summary": "Zehavoc invoked Fringe after MattBeton claimed 6.3-astra could play vinyl records with an iPhone camera.",
+      "date": "2026-12-22T17:20:05.669Z",
+      "summary": "They credit closer coordination across training stages with revisions that can incorporate customer feedback as soon as the following week.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Figure says 400 humanoids are on dish duty at its new learning lab",
+      "url": "https://www.digg.com/ai/tmihmhho",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-22T16:57:52.745Z",
+      "summary": "Figure says The Loop pools dishwashing data for fleet-wide updates, but learning in real homes remains an ambition.",
+      "category": "industry-media"
+    },
+    {
+      "title": "DeepMind’s AI-agent watchdog leaves most security decisions to code",
+      "url": "https://www.digg.com/ai/mrqasrvu",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-22T16:54:32.759Z",
+      "summary": "DeepMind reports fewer successful attacks in testing, with an initial security oversight rollout in Antigravity and the Gemini app.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "source": "TechCrunch AI",
+      "tags": [
+        "announcement",
+        "product_launch",
+        "funding",
+        "acquisition",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "product_launch"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-22T16:41:50.000Z",
+      "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+      "source": "TechCrunch AI",
+      "tags": [
+        "announcement",
+        "product_launch",
+        "funding",
+        "acquisition",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "product_launch"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-22T15:45:15.000Z",
+      "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Are we in the middle of the next crypto war?",
+      "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+      "source": "TechCrunch AI",
+      "tags": [
+        "announcement",
+        "product_launch",
+        "funding",
+        "acquisition",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "product_launch"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-22T15:00:00.000Z",
+      "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encryption.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+      "source": "TechCrunch AI",
+      "tags": [
+        "announcement",
+        "product_launch",
+        "funding",
+        "acquisition",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "product_launch"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-22T13:33:18.000Z",
+      "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
       "category": "industry-media"
     },
     {
@@ -235,26 +351,6 @@
       "category": "industry-media"
     },
     {
-      "title": "X post: House passes Export Controls Modernization Act 331–0 after Senate unanimous consent",
-      "url": "https://www.digg.com/ai/frj1eg52",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-21T21:55:27.326Z",
-      "summary": "An X post says the AI chip export-control package now goes to the president after congressional passage.",
-      "category": "industry-media"
-    },
-    {
       "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
       "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
       "source": "TechCrunch AI",
@@ -274,26 +370,6 @@
       "category": "industry-media"
     },
     {
-      "title": "Thoughtful says DeepSeek breached some test apps in under five minutes for less than a quarter",
-      "url": "https://www.digg.com/ai/0pag9pim",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-21T20:58:51.383Z",
-      "summary": "Thoughtful says every attacker scored lower against active defenders than against undefended networks in tests with deliberately vulnerable apps.",
-      "category": "industry-media"
-    },
-    {
       "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
       "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
       "source": "TechCrunch AI",
@@ -310,81 +386,6 @@
       "importance": 0.35,
       "date": "2026-12-21T20:14:47.000Z",
       "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-      "source": "TechCrunch AI",
-      "tags": [
-        "announcement",
-        "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "product_launch"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-21T19:30:00.000Z",
-      "summary": "Pricing will remain the same for both models.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Another AI employee leaves Google over frontier pacing concerns",
-      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-      "source": "TechCrunch AI",
-      "tags": [
-        "announcement",
-        "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "product_launch"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-21T18:13:37.000Z",
-      "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-      "source": "Hugging Face Blog",
-      "tags": [
-        "open_source",
-        "model_release",
-        "tool_use",
-        "agentic_framework"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-21T18:12:39.000Z",
-      "summary": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-      "category": "platform-blog"
-    },
-    {
-      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-      "source": "TechCrunch AI",
-      "tags": [
-        "announcement",
-        "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "product_launch"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-21T18:05:35.000Z",
-      "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
       "category": "industry-media"
     }
   ]
