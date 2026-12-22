@@ -11,7 +11,7 @@ test('snapshot validation stays reproducible and design releases invalidate cach
   for (const name of ['STACKSCOUT_ROUTED_FEED_MAX_AGE_DAYS', 'STACKSCOUT_PRIVATE_EXPORT_FILE', 'STACKSCOUT_PRIVATE_EXPORT_DIR']) {
     assert.ok(!process.env[name], `Run this fixture without the build control ${name}`)
   }
-  for (const entry of ['content', 'scripts', 'styles.css', 'app.js', 'pwa.js',
+  for (const entry of ['content', 'scripts', 'assets/fonts', 'styles.css', 'app.js', 'pwa.js',
     'manifest.json', 'icon.svg', 'service-worker.js', 'seo-config.json', 'site-config.json', 'social-preview.png', 'robots.txt']) {
     fs.cpSync(path.join(root, entry), path.join(fixture, entry), { recursive: true })
   }

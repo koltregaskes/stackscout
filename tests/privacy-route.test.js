@@ -8,8 +8,9 @@ const read = name => fs.readFileSync(path.join(root, name), 'utf8')
 test('generated privacy route has contact, dated notice and search/agent discovery', () => {
   const privacy = read('privacy/index.html')
   assert.ok(privacy.includes(`mailto:${require('../site-config.json').contactEmail}`))
-  for (const phrase of ['GitHub Pages', 'fonts.googleapis.com', 'fonts.gstatic.com', 'Cache Storage', 'localStorage',
+  for (const phrase of ['GitHub Pages', 'self-hosted', 'Cache Storage', 'localStorage',
     'not active', 'ICO complaints route', '2026-11-15', 'a proposal']) assert.ok(privacy.includes(phrase), phrase)
+  assert.ok(!privacy.includes('fonts.googleapis.com') && !privacy.includes('fonts.gstatic.com'))
   const url = 'https://koltregaskes.github.io/stackscout/privacy/'
   assert.ok(privacy.includes(`<link rel="canonical" href="${url}">`))
   assert.ok(privacy.includes(`property="og:url" content="${url}"`))

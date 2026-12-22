@@ -16,6 +16,7 @@ test('cache revision is reproducible, versioned and changes with worker or desig
     fs.mkdirSync(path.dirname(path.join(fixture, file)), { recursive: true })
     fs.copyFileSync(path.join(root, file), path.join(fixture, file))
   }
+  fs.cpSync(path.join(root, 'assets/fonts'), path.join(fixture, 'assets/fonts'), { recursive: true })
   const first = serviceWorkerCacheName(fixture)
   assert.match(first, /^koltregaskes-stackscout-sw-v1-[a-f0-9]{12}$/)
   assert.equal(first, serviceWorkerCacheName(fixture))
@@ -30,6 +31,9 @@ test('cache revision is reproducible, versioned and changes with worker or desig
   const designRevision = serviceWorkerCacheName(fixture)
   fs.appendFileSync(path.join(fixture, 'scripts/privacy-content.js'), '\n// Updated privacy copy\n')
   assert.notEqual(serviceWorkerCacheName(fixture), designRevision)
+  const privacyRevision = serviceWorkerCacheName(fixture)
+  fs.appendFileSync(path.join(fixture, 'assets/fonts/archivo-normal.woff2'), Buffer.from([1]))
+  assert.notEqual(serviceWorkerCacheName(fixture), privacyRevision)
 })
 
 test('the committed name equals the expected revision, including worker behaviour', () => {

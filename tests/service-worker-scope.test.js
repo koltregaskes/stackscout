@@ -72,6 +72,17 @@ test('migration removes every exact historical CACHE_NAME and only matching obso
   assert.equal(w.stores.has('another-site-v1'), true)
 })
 
+test('the offline shell includes the stylesheet and all of its font files', async () => {
+  const w = worker()
+  await w.dispatch('install')
+  const css = fs.readFileSync(path.join(root, 'assets/fonts/fonts.css'), 'utf8')
+  const files = [...css.matchAll(/url\('([^']+)'\)/g)].map(match => match[1])
+  assert.ok(files.length > 0)
+  for (const file of ['fonts.css', ...files]) {
+    assert.equal(w.stores.get(current).get(`${scope}assets/fonts/${file}`), 'precache')
+  }
+})
+
 test('outside-scope, sibling-prefix, cross-origin and non-GET requests are untouched', async () => {
   const w = worker()
   for (const url of ['https://koltregaskes.github.io/other/', 'https://koltregaskes.github.io/stackscout-other/x',
