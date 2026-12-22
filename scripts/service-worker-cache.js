@@ -14,6 +14,10 @@ function serviceWorkerCacheName(root) {
     'content/stackscout/updates-source.json']) {
     revision.update(file + '\0').update(read(file))
   }
+  const fontsDirectory = path.join(root, 'assets/fonts')
+  for (const file of fs.readdirSync(fontsDirectory).filter(name => /\.(css|woff2)$/.test(name)).sort()) {
+    revision.update('assets/fonts/' + file + '\0').update(fs.readFileSync(path.join(fontsDirectory, file))).update('\0')
+  }
   // Include worker behaviour and the exact migration list, excluding the computed
   // name itself so rebuilding is deterministic rather than self-referential.
   revision.update(worker.replace(/^const CACHE_NAME = '[^']+'$/m, "const CACHE_NAME = '<revision>'"))
