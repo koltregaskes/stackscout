@@ -84,7 +84,7 @@ test('invalid or forged coverage cannot silently become healthy', () => {
 test('a degraded feed renders the visible notice and exact coverage in generated output', async () => {
   const { result } = await refresh(1)
   const fixture = fs.mkdtempSync(path.join(os.tmpdir(), 'ss-degraded-build-'))
-  for (const name of ['scripts', 'content', 'styles.css', 'app.js', 'pwa.js', 'manifest.json', 'icon.svg', 'service-worker.js', 'seo-config.json', 'site-config.json', 'social-preview.png', 'robots.txt']) {
+  for (const name of ['scripts', 'content', 'assets/fonts', 'styles.css', 'app.js', 'pwa.js', 'manifest.json', 'icon.svg', 'service-worker.js', 'seo-config.json', 'site-config.json', 'social-preview.png', 'robots.txt']) {
     fs.cpSync(path.join(root, name), path.join(fixture, name), { recursive: true })
   }
   fs.mkdirSync(path.join(fixture, 'data'))
