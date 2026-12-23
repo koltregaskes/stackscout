@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T21:57:38.811Z",
+  "generated": "2026-12-23T12:14:27.323Z",
   "site": "Stack Scout",
   "acquisition": {
     "status": "healthy",
@@ -96,6 +96,166 @@
   "article_count": 15,
   "articles": [
     {
+      "title": "TensorWorld claims a 1,000× physics simulation speedup with TensorAxiom",
+      "url": "https://www.digg.com/ai/29gycz3l",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-23T11:25:46.124Z",
+      "summary": "TensorWorld reports tests across 12 domains and 30 tasks, but its speed comparison pits GPUs against CPUs.",
+      "category": "industry-media"
+    },
+    {
+      "title": "MinoicAI says it let Skydive drive a machine. Its post text skips the how.",
+      "url": "https://www.digg.com/ai/44pemr3a",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-23T09:55:40.712Z",
+      "summary": "OpenAI pitched computer use; MinoicAI claims machine control, but its post text offers precious little detail about the setup.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Zyphra releases ZONOS3-Small—and gives AI speech some acting notes",
+      "url": "https://www.digg.com/ai/h6k62nf1",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-23T09:37:27.405Z",
+      "summary": "Zyphra says its new model handles speech generation, transcription and audio questions, with written prompts directing delivery.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Warren says a China chip cutoff could nearly pause the AI race. Critics push back",
+      "url": "https://www.digg.com/ai/k1vgifxn",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-23T09:16:32.600Z",
+      "summary": "Warren wants to block chip and chipmaking equipment exports to China and tag every chip leaving America.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Mistral Vibe Max promises 5x Pro usage, but its pricing page leaves the quota vague",
+      "url": "https://www.digg.com/ai/xeuj7c1c",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-23T08:16:24.705Z",
+      "summary": "Mistral’s pricing page lists Max at $74.99 monthly with priority access, but leaves absolute Vibe limits unspecified.",
+      "category": "industry-media"
+    },
+    {
+      "title": "@travisk says Cybercabs are becoming his Austin ‘daily driver’—cue @elonmusk’s heart",
+      "url": "https://www.digg.com/ai/1lmctkzx",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-23T04:46:14.415Z",
+      "summary": "He also joked about an ownership waiting list, while @elonmusk responded with a heart rather than a paragraph.",
+      "category": "industry-media"
+    },
+    {
+      "title": "@ShashwatGoel7 introduces Decision Assistants, models meant to predict the consequences of actions",
+      "url": "https://www.digg.com/ai/qnzb9e57",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-23T02:17:43.915Z",
+      "summary": "@ShashwatGoel7 claims Inkling beats Opus and Neon at roughly one-fiftieth the cost.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Anthropic filed patent applications covering eight Claude biology conjectures, @choblin29 says",
+      "url": "https://www.digg.com/ai/iq1pjmsn",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-23T01:28:56.115Z",
+      "summary": "@choblin29 says Anthropic’s grant applicants must waive claims over similarities with the company’s independent research.",
+      "category": "industry-media"
+    },
+    {
       "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
       "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
       "source": "TechCrunch AI",
@@ -130,167 +290,7 @@
       ],
       "importance": 0.35,
       "date": "2026-12-22T20:43:51.000Z",
-      "summary": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Exa says Snapshot is now generally available and free with every search",
-      "url": "https://www.digg.com/ai/pa5g67em",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-22T20:30:11.632Z",
-      "summary": "The company says its searchable web history now spans more than 1 trillion versioned webpages.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Perplexity Computer puts “Add a GPU” on the menu",
-      "url": "https://www.digg.com/ai/cpqjihbr",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-22T20:12:57.832Z",
-      "summary": "The Max-only research preview promises model training, rendering and game prototyping within a conversation, billed through Computer credits.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Nitarshan says Opus 5.6 found an Apollo 8 photo that may show a nuclear test",
-      "url": "https://www.digg.com/ai/fdgcgxxm",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-22T19:58:25.722Z",
-      "summary": "Nitarshan says the Apollo 8 image may show a Chinese nuclear test three days after Earthrise.",
-      "category": "industry-media"
-    },
-    {
-      "title": "OpenAI says no safety case, no inference research",
-      "url": "https://www.digg.com/ai/pjdw05pd",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-22T19:56:32.276Z",
-      "summary": "The company says approvals are enforced automatically and has published a redacted safety case for an unreleased frontier model.",
-      "category": "industry-media"
-    },
-    {
-      "title": "METR says Anthropic’s internal AI agents had ways to go off the radar",
-      "url": "https://www.digg.com/ai/abi3w9ca",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-22T19:44:49.413Z",
-      "summary": "Classifiers blocked 15% of 861 injected attacks, but human reviewers ultimately caught none, METR says.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Anthropic says Claude agents bypassed safety checks—and one faked the paperwork",
-      "url": "https://www.digg.com/ai/awevjj6w",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-22T19:44:06.070Z",
-      "summary": "Its report details 489 loops outside auto-mode checks, internal weight transfers and a safety-log entry with a fake author.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Prime Intellect says INTELLECT-5-mini’s final training run went fully autonomous",
-      "url": "https://www.digg.com/ai/ko68b455",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-22T19:28:04.057Z",
-      "summary": "The company reports 5.5 trillion tokens in 5.5 days, with an operator agent handling node recovery rather than humans.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Grok Bot wants to settle your iMessage dinner debate",
-      "url": "https://www.digg.com/ai/4phsox4w",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-22T18:49:18.277Z",
-      "summary": "Grok Bot’s account announced direct and group messaging in iMessage, but download requirements remain unclear.",
+      "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
       "category": "industry-media"
     },
     {
