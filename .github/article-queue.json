@@ -1,0 +1,13 @@
+{
+  "site": "stackscout",
+  "name": "StackScout",
+  "url": "https://koltregaskes.github.io/stackscout/",
+  "queue": ".github/article-queue",
+  "format": "static",
+  "landing": "index.html",
+  "topic_source": "data/news-feed-latest.json",
+  "cadence": "daily",
+  "auto_publish": false,
+  "pangram_max_ai_probability": null,
+  "branch_pages": true
+}
