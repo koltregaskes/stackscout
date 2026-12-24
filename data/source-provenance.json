@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-23T12:14:27.323Z",
+  "generatedAt": "2026-12-24T12:22:37.671Z",
   "news": {
     "consumerPath": "data/news-feed-latest.json",
-    "generatedAt": "2026-12-23T12:14:27.323Z",
-    "newestItemAt": "2026-12-23T11:25:46.124Z",
+    "generatedAt": "2026-12-24T12:22:37.671Z",
+    "newestItemAt": "2026-12-24T12:04:32.801Z",
     "itemCount": 15,
     "coverage": {
-      "status": "healthy",
+      "status": "degraded",
       "attempted": 14,
-      "succeeded": 14,
-      "failed": 0,
+      "succeeded": 13,
+      "failed": 1,
       "sources": [
         {
           "id": "techcrunch-ai",
@@ -21,7 +21,7 @@
           "id": "the-verge-ai",
           "name": "The Verge AI",
           "required": false,
-          "outcome": "success"
+          "outcome": "failure"
         },
         {
           "id": "ars-technica-ai",
