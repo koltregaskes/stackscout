@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T12:07:58.857Z",
+  "generated": "2026-12-26T11:37:57.793Z",
   "site": "Stack Scout",
   "acquisition": {
     "status": "degraded",
@@ -96,8 +96,8 @@
   "article_count": 15,
   "articles": [
     {
-      "title": "The Pentagon wants hacking as a service—and it would pick the targets",
-      "url": "https://www.digg.com/ai/eizowqxo",
+      "title": "AI does 97% of the talking in Anthropic’s public internal Slack channels, post citing BI says",
+      "url": "https://www.digg.com/ai/1btfrhit",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -111,13 +111,13 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-25T11:25:02.919Z",
-      "summary": "The Pentagon wants companies to carry out hacks, but the reported announcement doesn’t say which agency would oversee the work.",
+      "date": "2026-12-26T11:24:37.499Z",
+      "summary": "@beffjezos questions Slack’s security for agent communications after a post citing BI describes AI-dominated channels.",
       "category": "industry-media"
     },
     {
-      "title": "Ilya Sutskever’s SSI reportedly files for AI trademarks. Hold the launch party.",
-      "url": "https://www.digg.com/ai/6v0t7j9d",
+      "title": "Shonuudle reports cutting up to 99.5% of Qwen4-35B’s MoE neurons",
+      "url": "https://www.digg.com/ai/s4obdvow",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -131,13 +131,13 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-25T10:44:49.419Z",
-      "summary": "Reported applications cover AI services in the US, UK and EU, including country-branded names—not confirmed regional models.",
+      "date": "2026-12-26T10:54:36.352Z",
+      "summary": "Shonuudle proposes tiny specialists from a “library of circuits,” but that eye-catching pruning figure isn’t a capability score.",
       "category": "industry-media"
     },
     {
-      "title": "Mistral CEO says AI’s measurable GDP boost is still “close to zero”",
-      "url": "https://www.digg.com/ai/8iv949cc",
+      "title": "APompliano calls JD Ross’s family-tree watch design “one of the coolest uses of AI”",
+      "url": "https://www.digg.com/ai/y59a129o",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -151,13 +151,13 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-25T10:44:41.924Z",
-      "summary": "Arthur Mensch says AI’s measurable GDP gains lag investment, blaming slow business decisions and lengthy physical testing.",
+      "date": "2026-12-26T06:24:53.993Z",
+      "summary": "Ross says L’dor V’dor’s family tree has titanium-and-gold boughs, each thinner than a playing card.",
       "category": "industry-media"
     },
     {
-      "title": "Yann LeCun reposts Polymarket’s AI-doomer “cult” claim",
-      "url": "https://www.digg.com/ai/qhtlmxzx",
+      "title": "@emberclips_ai says they turned the Bible into a 3.5-hour AI anime",
+      "url": "https://www.digg.com/ai/mqvl7n28",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -171,13 +171,13 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-25T10:15:01.384Z",
-      "summary": "Polymarket attributed the “full-fledged cult” label to LeCun, while beffjezos weighed in with “always has been.”",
+      "date": "2026-12-26T06:04:21.218Z",
+      "summary": "@emberclips_ai says the roughly $6,000 adaptation used Claude, Japanese translation and Higgsfield’s anime studio.",
       "category": "industry-media"
     },
     {
-      "title": "ngxson says Claude has “certified” llama.cpp as “frontier LLM” work",
-      "url": "https://www.digg.com/ai/6pq5v2j3",
+      "title": "SGLang team reports preliminary throughput lead over GPT-Ada preview on AMD MI355X",
+      "url": "https://www.digg.com/ai/067bmprt",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -191,13 +191,13 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-25T10:05:03.674Z",
-      "summary": "j_boitano reads ngxson’s “frontier LLM” post as a sign that open-source development is being blocked.",
+      "date": "2026-12-26T05:45:35.627Z",
+      "summary": "SGLang reports up to 60% higher Kimi K3.1 Pro throughput in preliminary tests at matching P90 interactivity.",
       "category": "industry-media"
     },
     {
-      "title": "Zoubin Ghahramani’s AI prescription: keep the transformer, bring a toolbox",
-      "url": "https://www.digg.com/ai/egfxfbus",
+      "title": "Together says its Qwen student copied the teacher’s shortcut: 18 e’s instead of SQL",
+      "url": "https://www.digg.com/ai/j0b2db03",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -211,13 +211,13 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-25T09:34:47.850Z",
-      "summary": "The researcher argues external solvers could make AI reasoning more coherent and inspectable, even if it takes longer.",
+      "date": "2026-12-26T02:35:09.118Z",
+      "summary": "Together reports near-specialist Qwen3.8-27B scores after 50 distillation steps, but its student also inherited a reward hack.",
       "category": "industry-media"
     },
     {
-      "title": "Kanjun claims Anna’s Archive is shutting down, questions copyright’s priorities",
-      "url": "https://www.digg.com/ai/f122j930",
+      "title": "Musk says Starlink software was essential to an AI run—spare compute wasn’t enough",
+      "url": "https://www.digg.com/ai/sw6jg9zm",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -231,13 +231,13 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-25T09:26:08.816Z",
-      "summary": "Kanjun contrasts access to AI book digests with a claimed copyright-driven shutdown of Anna’s Archive.",
+      "date": "2026-12-26T01:24:56.729Z",
+      "summary": "Musk credits Starlink engineers with tackling unstable links and packet overhead, while calling networking a major training bottleneck.",
       "category": "industry-media"
     },
     {
-      "title": "Post attributes praise for AI-generated proofs to Jacob Tsimerman",
-      "url": "https://www.digg.com/ai/75cnru4m",
+      "title": "Musk says SpaceX improved training-compute power usage. What’s the yardstick?",
+      "url": "https://www.digg.com/ai/njpos9h6",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -251,8 +251,27 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-25T08:47:55.915Z",
-      "summary": "Praise for AI-generated proofs, attributed to Jacob Tsimerman, draws approval from _arohan_ and François Fleuret.",
+      "date": "2026-12-26T00:17:03.971Z",
+      "summary": "Musk credits the SpaceX team with improvements across training runs, but his post’s text doesn’t define the metric.",
+      "category": "industry-media"
+    },
+    {
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "source": "TechCrunch AI",
+      "tags": [
+        "announcement",
+        "product_launch",
+        "funding",
+        "acquisition",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "product_launch"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-25T23:25:29.000Z",
+      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
       "category": "industry-media"
     },
     {
@@ -367,25 +386,6 @@
       "importance": 0.35,
       "date": "2026-12-23T18:12:10.000Z",
       "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-      "source": "TechCrunch AI",
-      "tags": [
-        "announcement",
-        "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "product_launch"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-23T16:43:29.000Z",
-      "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
       "category": "industry-media"
     }
   ]
