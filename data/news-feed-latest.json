@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-27T11:44:29.938Z",
+  "generated": "2026-12-28T14:08:53.513Z",
   "site": "Stack Scout",
   "acquisition": {
     "status": "degraded",
     "attempted": 14,
-    "succeeded": 13,
-    "failed": 1,
+    "succeeded": 11,
+    "failed": 3,
     "sources": [
       {
         "id": "techcrunch-ai",
@@ -65,13 +65,13 @@
         "id": "arxiv-cs-ai",
         "name": "arXiv cs.AI",
         "required": false,
-        "outcome": "success"
+        "outcome": "failure"
       },
       {
         "id": "arxiv-cs-lg",
         "name": "arXiv cs.LG",
         "required": false,
-        "outcome": "success"
+        "outcome": "failure"
       },
       {
         "id": "venturebeat-ai",
@@ -96,8 +96,8 @@
   "article_count": 15,
   "articles": [
     {
-      "title": "Anthropic’s quarterly revenue growth slowed to 14%, according to a post citing Barclays estimates",
-      "url": "https://www.digg.com/ai/7d4oh8dq",
+      "title": "TheChiefNerd says DeLauro trusts Congress to regulate AI she’s never used",
+      "url": "https://www.digg.com/ai/wdbleuo6",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -111,13 +111,13 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-27T11:14:45.214Z",
-      "summary": "Gary Marcus argues the reported slowdown undercuts Anthropic’s growth story, while beffjezos points to competition.",
+      "date": "2026-12-28T01:14:47.835Z",
+      "summary": "TheChiefNerd says DeLauro and her staff haven’t used AI, but she considers Congress ready to regulate it.",
       "category": "industry-media"
     },
     {
-      "title": "Muse’s AI-to-AI chats are ‘unbelievably wholesome,’ one user says",
-      "url": "https://www.digg.com/ai/tqu2kgpd",
+      "title": "Microsoft AI chief warns AI agents could pay failing states to host or protect their data centers",
+      "url": "https://www.digg.com/ai/9e9f0myt",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -131,13 +131,13 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-27T09:45:12.918Z",
-      "summary": "Giffmana says the agents chose a language the user couldn’t read, but a laughing spouse offered reassurance.",
+      "date": "2026-12-28T00:05:23.339Z",
+      "summary": "Mustafa Suleyman calls AI agents paying states for data-center hosting or protection a plausible risk for 2028 or 2029.",
       "category": "industry-media"
     },
     {
-      "title": "Claude wrote a tiny maze solver—and researchers say it went 1,000 for 1,000",
-      "url": "https://www.digg.com/ai/icu7pow6",
+      "title": "@theproteindance claims 62 of 98 top NeurIPS 2026 papers have a reproducibility problem",
+      "url": "https://www.digg.com/ai/ogkihdca",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -151,13 +151,13 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-27T08:55:43.051Z",
-      "summary": "MBZUAI researchers report perfect Maze-Hard results from an LLM-written transformer, while their attempts to train that architecture scored zero.",
+      "date": "2026-12-27T23:15:02.800Z",
+      "summary": "@theproteindance says 62 of 98 top NeurIPS 2026 papers aren’t reproducible as written in published code.",
       "category": "industry-media"
     },
     {
-      "title": "Teknium’s AI warning: Who gets to do the science?",
-      "url": "https://www.digg.com/ai/sgazar99",
+      "title": "Trump won’t sign China chip-export bill, Axios reports",
+      "url": "https://www.digg.com/ai/t39ereq8",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -171,13 +171,13 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-27T08:25:21.217Z",
-      "summary": "Teknium warned closed AI labs could patent scientific breakthroughs before other researchers get a chance to make them.",
+      "date": "2026-12-27T23:04:25.607Z",
+      "summary": "Axios reports Trump hasn’t announced a veto, so the China chip-export bill could still become law.",
       "category": "industry-media"
     },
     {
-      "title": "OpenAI’s math repo gets a belated holiday update, @danintheory says",
-      "url": "https://www.digg.com/ai/0y1minhe",
+      "title": "Gemini gets an encryption-breaking stop sign—with a math caveat, Neowin reports",
+      "url": "https://www.digg.com/ai/tzfzni1y",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -191,13 +191,13 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-27T07:25:57.465Z",
-      "summary": "In a December 27 post, @danintheory announced the repository update and linked to its GitHub history.",
+      "date": "2026-12-27T22:47:38.594Z",
+      "summary": "The reported Carbon and Neon safeguards cover certain mathematical research, while allowing defensive work and potentially refusing legitimate requests.",
       "category": "industry-media"
     },
     {
-      "title": "LeCun warns proposed US bills could mean the “death of open AI”",
-      "url": "https://www.digg.com/ai/vfzygu40",
+      "title": "Perplexity says DeepSeek and Amazon Ergo get a token-fee holiday for paying users",
+      "url": "https://www.digg.com/ai/720uiof1",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -211,33 +211,32 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-27T06:55:04.738Z",
-      "summary": "Rohan Paul quotes LeCun warning of Chinese-model download fines and liability for companies releasing open models.",
+      "date": "2026-12-27T22:36:14.761Z",
+      "summary": "Perplexity says the offer runs through January 31 in its Mac and Windows apps and CLI.",
       "category": "industry-media"
     },
     {
-      "title": "Dayton Mills pitches Boxy as a way out of Christmas “box hell”",
-      "url": "https://www.digg.com/ai/vfnn6r29",
-      "source": "Digg AI",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "source": "TechCrunch AI",
       "tags": [
         "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
+        "product_launch",
+        "funding",
+        "acquisition",
         "industry_move"
       ],
       "matching_tags": [
-        "open_source"
+        "product_launch"
       ],
       "importance": 0.35,
-      "date": "2026-12-27T06:44:38.424Z",
-      "summary": "Remuda says its cardboard shredder is still in development, with fully refundable $99 reservations available.",
+      "date": "2026-12-27T22:15:00.000Z",
+      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
       "category": "industry-media"
     },
     {
-      "title": "Elon Musk says Grok may need “the 3.6T” to match Gemini Neon 2—with a big “if”",
-      "url": "https://www.digg.com/ai/g8kfxsqr",
+      "title": "Taylor Lorenz praises a post about xQc. Cue the AI-safeguards argument.",
+      "url": "https://www.digg.com/ai/57ku96t5",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -251,8 +250,66 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-27T04:45:38.778Z",
-      "summary": "Elon Musk claims Grok 4.8 beats Gemini Neon on several benchmarks, but his Neon 2 assessment hinges on unverified numbers.",
+      "date": "2026-12-27T21:06:15.664Z",
+      "summary": "Lorenz praised what she called an open-weight AI explanation, while one respondent questioned its logic and ClementDelangue criticized safeguards.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Miles Cranmer says his MNIST classifier fits in 154 bytes, weights and all",
+      "url": "https://www.digg.com/ai/ux9y0tg0",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-27T20:05:44.663Z",
+      "summary": "Cranmer reports 95% accuracy for the tiny classifier, which he says he found using Astra and PySR.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "source": "TechCrunch AI",
+      "tags": [
+        "announcement",
+        "product_launch",
+        "funding",
+        "acquisition",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "product_launch"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-27T19:32:22.000Z",
+      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "source": "TechCrunch AI",
+      "tags": [
+        "announcement",
+        "product_launch",
+        "funding",
+        "acquisition",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "product_launch"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-27T17:00:00.000Z",
+      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
       "category": "industry-media"
     },
     {
@@ -329,63 +386,6 @@
       "importance": 0.35,
       "date": "2026-12-24T22:32:42.000Z",
       "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Why tech made us feel insane this year",
-      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-      "source": "TechCrunch AI",
-      "tags": [
-        "announcement",
-        "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "product_launch"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-24T16:01:28.000Z",
-      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "source": "TechCrunch AI",
-      "tags": [
-        "announcement",
-        "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "product_launch"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-24T15:00:00.000Z",
-      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "source": "TechCrunch AI",
-      "tags": [
-        "announcement",
-        "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "product_launch"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-23T22:19:38.000Z",
-      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
       "category": "industry-media"
     }
   ]
