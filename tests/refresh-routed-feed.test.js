@@ -447,9 +447,11 @@ test('The Verge native Atom and arXiv quiet-day fallback restore three sources',
     id, name: id, adapter: id.startsWith('arxiv-') ? 'rss' : 'html',
     url: 'https://example.com/' + id, tags: ['open_source'],
   })))
-  const atom = (id) => `<feed xmlns="http://www.w3.org/2005/Atom"><entry><title>New work by ${id}</title>
-    <link rel="alternate" href="https://example.com/${id}"/><published>2026-12-28T21:30:00Z</published>
-    <summary>Real source text.</summary></entry></feed>`
+  const entry = (id, date = '2026-12-28T21:30:00Z', dateTag = 'published') =>
+    `<entry><title>New work by ${id}</title><link rel="alternate" href="https://example.com/${id}"/>
+    <${dateTag}>${date}</${dateTag}><summary>Real source text.</summary></entry>`
+  const feed = (...entries) => `<feed xmlns="http://www.w3.org/2005/Atom">${entries.join('')}</feed>`
+  const atom = (id) => feed(entry(id))
   const quiet = '<rss version="2.0"><channel><title>arXiv</title><pubDate>Tue, 29 Dec 2026 00:00:00 -0500</pubDate><skipDays><day>Saturday</day><day>Sunday</day></skipDays></channel></rss>'
   const bodies = new Map([[overrides['the-verge-ai'].url, atom('the-verge-ai')]])
   for (const id of ids.slice(1)) {
@@ -473,6 +475,23 @@ test('The Verge native Atom and arXiv quiet-day fallback restore three sources',
   assert.equal(requests.length, 5)
 
   const bad = overrides['arxiv-cs-lg'].emptyRssFallbackUrl
+  const stale = entry('stale', '2026-12-24T23:00:00Z')
+  bodies.set(bad, feed(
+    stale,
+    entry('future', '2026-12-30T01:00:00Z'),
+    entry('updated-only', '2026-12-28T21:30:00Z', 'updated'),
+    entry('friday', '2026-12-25T14:00:00Z'),
+  ))
+  const recovery = await run()
+  assert.equal(recovery.coverage.succeeded, 3)
+  assert.ok(recovery.feed.articles.some(item => item.url === 'https://example.com/friday' && item.date === '2026-12-25T14:00:00.000Z'))
+  assert.ok(recovery.feed.articles.every(item => !/\/(stale|future|updated-only)$/.test(item.url)))
+
+  bodies.set(bad, feed(stale))
+  const staleOnly = await run()
+  assert.equal(staleOnly.coverage.failed, 1)
+  assert.match(staleOnly.failures[0], /^arxiv-cs-lg .*no recent submissions in Atom fallback/)
+
   bodies.set(bad, '<feed xmlns="http://www.w3.org/2005/Atom"></feed>')
   const degraded = await run()
   assert.equal(degraded.coverage.failed, 1)
