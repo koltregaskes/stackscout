@@ -27,6 +27,8 @@ const FETCH_HEADERS = {
   'accept-language': 'en-US,en;q=0.9',
 }
 const RETRY_STATUSES = new Set([429, 500, 502, 503, 504])
+// Bridge a weekend without passing an old or recently revised paper off as a new submission.
+const ARXIV_FALLBACK_LOOKBACK_MS = 4 * 24 * 60 * 60 * 1000
 const MONTHS = {
   jan: 0, feb: 1, mar: 2, apr: 3, may: 4, jun: 5,
   jul: 6, aug: 7, sep: 8, oct: 9, nov: 10, dec: 11,
@@ -94,7 +96,7 @@ function readLink(block) {
   return /^https?:\/\//i.test(guid) ? guid : fallback
 }
 
-function parseRss(xml, source) {
+function parseRss(xml, source, { publishedOnly = false } = {}) {
   if (!/<(rss|feed|channel)\b/i.test(xml)) {
     throw new Error('response was not an RSS or Atom feed')
   }
@@ -103,8 +105,9 @@ function parseRss(xml, source) {
     const block = match[2]
     const title = cleanText(readTag(block, 'title'))
     const url = readLink(block)
-    const date = parseTimestamp(
-      readTag(block, 'pubDate')
+    const date = parseTimestamp(publishedOnly
+      ? readTag(block, 'published')
+      : readTag(block, 'pubDate')
       || readTag(block, 'dc:date')
       || readTag(block, 'published')
       || readTag(block, 'updated'),
@@ -512,7 +515,14 @@ async function fetchSource(source, fetchImpl, retries, now) {
       if (empty?.scheduledSkip) return entries
       if (empty && source.emptyRssFallbackUrl) {
         const fallback = await fetchText(source.emptyRssFallbackUrl, fetchImpl, retries)
-        entries = parseRss(fallback, source)
+        const submissions = parseRss(fallback, source, { publishedOnly: true })
+        const end = now.getTime()
+        const start = end - ARXIV_FALLBACK_LOOKBACK_MS
+        entries = submissions.filter(({ date }) => {
+          const publishedAt = Date.parse(date)
+          return publishedAt >= start && publishedAt <= end
+        })
+        if (submissions.length && !entries.length) throw new Error('no recent submissions in Atom fallback')
       }
       break
     }
