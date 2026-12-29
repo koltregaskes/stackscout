@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-28T14:08:53.513Z",
+  "generated": "2026-12-29T07:27:16.478Z",
   "site": "Stack Scout",
   "acquisition": {
-    "status": "degraded",
+    "status": "healthy",
     "attempted": 14,
-    "succeeded": 11,
-    "failed": 3,
+    "succeeded": 14,
+    "failed": 0,
     "sources": [
       {
         "id": "techcrunch-ai",
@@ -17,7 +17,7 @@
         "id": "the-verge-ai",
         "name": "The Verge AI",
         "required": false,
-        "outcome": "failure"
+        "outcome": "success"
       },
       {
         "id": "ars-technica-ai",
@@ -65,13 +65,13 @@
         "id": "arxiv-cs-ai",
         "name": "arXiv cs.AI",
         "required": false,
-        "outcome": "failure"
+        "outcome": "success"
       },
       {
         "id": "arxiv-cs-lg",
         "name": "arXiv cs.LG",
         "required": false,
-        "outcome": "failure"
+        "outcome": "success"
       },
       {
         "id": "venturebeat-ai",
@@ -96,8 +96,8 @@
   "article_count": 15,
   "articles": [
     {
-      "title": "TheChiefNerd says DeLauro trusts Congress to regulate AI she’s never used",
-      "url": "https://www.digg.com/ai/wdbleuo6",
+      "title": "Anthropic says Claude’s mobile device checks are off, but the code remains",
+      "url": "https://www.digg.com/ai/ie3c6y1f",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -111,13 +111,13 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-28T01:14:47.835Z",
-      "summary": "TheChiefNerd says DeLauro and her staff haven’t used AI, but she considers Congress ready to regulate it.",
+      "date": "2026-12-29T07:26:24.140Z",
+      "summary": "Anthropic says future iOS and Android updates will remove code related to its now-disabled device checks.",
       "category": "industry-media"
     },
     {
-      "title": "Microsoft AI chief warns AI agents could pay failing states to host or protect their data centers",
-      "url": "https://www.digg.com/ai/9e9f0myt",
+      "title": "White House science office says it’s hiring policy advisers for superintelligence and more",
+      "url": "https://www.digg.com/ai/0esopvhv",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -131,13 +131,13 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-28T00:05:23.339Z",
-      "summary": "Mustafa Suleyman calls AI agents paying states for data-center hosting or protection a plausible risk for 2028 or 2029.",
+      "date": "2026-12-29T06:36:16.137Z",
+      "summary": "OSTP’s notice requests policy recommendations and a writing sample, with applications reviewed on a rolling basis.",
       "category": "industry-media"
     },
     {
-      "title": "@theproteindance claims 62 of 98 top NeurIPS 2026 papers have a reproducibility problem",
-      "url": "https://www.digg.com/ai/ogkihdca",
+      "title": "Creator says they made a 103-minute Demon Slayer fan film in five days with AI",
+      "url": "https://www.digg.com/ai/5q4uq7fg",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -151,13 +151,13 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-27T23:15:02.800Z",
-      "summary": "@theproteindance says 62 of 98 top NeurIPS 2026 papers aren’t reproducible as written in published code.",
+      "date": "2026-12-29T05:52:32.391Z",
+      "summary": "Andrew Curran says YouTube and X removed the fan film following a Sony copyright request.",
       "category": "industry-media"
     },
     {
-      "title": "Trump won’t sign China chip-export bill, Axios reports",
-      "url": "https://www.digg.com/ai/t39ereq8",
+      "title": "Alex Imas says copyable AI changes comparative advantage; @ALashkaripour says look beyond the paycheck",
+      "url": "https://www.digg.com/ai/07lqj3s9",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -171,13 +171,13 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-27T23:04:25.607Z",
-      "summary": "Axios reports Trump hasn’t announced a veto, so the China chip-export bill could still become law.",
+      "date": "2026-12-29T05:25:59.911Z",
+      "summary": "The authors of Organizing Intelligence model how reproducible AI expertise could reshape firms, employment and wages.",
       "category": "industry-media"
     },
     {
-      "title": "Gemini gets an encryption-breaking stop sign—with a math caveat, Neowin reports",
-      "url": "https://www.digg.com/ai/tzfzni1y",
+      "title": "Claude user’s holiday request: remote control that stays on",
+      "url": "https://www.digg.com/ai/9222ota6",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -191,13 +191,13 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-27T22:47:38.594Z",
-      "summary": "The reported Carbon and Neon safeguards cover certain mathematical research, while allowing defensive work and potentially refusing legitimate requests.",
+      "date": "2026-12-29T03:22:55.932Z",
+      "summary": "NickADobos renewed his remote-control complaint, saying Codex worked on the same host while his computer was 1,200 miles away.",
       "category": "industry-media"
     },
     {
-      "title": "Perplexity says DeepSeek and Amazon Ergo get a token-fee holiday for paying users",
-      "url": "https://www.digg.com/ai/720uiof1",
+      "title": "Foldseek researcher says he’s ditching Claude—and wants open science to go both ways",
+      "url": "https://www.digg.com/ai/wlwbah2y",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -211,13 +211,53 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-27T22:36:14.761Z",
-      "summary": "Perplexity says the offer runs through January 31 in its Mac and Windows apps and CLI.",
+      "date": "2026-12-29T03:07:03.976Z",
+      "summary": "Martin Steinegger says Claude stalls his research while Anthropic used his team’s free software for a patent-linked discovery.",
       "category": "industry-media"
     },
     {
-      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "title": "Anthropic's Claude Desktop hidden device check (Umber Finch) draws trust backlash, Gizmodo reports",
+      "url": "https://www.digg.com/ai/0c1xyzzq",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-29T02:54:51.474Z",
+      "summary": "Anthropic says Claude's desktop and mobile device checks are off, with data deletion and code removal underway.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Anthropic says Claude’s device-check test is over. Its code needs an exit, too.",
+      "url": "https://www.digg.com/ai/xi5h1g4i",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-29T01:47:05.091Z",
+      "summary": "Anthropic admits its anti-fraud code was broader than needed and says data deletion is underway, with legally required exceptions.",
+      "category": "industry-media"
+    },
+    {
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
       "source": "TechCrunch AI",
       "tags": [
         "announcement",
@@ -230,53 +270,13 @@
         "product_launch"
       ],
       "importance": 0.35,
-      "date": "2026-12-27T22:15:00.000Z",
-      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+      "date": "2026-12-28T22:30:28.000Z",
+      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
       "category": "industry-media"
     },
     {
-      "title": "Taylor Lorenz praises a post about xQc. Cue the AI-safeguards argument.",
-      "url": "https://www.digg.com/ai/57ku96t5",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-27T21:06:15.664Z",
-      "summary": "Lorenz praised what she called an open-weight AI explanation, while one respondent questioned its logic and ClementDelangue criticized safeguards.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Miles Cranmer says his MNIST classifier fits in 154 bytes, weights and all",
-      "url": "https://www.digg.com/ai/ux9y0tg0",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-27T20:05:44.663Z",
-      "summary": "Cranmer reports 95% accuracy for the tiny classifier, which he says he found using Astra and PySR.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "title": "Can a word-guessing game keep AI under control?",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
       "source": "TechCrunch AI",
       "tags": [
         "announcement",
@@ -289,13 +289,13 @@
         "product_launch"
       ],
       "importance": 0.35,
-      "date": "2026-12-27T19:32:22.000Z",
-      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "date": "2026-12-28T21:27:00.000Z",
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
       "category": "industry-media"
     },
     {
-      "title": "Asia-Pacific ends 2026 on high cyber alert",
-      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
       "source": "TechCrunch AI",
       "tags": [
         "announcement",
@@ -308,84 +308,80 @@
         "product_launch"
       ],
       "importance": 0.35,
-      "date": "2026-12-27T17:00:00.000Z",
-      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+      "date": "2026-12-28T20:33:01.000Z",
+      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
       "category": "industry-media"
     },
     {
-      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-      "source": "TechCrunch AI",
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "source": "The Verge AI",
       "tags": [
         "announcement",
         "product_launch",
-        "funding",
-        "acquisition",
+        "policy",
         "industry_move"
       ],
       "matching_tags": [
         "product_launch"
       ],
       "importance": 0.35,
-      "date": "2026-12-26T21:30:32.000Z",
-      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "date": "2026-12-28T15:13:10.000Z",
+      "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" […]",
       "category": "industry-media"
     },
     {
-      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-      "source": "TechCrunch AI",
+      "title": "I’m ready to hand my inbox over to AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "source": "The Verge AI",
       "tags": [
         "announcement",
         "product_launch",
-        "funding",
-        "acquisition",
+        "policy",
         "industry_move"
       ],
       "matching_tags": [
         "product_launch"
       ],
       "importance": 0.35,
-      "date": "2026-12-26T18:25:12.000Z",
-      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "date": "2026-12-28T13:00:00.000Z",
+      "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near […]",
       "category": "industry-media"
     },
     {
-      "title": "2026 was the year AI pace-quitting became a thing",
-      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-      "source": "TechCrunch AI",
+      "title": "The year AI broke our faith in the written world",
+      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "source": "The Verge AI",
       "tags": [
         "announcement",
         "product_launch",
-        "funding",
-        "acquisition",
+        "policy",
         "industry_move"
       ],
       "matching_tags": [
         "product_launch"
       ],
       "importance": 0.35,
-      "date": "2026-12-25T23:25:29.000Z",
-      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "date": "2026-12-28T12:30:00.000Z",
+      "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely generated, or perhaps assisted, by large language models. […]",
       "category": "industry-media"
     },
     {
-      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-      "source": "TechCrunch AI",
+      "title": "The AI race to where?",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+      "source": "The Verge AI",
       "tags": [
         "announcement",
         "product_launch",
-        "funding",
-        "acquisition",
+        "policy",
         "industry_move"
       ],
       "matching_tags": [
         "product_launch"
       ],
       "importance": 0.35,
-      "date": "2026-12-24T22:32:42.000Z",
-      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+      "date": "2026-12-28T12:00:00.000Z",
+      "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards and accelerating the development […]",
       "category": "industry-media"
     }
   ]
