@@ -5,6 +5,7 @@ const LINK_HOSTS = [
   'help.make.com', 'huggingface.co', 'ico.org.uk', 'koltregaskes.com', 'n8n.io', 'openai.com',
   'platform.openai.com', 'playwright.dev', 'policies.google.com', 'techcrunch.com',
   'theairesourcehub.com', 'www.anthropic.com', 'www.digg.com', 'www.make.com', 'www.perplexity.ai',
+  'www.theverge.com',
 ]
 const METADATA_HOSTS = ['schema.org', 'www.w3.org']
 
