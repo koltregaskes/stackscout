@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T07:27:16.478Z",
+  "generated": "2026-12-29T09:27:35.926Z",
   "site": "Stack Scout",
   "acquisition": {
     "status": "healthy",
@@ -96,6 +96,26 @@
   "article_count": 15,
   "articles": [
     {
+      "title": "@maxbridgland says Neuron.ttf gives a font file an image-generation side gig",
+      "url": "https://www.digg.com/ai/bv4stvl3",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-29T07:45:56.839Z",
+      "summary": "The creator says the 12.5MB model generates images on-device in roughly 300 milliseconds, without GPU compute.",
+      "category": "industry-media"
+    },
+    {
       "title": "Anthropic says Claude’s mobile device checks are off, but the code remains",
       "url": "https://www.digg.com/ai/ie3c6y1f",
       "source": "Digg AI",
@@ -113,26 +133,6 @@
       "importance": 0.35,
       "date": "2026-12-29T07:26:24.140Z",
       "summary": "Anthropic says future iOS and Android updates will remove code related to its now-disabled device checks.",
-      "category": "industry-media"
-    },
-    {
-      "title": "White House science office says it’s hiring policy advisers for superintelligence and more",
-      "url": "https://www.digg.com/ai/0esopvhv",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-29T06:36:16.137Z",
-      "summary": "OSTP’s notice requests policy recommendations and a writing sample, with applications reviewed on a rolling basis.",
       "category": "industry-media"
     },
     {
@@ -216,7 +216,7 @@
       "category": "industry-media"
     },
     {
-      "title": "Anthropic's Claude Desktop hidden device check (Umber Finch) draws trust backlash, Gizmodo reports",
+      "title": "Anthropic pulls Claude’s hidden device check, but the cleanup isn’t over",
       "url": "https://www.digg.com/ai/0c1xyzzq",
       "source": "Digg AI",
       "tags": [
@@ -232,7 +232,7 @@
       ],
       "importance": 0.35,
       "date": "2026-12-29T02:54:51.474Z",
-      "summary": "Anthropic says Claude's desktop and mobile device checks are off, with data deletion and code removal underway.",
+      "summary": "The company says desktop and mobile tests are off, with data deletion underway and mobile code removal still pending.",
       "category": "industry-media"
     },
     {
