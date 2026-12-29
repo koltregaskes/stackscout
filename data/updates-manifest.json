@@ -4,11 +4,11 @@
   "updatedAt": "2026-12-29",
   "summary": "Public-safe activity stream seeded from official or first-party sources.",
   "sourceProvenance": {
-    "generatedAt": "2026-12-29T09:27:35.926Z",
+    "generatedAt": "2026-12-29T13:28:08.136Z",
     "news": {
       "consumerPath": "data/news-feed-latest.json",
-      "generatedAt": "2026-12-29T09:27:35.926Z",
-      "newestItemAt": "2026-12-29T07:45:56.839Z",
+      "generatedAt": "2026-12-29T13:28:08.136Z",
+      "newestItemAt": "2026-12-29T13:00:00.000Z",
       "itemCount": 15,
       "coverage": {
         "status": "healthy",
@@ -107,6 +107,51 @@
   },
   "items": [
     {
+      "id": "routed-b411c42ec97309b0",
+      "toolSlug": null,
+      "kind": "launch",
+      "title": "Claude’s office suite is a logical step toward workplace slopification",
+      "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the […]",
+      "publishedAt": "2026-12-29",
+      "publishedAtIso": "2026-12-29T13:00:00.000Z",
+      "sourceLabel": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "projectName": "The Verge AI",
+      "externalSignal": true,
+      "toolName": "The Verge AI",
+      "href": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop"
+    },
+    {
+      "id": "routed-c7d28f2f2bdae2d5",
+      "toolSlug": null,
+      "kind": "launch",
+      "title": "A guide to Congress’ big plans for Big Tech",
+      "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data centers raising energy rates and tech […]",
+      "publishedAt": "2026-12-29",
+      "publishedAtIso": "2026-12-29T13:00:00.000Z",
+      "sourceLabel": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+      "projectName": "The Verge AI",
+      "externalSignal": true,
+      "toolName": "The Verge AI",
+      "href": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers"
+    },
+    {
+      "id": "routed-a967b17be1993098",
+      "toolSlug": null,
+      "kind": "launch",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about…",
+      "publishedAt": "2026-12-29",
+      "publishedAtIso": "2026-12-29T11:11:29.000Z",
+      "sourceLabel": "The Verge AI",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "projectName": "The Verge AI",
+      "externalSignal": true,
+      "toolName": "The Verge AI",
+      "href": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+    },
+    {
       "id": "routed-7abf64406c804ab7",
       "toolSlug": null,
       "kind": "tool update",
@@ -120,21 +165,6 @@
       "externalSignal": true,
       "toolName": "Digg AI",
       "href": "https://www.digg.com/ai/bv4stvl3"
-    },
-    {
-      "id": "routed-f9c4ccc879f974ef",
-      "toolSlug": null,
-      "kind": "tool update",
-      "title": "Anthropic says Claude’s mobile device checks are off, but the code remains",
-      "summary": "Anthropic says future iOS and Android updates will remove code related to its now-disabled device checks.",
-      "publishedAt": "2026-12-29",
-      "publishedAtIso": "2026-12-29T07:26:24.140Z",
-      "sourceLabel": "Digg AI",
-      "sourceUrl": "https://www.digg.com/ai/ie3c6y1f",
-      "projectName": "Digg AI",
-      "externalSignal": true,
-      "toolName": "Digg AI",
-      "href": "https://www.digg.com/ai/ie3c6y1f"
     },
     {
       "id": "routed-cb98a190bd5dba03",
@@ -227,6 +257,21 @@
       "href": "https://www.digg.com/ai/xi5h1g4i"
     },
     {
+      "id": "routed-9f85bfc80429828f",
+      "toolSlug": null,
+      "kind": "tool update",
+      "title": "A post about AI ending human employment gets a blunt question: Why use Claude?",
+      "summary": "Adam Karvonen praised candor; Chris Paxton questioned Claude use after a post attributed an unemployment forecast to Tao Lin.",
+      "publishedAt": "2026-12-29",
+      "publishedAtIso": "2026-12-29T01:36:57.641Z",
+      "sourceLabel": "Digg AI",
+      "sourceUrl": "https://www.digg.com/ai/wo1top3i",
+      "projectName": "Digg AI",
+      "externalSignal": true,
+      "toolName": "Digg AI",
+      "href": "https://www.digg.com/ai/wo1top3i"
+    },
+    {
       "id": "routed-08b1a545cacc41af",
       "toolSlug": null,
       "kind": "launch",
@@ -285,51 +330,6 @@
       "externalSignal": true,
       "toolName": "The Verge AI",
       "href": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
-    },
-    {
-      "id": "routed-d89300eb5f176dc8",
-      "toolSlug": null,
-      "kind": "launch",
-      "title": "I’m ready to hand my inbox over to AI",
-      "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near […]",
-      "publishedAt": "2026-12-28",
-      "publishedAtIso": "2026-12-28T13:00:00.000Z",
-      "sourceLabel": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
-      "projectName": "The Verge AI",
-      "externalSignal": true,
-      "toolName": "The Verge AI",
-      "href": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents"
-    },
-    {
-      "id": "routed-c52d7f5b60ef78e2",
-      "toolSlug": null,
-      "kind": "launch",
-      "title": "The year AI broke our faith in the written world",
-      "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely generated, or perhaps assisted, by large language models.…",
-      "publishedAt": "2026-12-28",
-      "publishedAtIso": "2026-12-28T12:30:00.000Z",
-      "sourceLabel": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
-      "projectName": "The Verge AI",
-      "externalSignal": true,
-      "toolName": "The Verge AI",
-      "href": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026"
-    },
-    {
-      "id": "routed-3fb9f5b11f4061e5",
-      "toolSlug": null,
-      "kind": "launch",
-      "title": "The AI race to where?",
-      "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards and accelerating the development […]",
-      "publishedAt": "2026-12-28",
-      "publishedAtIso": "2026-12-28T12:00:00.000Z",
-      "sourceLabel": "The Verge AI",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
-      "projectName": "The Verge AI",
-      "externalSignal": true,
-      "toolName": "The Verge AI",
-      "href": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win"
     },
     {
       "id": "make-cli-public",
