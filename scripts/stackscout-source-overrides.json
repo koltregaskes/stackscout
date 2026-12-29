@@ -9,14 +9,20 @@
   },
   "arxiv-cs-ai": {
     "url": "https://rss.arxiv.org/rss/cs.AI",
-    "rssSkipDayTimeZone": "America/New_York"
+    "rssSkipDayTimeZone": "America/New_York",
+    "emptyRssFallbackUrl": "https://export.arxiv.org/api/query?search_query=cat%3Acs.AI&sortBy=submittedDate&sortOrder=descending&max_results=10"
   },
   "arxiv-cs-lg": {
     "url": "https://rss.arxiv.org/rss/cs.LG",
-    "rssSkipDayTimeZone": "America/New_York"
+    "rssSkipDayTimeZone": "America/New_York",
+    "emptyRssFallbackUrl": "https://export.arxiv.org/api/query?search_query=cat%3Acs.LG&sortBy=submittedDate&sortOrder=descending&max_results=10"
   },
   "bens-bites": {
     "adapter": "rss",
     "url": "https://www.bensbites.com/feed"
+  },
+  "the-verge-ai": {
+    "adapter": "rss",
+    "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
   }
 }

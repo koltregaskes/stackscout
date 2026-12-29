@@ -437,3 +437,44 @@ test('filter orders by publication instant and keeps the newest duplicate indepe
     assert.equal(result[0].importance, 0.7, 'source score is retained')
   }
 })
+
+test('The Verge native Atom and arXiv quiet-day fallback restore three sources', async (t) => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'routed-feed-native-'))
+  t.after(() => fs.rmSync(dir, { recursive: true, force: true }))
+  const overrides = require('../scripts/stackscout-source-overrides.json')
+  const ids = ['the-verge-ai', 'arxiv-cs-ai', 'arxiv-cs-lg']
+  pipeline(dir, ids.map(id => ({
+    id, name: id, adapter: id.startsWith('arxiv-') ? 'rss' : 'html',
+    url: 'https://example.com/' + id, tags: ['open_source'],
+  })))
+  const atom = (id) => `<feed xmlns="http://www.w3.org/2005/Atom"><entry><title>New work by ${id}</title>
+    <link rel="alternate" href="https://example.com/${id}"/><published>2026-12-28T21:30:00Z</published>
+    <summary>Real source text.</summary></entry></feed>`
+  const quiet = '<rss version="2.0"><channel><title>arXiv</title><pubDate>Tue, 29 Dec 2026 00:00:00 -0500</pubDate><skipDays><day>Saturday</day><day>Sunday</day></skipDays></channel></rss>'
+  const bodies = new Map([[overrides['the-verge-ai'].url, atom('the-verge-ai')]])
+  for (const id of ids.slice(1)) {
+    bodies.set(overrides[id].url, quiet)
+    bodies.set(overrides[id].emptyRssFallbackUrl, atom(id))
+  }
+  const requests = []
+  const run = () => refreshRoutedFeed({
+    pipelineDir: dir, now: new Date('2026-12-29T14:00:00Z'), write: false, retries: 1,
+    fetchImpl: async (url) => {
+      requests.push(url)
+      assert.ok(bodies.has(url), `unexpected source URL: ${url}`)
+      return { ok: true, text: async () => bodies.get(url) }
+    },
+  })
+  const healthy = await run()
+  assert.deepEqual(healthy.failures, [])
+  assert.equal(healthy.coverage.succeeded, 3)
+  assert.equal(healthy.feed.articles.length, 3)
+  assert.ok(healthy.feed.articles.every(item => item.date === '2026-12-28T21:30:00.000Z'))
+  assert.equal(requests.length, 5)
+
+  const bad = overrides['arxiv-cs-lg'].emptyRssFallbackUrl
+  bodies.set(bad, '<feed xmlns="http://www.w3.org/2005/Atom"></feed>')
+  const degraded = await run()
+  assert.equal(degraded.coverage.failed, 1)
+  assert.match(degraded.failures[0], /^arxiv-cs-lg .*zero dated entries/)
+})
