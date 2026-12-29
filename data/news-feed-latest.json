@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T09:27:35.926Z",
+  "generated": "2026-12-29T13:28:08.136Z",
   "site": "Stack Scout",
   "acquisition": {
     "status": "healthy",
@@ -96,6 +96,60 @@
   "article_count": 15,
   "articles": [
     {
+      "title": "Claude’s office suite is a logical step toward workplace slopification",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "source": "The Verge AI",
+      "tags": [
+        "announcement",
+        "product_launch",
+        "policy",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "product_launch"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-29T13:00:00.000Z",
+      "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the […]",
+      "category": "industry-media"
+    },
+    {
+      "title": "A guide to Congress’ big plans for Big Tech",
+      "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+      "source": "The Verge AI",
+      "tags": [
+        "announcement",
+        "product_launch",
+        "policy",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "product_launch"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-29T13:00:00.000Z",
+      "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data centers raising energy rates and tech […]",
+      "category": "industry-media"
+    },
+    {
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "source": "The Verge AI",
+      "tags": [
+        "announcement",
+        "product_launch",
+        "policy",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "product_launch"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-29T11:11:29.000Z",
+      "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and […]",
+      "category": "industry-media"
+    },
+    {
       "title": "@maxbridgland says Neuron.ttf gives a font file an image-generation side gig",
       "url": "https://www.digg.com/ai/bv4stvl3",
       "source": "Digg AI",
@@ -113,26 +167,6 @@
       "importance": 0.35,
       "date": "2026-12-29T07:45:56.839Z",
       "summary": "The creator says the 12.5MB model generates images on-device in roughly 300 milliseconds, without GPU compute.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Anthropic says Claude’s mobile device checks are off, but the code remains",
-      "url": "https://www.digg.com/ai/ie3c6y1f",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-29T07:26:24.140Z",
-      "summary": "Anthropic says future iOS and Android updates will remove code related to its now-disabled device checks.",
       "category": "industry-media"
     },
     {
@@ -256,6 +290,26 @@
       "category": "industry-media"
     },
     {
+      "title": "A post about AI ending human employment gets a blunt question: Why use Claude?",
+      "url": "https://www.digg.com/ai/wo1top3i",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-29T01:36:57.641Z",
+      "summary": "Adam Karvonen praised candor; Chris Paxton questioned Claude use after a post attributed an unemployment forecast to Tao Lin.",
+      "category": "industry-media"
+    },
+    {
       "title": "AI’s gift to workers in 2027 could be more security holes to patch",
       "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
       "source": "TechCrunch AI",
@@ -328,60 +382,6 @@
       "importance": 0.35,
       "date": "2026-12-28T15:13:10.000Z",
       "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" […]",
-      "category": "industry-media"
-    },
-    {
-      "title": "I’m ready to hand my inbox over to AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
-      "source": "The Verge AI",
-      "tags": [
-        "announcement",
-        "product_launch",
-        "policy",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "product_launch"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-28T13:00:00.000Z",
-      "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near […]",
-      "category": "industry-media"
-    },
-    {
-      "title": "The year AI broke our faith in the written world",
-      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
-      "source": "The Verge AI",
-      "tags": [
-        "announcement",
-        "product_launch",
-        "policy",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "product_launch"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-28T12:30:00.000Z",
-      "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely generated, or perhaps assisted, by large language models. […]",
-      "category": "industry-media"
-    },
-    {
-      "title": "The AI race to where?",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
-      "source": "The Verge AI",
-      "tags": [
-        "announcement",
-        "product_launch",
-        "policy",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "product_launch"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-28T12:00:00.000Z",
-      "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards and accelerating the development […]",
       "category": "industry-media"
     }
   ]
