@@ -4,11 +4,11 @@
   "updatedAt": "2026-12-29",
   "summary": "Public-safe activity stream seeded from official or first-party sources.",
   "sourceProvenance": {
-    "generatedAt": "2026-12-29T07:27:16.478Z",
+    "generatedAt": "2026-12-29T09:27:35.926Z",
     "news": {
       "consumerPath": "data/news-feed-latest.json",
-      "generatedAt": "2026-12-29T07:27:16.478Z",
-      "newestItemAt": "2026-12-29T07:26:24.140Z",
+      "generatedAt": "2026-12-29T09:27:35.926Z",
+      "newestItemAt": "2026-12-29T07:45:56.839Z",
       "itemCount": 15,
       "coverage": {
         "status": "healthy",
@@ -107,6 +107,21 @@
   },
   "items": [
     {
+      "id": "routed-7abf64406c804ab7",
+      "toolSlug": null,
+      "kind": "tool update",
+      "title": "@maxbridgland says Neuron.ttf gives a font file an image-generation side gig",
+      "summary": "The creator says the 12.5MB model generates images on-device in roughly 300 milliseconds, without GPU compute.",
+      "publishedAt": "2026-12-29",
+      "publishedAtIso": "2026-12-29T07:45:56.839Z",
+      "sourceLabel": "Digg AI",
+      "sourceUrl": "https://www.digg.com/ai/bv4stvl3",
+      "projectName": "Digg AI",
+      "externalSignal": true,
+      "toolName": "Digg AI",
+      "href": "https://www.digg.com/ai/bv4stvl3"
+    },
+    {
       "id": "routed-f9c4ccc879f974ef",
       "toolSlug": null,
       "kind": "tool update",
@@ -120,21 +135,6 @@
       "externalSignal": true,
       "toolName": "Digg AI",
       "href": "https://www.digg.com/ai/ie3c6y1f"
-    },
-    {
-      "id": "routed-9bb1de819e99da91",
-      "toolSlug": null,
-      "kind": "tool update",
-      "title": "White House science office says it’s hiring policy advisers for superintelligence and more",
-      "summary": "OSTP’s notice requests policy recommendations and a writing sample, with applications reviewed on a rolling basis.",
-      "publishedAt": "2026-12-29",
-      "publishedAtIso": "2026-12-29T06:36:16.137Z",
-      "sourceLabel": "Digg AI",
-      "sourceUrl": "https://www.digg.com/ai/0esopvhv",
-      "projectName": "Digg AI",
-      "externalSignal": true,
-      "toolName": "Digg AI",
-      "href": "https://www.digg.com/ai/0esopvhv"
     },
     {
       "id": "routed-cb98a190bd5dba03",
@@ -197,11 +197,11 @@
       "href": "https://www.digg.com/ai/wlwbah2y"
     },
     {
-      "id": "routed-42d3813454fe21f6",
+      "id": "routed-ec8930f51a0136d6",
       "toolSlug": null,
       "kind": "tool update",
-      "title": "Anthropic's Claude Desktop hidden device check (Umber Finch) draws trust backlash, Gizmodo reports",
-      "summary": "Anthropic says Claude's desktop and mobile device checks are off, with data deletion and code removal underway.",
+      "title": "Anthropic pulls Claude’s hidden device check, but the cleanup isn’t over",
+      "summary": "The company says desktop and mobile tests are off, with data deletion underway and mobile code removal still pending.",
       "publishedAt": "2026-12-29",
       "publishedAtIso": "2026-12-29T02:54:51.474Z",
       "sourceLabel": "Digg AI",
