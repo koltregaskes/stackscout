@@ -117,13 +117,13 @@ function parseRss(xml, source) {
   return capEntries(entries, source.maxItems)
 }
 
-function isRssSkipDay(xml, source, now) {
-  if (!source.rssSkipDayTimeZone || /<(?:item|entry)\b/i.test(xml)) return false
+function currentEmptyRss(xml, source, now) {
+  if (!source.rssSkipDayTimeZone || /<(?:item|entry)\b/i.test(xml)) return null
   const rss = /^\s*(?:<\?xml[^?]*\?>\s*)?<rss\b[^>]*>\s*(<channel\b[\s\S]*<\/channel>)\s*<\/rss>\s*$/i.exec(xml)
-  if (!rss) return false
+  if (!rss) return null
   const channel = rss[1]
   const publication = parseTimestamp(readTag(channel, 'pubDate'))
-  if (!publication) return false
+  if (!publication) return null
   const localDate = new Intl.DateTimeFormat('en-US', {
     timeZone: source.rssSkipDayTimeZone,
     weekday: 'long',
@@ -131,11 +131,13 @@ function isRssSkipDay(xml, source, now) {
     month: 'numeric',
     day: 'numeric',
   })
-  if (localDate.format(new Date(publication)) !== localDate.format(now)) return false
+  if (localDate.format(new Date(publication)) !== localDate.format(now)) return null
   const weekday = localDate.formatToParts(now).find((part) => part.type === 'weekday').value
   const skipDays = readTag(channel, 'skipDays')
-  return [...skipDays.matchAll(/<day>\s*([a-z]+)\s*<\/day>/gi)]
-    .some((day) => day[1].toLowerCase() === weekday.toLowerCase())
+  return {
+    scheduledSkip: [...skipDays.matchAll(/<day>\s*([a-z]+)\s*<\/day>/gi)]
+      .some((day) => day[1].toLowerCase() === weekday.toLowerCase()),
+  }
 }
 
 function tagBoundary(lower, start, tagName) {
@@ -503,10 +505,17 @@ async function fetchSource(source, fetchImpl, retries, now) {
   const body = await fetchText(source.url, fetchImpl, retries)
   let entries
   switch (source.adapter) {
-    case 'rss':
+    case 'rss': {
       entries = parseRss(body, source)
-      if (!entries.length && isRssSkipDay(body, source, now)) return entries
+      if (entries.length) break
+      const empty = currentEmptyRss(body, source, now)
+      if (empty?.scheduledSkip) return entries
+      if (empty && source.emptyRssFallbackUrl) {
+        const fallback = await fetchText(source.emptyRssFallbackUrl, fetchImpl, retries)
+        entries = parseRss(fallback, source)
+      }
       break
+    }
     case 'html':
       entries = parseHtml(body, source)
       break
@@ -556,12 +565,22 @@ async function refreshRoutedFeed({
   const failures = []
   const tagged = []
   const outcomes = []
+  let nextArxivRequest = 0
+  const fetchSourceText = fetchImpl !== globalThis.fetch ? fetchImpl : async (url, options) => {
+    const hostname = new URL(url).hostname
+    if (hostname === 'arxiv.org' || hostname.endsWith('.arxiv.org')) {
+      const delay = nextArxivRequest - Date.now()
+      if (delay > 0) await new Promise(resolve => setTimeout(resolve, delay))
+      nextArxivRequest = Date.now() + 3000
+    }
+    return fetchImpl(url, options)
+  }
   for (const configuredSource of sources) {
     const source = siteSlug === SITE_SLUG
       ? { ...configuredSource, ...sourceOverrides[configuredSource.id] }
       : configuredSource
     try {
-      const entries = await fetchSource(source, fetchImpl, retries, now)
+      const entries = await fetchSource(source, fetchSourceText, retries, now)
       tagged.push(...tagEntries(entries, source, Number(siteFilter.min_importance_score ?? 0)))
       outcomes.push({ id: source.id, name: source.name || source.id, required: source.required === true, outcome: 'success' })
       console.log(entries.length
