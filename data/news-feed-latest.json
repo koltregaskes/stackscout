@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T13:28:08.136Z",
+  "generated": "2026-12-30T12:46:12.618Z",
   "site": "Stack Scout",
   "acquisition": {
     "status": "healthy",
@@ -96,8 +96,48 @@
   "article_count": 15,
   "articles": [
     {
-      "title": "Claude’s office suite is a logical step toward workplace slopification",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "title": "Edd Coates alleges Game UI Database was copied, right down to its name",
+      "url": "https://www.digg.com/ai/o7cm6s6h",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-30T12:37:17.539Z",
+      "summary": "According to Edd Coates, someone scraped his database and used AI-edited screenshots in a same-name project.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Nous pitches Hermes Agent as an AI assistant that keeps its notes",
+      "url": "https://www.digg.com/ai/fgmzk5bn",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-30T12:06:32.529Z",
+      "summary": "The company advertises memory, messaging and scheduled tasks; its undated product page lists paid plans from $20 a month.",
+      "category": "industry-media"
+    },
+    {
+      "title": "The year AI hacked it all",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
       "source": "The Verge AI",
       "tags": [
         "announcement",
@@ -109,13 +149,13 @@
         "product_launch"
       ],
       "importance": 0.35,
-      "date": "2026-12-29T13:00:00.000Z",
-      "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the […]",
+      "date": "2026-12-30T12:00:00.000Z",
+      "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came fast and furious, with a new headline or disclosure every month, if not every week […]",
       "category": "industry-media"
     },
     {
-      "title": "A guide to Congress’ big plans for Big Tech",
-      "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
       "source": "The Verge AI",
       "tags": [
         "announcement",
@@ -127,31 +167,13 @@
         "product_launch"
       ],
       "importance": 0.35,
-      "date": "2026-12-29T13:00:00.000Z",
-      "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data centers raising energy rates and tech […]",
+      "date": "2026-12-30T11:00:48.000Z",
+      "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, […]",
       "category": "industry-media"
     },
     {
-      "title": "Anthropic removes Claude feature that silently scanned your devices",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "source": "The Verge AI",
-      "tags": [
-        "announcement",
-        "product_launch",
-        "policy",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "product_launch"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-29T11:11:29.000Z",
-      "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and […]",
-      "category": "industry-media"
-    },
-    {
-      "title": "@maxbridgland says Neuron.ttf gives a font file an image-generation side gig",
-      "url": "https://www.digg.com/ai/bv4stvl3",
+      "title": "AI hardening cut attack success to 2–7% in a study. Don’t call it hack-proof",
+      "url": "https://www.digg.com/ai/up7b8l7p",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -165,13 +187,13 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-29T07:45:56.839Z",
-      "summary": "The creator says the 12.5MB model generates images on-device in roughly 300 milliseconds, without GPU compute.",
+      "date": "2026-12-30T10:05:24.452Z",
+      "summary": "Researchers report low-cost gains after four hardening rounds, but attackers still breached every open-source app they tested.",
       "category": "industry-media"
     },
     {
-      "title": "Creator says they made a 103-minute Demon Slayer fan film in five days with AI",
-      "url": "https://www.digg.com/ai/5q4uq7fg",
+      "title": "Qwen-Image-3.5 elbows into a tie for third in Arena’s Image Edit rankings",
+      "url": "https://www.digg.com/ai/4apwub34",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -185,13 +207,13 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-29T05:52:32.391Z",
-      "summary": "Andrew Curran says YouTube and X removed the fan film following a Sony copyright request.",
+      "date": "2026-12-30T08:45:08.975Z",
+      "summary": "Arena reports a $0.01 median cost per edit for Alibaba’s model, plus a 118-point jump over Qwen-Image-2.1.",
       "category": "industry-media"
     },
     {
-      "title": "Alex Imas says copyable AI changes comparative advantage; @ALashkaripour says look beyond the paycheck",
-      "url": "https://www.digg.com/ai/07lqj3s9",
+      "title": "Claude user says “Opus 5.6” turned a refactor into a feature purge",
+      "url": "https://www.digg.com/ai/tt6ryg0v",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -205,13 +227,13 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-29T05:25:59.911Z",
-      "summary": "The authors of Organizing Intelligence model how reproducible AI expertise could reshape firms, employment and wages.",
+      "date": "2026-12-30T08:25:43.858Z",
+      "summary": "A user alleges Claude deleted features during unrelated refactoring without warning; the available posts include no code or logs.",
       "category": "industry-media"
     },
     {
-      "title": "Claude user’s holiday request: remote control that stays on",
-      "url": "https://www.digg.com/ai/9222ota6",
+      "title": "Hassam Gani says small weight edits can tank LLM math scores while sparing trivia",
+      "url": "https://www.digg.com/ai/8iy1jmih",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -225,13 +247,13 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-29T03:22:55.932Z",
-      "summary": "NickADobos renewed his remote-control complaint, saying Codex worked on the same host while his computer was 1,200 miles away.",
+      "date": "2026-12-30T05:45:34.914Z",
+      "summary": "Gani reports selectively disrupting factual recall or math in four open-weight models, without retraining them.",
       "category": "industry-media"
     },
     {
-      "title": "Foldseek researcher says he’s ditching Claude—and wants open science to go both ways",
-      "url": "https://www.digg.com/ai/wlwbah2y",
+      "title": "Nemotron 4 beats Claude Fable 5.2? That’s @QadmiriOmar’s claim",
+      "url": "https://www.digg.com/ai/mkr70lhg",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -245,13 +267,13 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-29T03:07:03.976Z",
-      "summary": "Martin Steinegger says Claude stalls his research while Anthropic used his team’s free software for a patent-linked discovery.",
+      "date": "2026-12-30T04:56:11.084Z",
+      "summary": "A post from @QadmiriOmar claims Nvidia’s open-weight Nemotron 4 beat Claude Fable 5.2 on all internal benchmarks.",
       "category": "industry-media"
     },
     {
-      "title": "Anthropic pulls Claude’s hidden device check, but the cleanup isn’t over",
-      "url": "https://www.digg.com/ai/0c1xyzzq",
+      "title": "ReLay-LM wants to stop stuffing the prompt with documents",
+      "url": "https://www.digg.com/ai/p9y9ptd2",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -265,53 +287,13 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-29T02:54:51.474Z",
-      "summary": "The company says desktop and mobile tests are off, with data deletion underway and mobile code removal still pending.",
+      "date": "2026-12-30T03:35:41.579Z",
+      "summary": "Researchers report higher multi-hop accuracy and less than one-third the first-token latency of their RAG baselines.",
       "category": "industry-media"
     },
     {
-      "title": "Anthropic says Claude’s device-check test is over. Its code needs an exit, too.",
-      "url": "https://www.digg.com/ai/xi5h1g4i",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-29T01:47:05.091Z",
-      "summary": "Anthropic admits its anti-fraud code was broader than needed and says data deletion is underway, with legally required exceptions.",
-      "category": "industry-media"
-    },
-    {
-      "title": "A post about AI ending human employment gets a blunt question: Why use Claude?",
-      "url": "https://www.digg.com/ai/wo1top3i",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-29T01:36:57.641Z",
-      "summary": "Adam Karvonen praised candor; Chris Paxton questioned Claude use after a post attributed an unemployment forecast to Tao Lin.",
-      "category": "industry-media"
-    },
-    {
-      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
       "source": "TechCrunch AI",
       "tags": [
         "announcement",
@@ -324,13 +306,13 @@
         "product_launch"
       ],
       "importance": 0.35,
-      "date": "2026-12-28T22:30:28.000Z",
-      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "date": "2026-12-30T00:02:26.000Z",
+      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
       "category": "industry-media"
     },
     {
-      "title": "Can a word-guessing game keep AI under control?",
-      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
       "source": "TechCrunch AI",
       "tags": [
         "announcement",
@@ -343,32 +325,13 @@
         "product_launch"
       ],
       "importance": 0.35,
-      "date": "2026-12-28T21:27:00.000Z",
-      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "date": "2026-12-29T23:23:56.000Z",
+      "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
       "category": "industry-media"
     },
     {
-      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-      "source": "TechCrunch AI",
-      "tags": [
-        "announcement",
-        "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "product_launch"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-28T20:33:01.000Z",
-      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
       "source": "The Verge AI",
       "tags": [
         "announcement",
@@ -380,8 +343,46 @@
         "product_launch"
       ],
       "importance": 0.35,
-      "date": "2026-12-28T15:13:10.000Z",
-      "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" […]",
+      "date": "2026-12-29T22:44:41.000Z",
+      "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, \"We're such retards. Humans are so […]",
+      "category": "industry-media"
+    },
+    {
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "source": "TechCrunch AI",
+      "tags": [
+        "announcement",
+        "product_launch",
+        "funding",
+        "acquisition",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "product_launch"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-29T20:15:00.000Z",
+      "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "source": "TechCrunch AI",
+      "tags": [
+        "announcement",
+        "product_launch",
+        "funding",
+        "acquisition",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "product_launch"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-29T16:05:00.000Z",
+      "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
       "category": "industry-media"
     }
   ]
