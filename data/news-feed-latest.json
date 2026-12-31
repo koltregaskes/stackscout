@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T12:46:12.618Z",
+  "generated": "2026-12-31T13:00:13.291Z",
   "site": "Stack Scout",
   "acquisition": {
     "status": "healthy",
@@ -96,8 +96,8 @@
   "article_count": 15,
   "articles": [
     {
-      "title": "Edd Coates alleges Game UI Database was copied, right down to its name",
-      "url": "https://www.digg.com/ai/o7cm6s6h",
+      "title": "Suhail shares claim of silent Gemini Neon fallback to Flash Lite",
+      "url": "https://www.digg.com/ai/1w6lb6gu",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -111,13 +111,31 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-30T12:37:17.539Z",
-      "summary": "According to Edd Coates, someone scraped his database and used AI-edited screenshots in a same-name project.",
+      "date": "2026-12-31T12:16:14.592Z",
+      "summary": "Nerfcheck calls Gemini 4 Neon “nerfed,” citing reduced capability, refusals and 1.8 times its usual reports.",
       "category": "industry-media"
     },
     {
-      "title": "Nous pitches Hermes Agent as an AI assistant that keeps its notes",
-      "url": "https://www.digg.com/ai/fgmzk5bn",
+      "title": "2026’s biggest power play",
+      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "source": "The Verge AI",
+      "tags": [
+        "announcement",
+        "product_launch",
+        "policy",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "product_launch"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-31T12:00:00.000Z",
+      "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more […]",
+      "category": "industry-media"
+    },
+    {
+      "title": "thdxr says Opus wouldn't store Anthropic jokes. Tough crowd.",
+      "url": "https://www.digg.com/ai/91v6b8s7",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -131,8 +149,183 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-30T12:06:32.529Z",
-      "summary": "The company advertises memory, messaging and scheduled tasks; its undated product page lists paid plans from $20 a month.",
+      "date": "2026-12-31T10:45:38.002Z",
+      "summary": "thdxr says Opus refused to store Dario or Anthropic jokes in a Slack workflow; the account remains unverified.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Qwen-Image-3.5 promises marathon edits; Audio 4 Live takes a beat",
+      "url": "https://www.digg.com/ai/q10e8jmq",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-31T09:52:03.000Z",
+      "summary": "Qwen-Image-3.5 accepts up to 10 reference images; Alibaba’s voice alpha pairs reported benchmark gains with higher input-audio costs.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Qwen-Audio-4-ASR tops non-streaming AA-WER Index by a whisker, Artificial Analysis reports",
+      "url": "https://www.digg.com/ai/0q6jmeoi",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-31T05:36:01.499Z",
+      "summary": "Qwen says its new Audio-4 lineup covers live voice interaction, speech recognition and controllable speech generation.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Asmongold’s game jam pitch: Over $100,000 in prizes and a jab at Concord",
+      "url": "https://www.digg.com/ai/2g1ztnjb",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-31T05:25:52.134Z",
+      "summary": "Asmongold says his Initiative Game Jam runs January 1–28 and welcomes all developers, team sizes and tools.",
+      "category": "industry-media"
+    },
+    {
+      "title": "GoldenEye 007 gets an Opus 5.6 facelift, creator says",
+      "url": "https://www.digg.com/ai/hhvfs7hb",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-31T05:15:59.730Z",
+      "summary": "The creator says the original N64 ROM still runs underneath the graphics overhaul, keeping gameplay unchanged.",
+      "category": "industry-media"
+    },
+    {
+      "title": "@thsottiaux says the ‘last reset of the year’ already had a sequel scheduled",
+      "url": "https://www.digg.com/ai/66xthdgr",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-31T04:45:48.985Z",
+      "summary": "An apology-style post teases another usage-limit reset; Yuchenj_UW calls it trolling, but exact timing and eligibility remain unspecified.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Gary Marcus calls Cybercab’s “full” self-driving “a joke”",
+      "url": "https://www.digg.com/ai/z7dhf1i6",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-31T03:57:00.691Z",
+      "summary": "Cybercab tops out at 50 mph and avoids highways and heavy rain, Gary Marcus says.",
+      "category": "industry-media"
+    },
+    {
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "source": "TechCrunch AI",
+      "tags": [
+        "announcement",
+        "product_launch",
+        "funding",
+        "acquisition",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "product_launch"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-30T15:27:00.000Z",
+      "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "source": "The Verge AI",
+      "tags": [
+        "announcement",
+        "product_launch",
+        "policy",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "product_launch"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-30T14:28:47.000Z",
+      "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 […]",
+      "category": "industry-media"
+    },
+    {
+      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "source": "The Verge AI",
+      "tags": [
+        "announcement",
+        "product_launch",
+        "policy",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "product_launch"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-30T13:00:00.000Z",
+      "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among […]",
       "category": "industry-media"
     },
     {
@@ -172,126 +365,6 @@
       "category": "industry-media"
     },
     {
-      "title": "AI hardening cut attack success to 2–7% in a study. Don’t call it hack-proof",
-      "url": "https://www.digg.com/ai/up7b8l7p",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-30T10:05:24.452Z",
-      "summary": "Researchers report low-cost gains after four hardening rounds, but attackers still breached every open-source app they tested.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Qwen-Image-3.5 elbows into a tie for third in Arena’s Image Edit rankings",
-      "url": "https://www.digg.com/ai/4apwub34",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-30T08:45:08.975Z",
-      "summary": "Arena reports a $0.01 median cost per edit for Alibaba’s model, plus a 118-point jump over Qwen-Image-2.1.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Claude user says “Opus 5.6” turned a refactor into a feature purge",
-      "url": "https://www.digg.com/ai/tt6ryg0v",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-30T08:25:43.858Z",
-      "summary": "A user alleges Claude deleted features during unrelated refactoring without warning; the available posts include no code or logs.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Hassam Gani says small weight edits can tank LLM math scores while sparing trivia",
-      "url": "https://www.digg.com/ai/8iy1jmih",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-30T05:45:34.914Z",
-      "summary": "Gani reports selectively disrupting factual recall or math in four open-weight models, without retraining them.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Nemotron 4 beats Claude Fable 5.2? That’s @QadmiriOmar’s claim",
-      "url": "https://www.digg.com/ai/mkr70lhg",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-30T04:56:11.084Z",
-      "summary": "A post from @QadmiriOmar claims Nvidia’s open-weight Nemotron 4 beat Claude Fable 5.2 on all internal benchmarks.",
-      "category": "industry-media"
-    },
-    {
-      "title": "ReLay-LM wants to stop stuffing the prompt with documents",
-      "url": "https://www.digg.com/ai/p9y9ptd2",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-30T03:35:41.579Z",
-      "summary": "Researchers report higher multi-hop accuracy and less than one-third the first-token latency of their RAG baselines.",
-      "category": "industry-media"
-    },
-    {
       "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
       "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
       "source": "TechCrunch AI",
@@ -308,81 +381,6 @@
       "importance": 0.35,
       "date": "2026-12-30T00:02:26.000Z",
       "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
-      "category": "industry-media"
-    },
-    {
-      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
-      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
-      "source": "TechCrunch AI",
-      "tags": [
-        "announcement",
-        "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "product_launch"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-29T23:23:56.000Z",
-      "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-      "source": "The Verge AI",
-      "tags": [
-        "announcement",
-        "product_launch",
-        "policy",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "product_launch"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-29T22:44:41.000Z",
-      "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, \"We're such retards. Humans are so […]",
-      "category": "industry-media"
-    },
-    {
-      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-      "source": "TechCrunch AI",
-      "tags": [
-        "announcement",
-        "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "product_launch"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-29T20:15:00.000Z",
-      "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-      "source": "TechCrunch AI",
-      "tags": [
-        "announcement",
-        "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "product_launch"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-29T16:05:00.000Z",
-      "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
       "category": "industry-media"
     }
   ]
