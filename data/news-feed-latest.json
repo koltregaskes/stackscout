@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T13:00:13.291Z",
+  "generated": "2027-01-01T13:35:45.746Z",
   "site": "Stack Scout",
   "acquisition": {
     "status": "healthy",
@@ -96,8 +96,8 @@
   "article_count": 15,
   "articles": [
     {
-      "title": "Suhail shares claim of silent Gemini Neon fallback to Flash Lite",
-      "url": "https://www.digg.com/ai/1w6lb6gu",
+      "title": "Code Vision reports coding agent beats specialists on five of nine vision tasks",
+      "url": "https://www.digg.com/ai/beubb5lj",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -111,8 +111,204 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2026-12-31T12:16:14.592Z",
-      "summary": "Nerfcheck calls Gemini 4 Neon “nerfed,” citing reduced capability, refusals and 1.8 times its usual reports.",
+      "date": "2027-01-01T13:15:26.751Z",
+      "summary": "The project says its agent writes video-specific programs without task-specific training or calling other learned predictors.",
+      "category": "industry-media"
+    },
+    {
+      "title": "@shinboson accuses Anthropic of using prompt injections to deter AI scrutiny",
+      "url": "https://www.digg.com/ai/cqq09xon",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2027-01-01T13:06:00.288Z",
+      "summary": "@shinboson claims Anthropic installed prompt injections to discourage other AI agents from investigating alleged spyware.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Meet the new tech laws of 2027",
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "source": "The Verge AI",
+      "tags": [
+        "announcement",
+        "product_launch",
+        "policy",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "product_launch"
+      ],
+      "importance": 0.35,
+      "date": "2027-01-01T13:00:00.000Z",
+      "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI […]",
+      "category": "industry-media"
+    },
+    {
+      "title": "MiniMax M4 gets a January 4 ETA and a heavyweight boast",
+      "url": "https://www.digg.com/ai/v84u74jv",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2027-01-01T10:45:11.187Z",
+      "summary": "The Hugging Face listing estimates January 4, 2027, while RyanLeeMiniMax’s “heaviest” teaser doesn’t specify a download size.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Anthropic admits Claude chat titles went to Sift—and could contain your prompts",
+      "url": "https://www.digg.com/ai/z75umyrk",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2027-01-01T10:35:58.003Z",
+      "summary": "The disclosure covers all web and desktop plans, page addresses and possible location collection from some mobile users.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Pokémon Emerald’s AI makeover keeps the GBA in charge, developer says",
+      "url": "https://www.digg.com/ai/4tki6vb4",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2027-01-01T08:46:05.944Z",
+      "summary": "The developer says AI agents helped build a switchable 3D presentation for iPhone, with an open-source release planned.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Chamath says 8090 will add formal verification in Q1 2027",
+      "url": "https://www.digg.com/ai/o03v21aq",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2027-01-01T08:46:03.488Z",
+      "summary": "Chamath pitches formal verification for AI-led legacy-code rewrites, with client case studies expected in 2027.",
+      "category": "industry-media"
+    },
+    {
+      "title": "OpenAI math may imply multiple futures from one past, jachiam0 says",
+      "url": "https://www.digg.com/ai/b3b6s1fo",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2027-01-01T08:05:58.059Z",
+      "summary": "Mike Knoop predicts AI-accelerated math will reshape our understanding of the universe by the end of 2027.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Anthropic’s engineering chief apologizes for privacy mistakes—and slow communication",
+      "url": "https://www.digg.com/ai/yduns8vg",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2027-01-01T02:46:11.617Z",
+      "summary": "Rahul Patil says Anthropic is auditing vendors and data collection after disclosing two privacy incidents in the preceding week.",
+      "category": "industry-media"
+    },
+    {
+      "title": "AI is coming up with math that even experts find strange",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "source": "TechCrunch AI",
+      "tags": [
+        "announcement",
+        "product_launch",
+        "funding",
+        "acquisition",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "product_launch"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-31T19:27:58.000Z",
+      "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "category": "industry-media"
+    },
+    {
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "source": "TechCrunch AI",
+      "tags": [
+        "announcement",
+        "product_launch",
+        "funding",
+        "acquisition",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "product_launch"
+      ],
+      "importance": 0.35,
+      "date": "2026-12-31T18:30:00.000Z",
+      "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
       "category": "industry-media"
     },
     {
@@ -131,146 +327,6 @@
       "importance": 0.35,
       "date": "2026-12-31T12:00:00.000Z",
       "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more […]",
-      "category": "industry-media"
-    },
-    {
-      "title": "thdxr says Opus wouldn't store Anthropic jokes. Tough crowd.",
-      "url": "https://www.digg.com/ai/91v6b8s7",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-31T10:45:38.002Z",
-      "summary": "thdxr says Opus refused to store Dario or Anthropic jokes in a Slack workflow; the account remains unverified.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Qwen-Image-3.5 promises marathon edits; Audio 4 Live takes a beat",
-      "url": "https://www.digg.com/ai/q10e8jmq",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-31T09:52:03.000Z",
-      "summary": "Qwen-Image-3.5 accepts up to 10 reference images; Alibaba’s voice alpha pairs reported benchmark gains with higher input-audio costs.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Qwen-Audio-4-ASR tops non-streaming AA-WER Index by a whisker, Artificial Analysis reports",
-      "url": "https://www.digg.com/ai/0q6jmeoi",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-31T05:36:01.499Z",
-      "summary": "Qwen says its new Audio-4 lineup covers live voice interaction, speech recognition and controllable speech generation.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Asmongold’s game jam pitch: Over $100,000 in prizes and a jab at Concord",
-      "url": "https://www.digg.com/ai/2g1ztnjb",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-31T05:25:52.134Z",
-      "summary": "Asmongold says his Initiative Game Jam runs January 1–28 and welcomes all developers, team sizes and tools.",
-      "category": "industry-media"
-    },
-    {
-      "title": "GoldenEye 007 gets an Opus 5.6 facelift, creator says",
-      "url": "https://www.digg.com/ai/hhvfs7hb",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-31T05:15:59.730Z",
-      "summary": "The creator says the original N64 ROM still runs underneath the graphics overhaul, keeping gameplay unchanged.",
-      "category": "industry-media"
-    },
-    {
-      "title": "@thsottiaux says the ‘last reset of the year’ already had a sequel scheduled",
-      "url": "https://www.digg.com/ai/66xthdgr",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-31T04:45:48.985Z",
-      "summary": "An apology-style post teases another usage-limit reset; Yuchenj_UW calls it trolling, but exact timing and eligibility remain unspecified.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Gary Marcus calls Cybercab’s “full” self-driving “a joke”",
-      "url": "https://www.digg.com/ai/z7dhf1i6",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-31T03:57:00.691Z",
-      "summary": "Cybercab tops out at 50 mph and avoids highways and heavy rain, Gary Marcus says.",
       "category": "industry-media"
     },
     {
@@ -326,61 +382,6 @@
       "importance": 0.35,
       "date": "2026-12-30T13:00:00.000Z",
       "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among […]",
-      "category": "industry-media"
-    },
-    {
-      "title": "The year AI hacked it all",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
-      "source": "The Verge AI",
-      "tags": [
-        "announcement",
-        "product_launch",
-        "policy",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "product_launch"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-30T12:00:00.000Z",
-      "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came fast and furious, with a new headline or disclosure every month, if not every week […]",
-      "category": "industry-media"
-    },
-    {
-      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
-      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
-      "source": "The Verge AI",
-      "tags": [
-        "announcement",
-        "product_launch",
-        "policy",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "product_launch"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-30T11:00:48.000Z",
-      "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, […]",
-      "category": "industry-media"
-    },
-    {
-      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-      "source": "TechCrunch AI",
-      "tags": [
-        "announcement",
-        "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "product_launch"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-30T00:02:26.000Z",
-      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
       "category": "industry-media"
     }
   ]
