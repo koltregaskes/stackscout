@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T13:35:45.746Z",
+  "generated": "2027-01-02T12:08:08.347Z",
   "site": "Stack Scout",
   "acquisition": {
     "status": "healthy",
@@ -96,8 +96,8 @@
   "article_count": 15,
   "articles": [
     {
-      "title": "Code Vision reports coding agent beats specialists on five of nine vision tasks",
-      "url": "https://www.digg.com/ai/beubb5lj",
+      "title": "vLLM says it has 100,000 GitHub stars. Not a bad New Year’s gift.",
+      "url": "https://www.digg.com/ai/xojf37wb",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -111,13 +111,13 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2027-01-01T13:15:26.751Z",
-      "summary": "The project says its agent writes video-specific programs without task-specific training or calling other learned predictors.",
+      "date": "2027-01-02T09:35:51.487Z",
+      "summary": "The LLM-serving project opened 2027 by thanking the community behind its pull requests, issues, benchmarks and code.",
       "category": "industry-media"
     },
     {
-      "title": "@shinboson accuses Anthropic of using prompt injections to deter AI scrutiny",
-      "url": "https://www.digg.com/ai/cqq09xon",
+      "title": "@chrislakin calls DeepSeek’s research culture “fascinating,” citing purported leaks",
+      "url": "https://www.digg.com/ai/ss0nkmna",
       "source": "Digg AI",
       "tags": [
         "announcement",
@@ -131,8 +131,183 @@
         "open_source"
       ],
       "importance": 0.35,
-      "date": "2027-01-01T13:06:00.288Z",
-      "summary": "@shinboson claims Anthropic installed prompt injections to discourage other AI agents from investigating alleged spyware.",
+      "date": "2027-01-02T08:56:14.102Z",
+      "summary": "@chrislakin describes DeepSeek’s research culture as unlike the West’s, citing material characterized as leaks.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Reuters: New York RAISE Act takes effect; HeyZubbo says Jeffries calls for slowing advanced model work",
+      "url": "https://www.digg.com/ai/jr0cx2al",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2027-01-02T08:48:57.000Z",
+      "summary": "Reuters reports New York's AI safety law requires frontier developers to report critical incidents within 72 hours.",
+      "category": "industry-media"
+    },
+    {
+      "title": "AIBullshitGuy: Open-weight releases from River, Arcee, and PewDiePie draw attention",
+      "url": "https://www.digg.com/ai/abzeglkm",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2027-01-02T08:42:47.000Z",
+      "summary": "AIBullshitGuy and Enzoooai report River-1-Base’s ~2.66T-parameter release, Arcee’s Neo-Flash and Neo-Lite base models, and PewDiePie’s locally runnable Ajax.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Anthropic privacy complaint alleges Claude’s chat titles did too much talking",
+      "url": "https://www.digg.com/ai/4cwwf8n6",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2027-01-02T08:25:45.524Z",
+      "summary": "A proposed class action alleges Claude sent revealing titles, account identifiers and some mobile location data to Sift.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Matt Shumer says Grok 5 built a browser game console, electrons and all",
+      "url": "https://www.digg.com/ai/4do30sq0",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2027-01-02T06:35:04.749Z",
+      "summary": "The demo site says EMBERLINE runs as machine code, with hardware views down to individual electrons.",
+      "category": "industry-media"
+    },
+    {
+      "title": "The Rumpus removed works by nine authors accused of AI use, New York Times reports",
+      "url": "https://www.digg.com/ai/em45sxga",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2027-01-02T04:06:23.263Z",
+      "summary": "The New York Times reports removals at Roxane Gay’s literary magazine after December’s debate over AI use.",
+      "category": "industry-media"
+    },
+    {
+      "title": "SpaceXSI says Grok’s upcoming terms will allow AI-building, but keep the ban on distillation",
+      "url": "https://www.digg.com/ai/gqyhfocx",
+      "source": "Digg AI",
+      "tags": [
+        "announcement",
+        "model_release",
+        "open_source",
+        "ai_agents",
+        "research_paper",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "open_source"
+      ],
+      "importance": 0.35,
+      "date": "2027-01-02T01:25:16.095Z",
+      "summary": "SpaceXSI says forthcoming terms will permit AI-building through Grok’s app, Grok Build and API, with restrictions.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "source": "The Verge AI",
+      "tags": [
+        "announcement",
+        "product_launch",
+        "policy",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "product_launch"
+      ],
+      "importance": 0.35,
+      "date": "2027-01-01T21:08:31.000Z",
+      "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone […]",
+      "category": "industry-media"
+    },
+    {
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "source": "TechCrunch AI",
+      "tags": [
+        "announcement",
+        "product_launch",
+        "funding",
+        "acquisition",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "product_launch"
+      ],
+      "importance": 0.35,
+      "date": "2027-01-01T18:00:00.000Z",
+      "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+      "category": "industry-media"
+    },
+    {
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "source": "The Verge AI",
+      "tags": [
+        "announcement",
+        "product_launch",
+        "policy",
+        "industry_move"
+      ],
+      "matching_tags": [
+        "product_launch"
+      ],
+      "importance": 0.35,
+      "date": "2027-01-01T16:56:47.000Z",
+      "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider. Sift's website says it […]",
       "category": "industry-media"
     },
     {
@@ -151,126 +326,6 @@
       "importance": 0.35,
       "date": "2027-01-01T13:00:00.000Z",
       "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI […]",
-      "category": "industry-media"
-    },
-    {
-      "title": "MiniMax M4 gets a January 4 ETA and a heavyweight boast",
-      "url": "https://www.digg.com/ai/v84u74jv",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2027-01-01T10:45:11.187Z",
-      "summary": "The Hugging Face listing estimates January 4, 2027, while RyanLeeMiniMax’s “heaviest” teaser doesn’t specify a download size.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Anthropic admits Claude chat titles went to Sift—and could contain your prompts",
-      "url": "https://www.digg.com/ai/z75umyrk",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2027-01-01T10:35:58.003Z",
-      "summary": "The disclosure covers all web and desktop plans, page addresses and possible location collection from some mobile users.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Pokémon Emerald’s AI makeover keeps the GBA in charge, developer says",
-      "url": "https://www.digg.com/ai/4tki6vb4",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2027-01-01T08:46:05.944Z",
-      "summary": "The developer says AI agents helped build a switchable 3D presentation for iPhone, with an open-source release planned.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Chamath says 8090 will add formal verification in Q1 2027",
-      "url": "https://www.digg.com/ai/o03v21aq",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2027-01-01T08:46:03.488Z",
-      "summary": "Chamath pitches formal verification for AI-led legacy-code rewrites, with client case studies expected in 2027.",
-      "category": "industry-media"
-    },
-    {
-      "title": "OpenAI math may imply multiple futures from one past, jachiam0 says",
-      "url": "https://www.digg.com/ai/b3b6s1fo",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2027-01-01T08:05:58.059Z",
-      "summary": "Mike Knoop predicts AI-accelerated math will reshape our understanding of the universe by the end of 2027.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Anthropic’s engineering chief apologizes for privacy mistakes—and slow communication",
-      "url": "https://www.digg.com/ai/yduns8vg",
-      "source": "Digg AI",
-      "tags": [
-        "announcement",
-        "model_release",
-        "open_source",
-        "ai_agents",
-        "research_paper",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "open_source"
-      ],
-      "importance": 0.35,
-      "date": "2027-01-01T02:46:11.617Z",
-      "summary": "Rahul Patil says Anthropic is auditing vendors and data collection after disclosing two privacy incidents in the preceding week.",
       "category": "industry-media"
     },
     {
@@ -327,61 +382,6 @@
       "importance": 0.35,
       "date": "2026-12-31T12:00:00.000Z",
       "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more […]",
-      "category": "industry-media"
-    },
-    {
-      "title": "How to get the AI pop-ups in your Google Docs to go away",
-      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
-      "source": "TechCrunch AI",
-      "tags": [
-        "announcement",
-        "product_launch",
-        "funding",
-        "acquisition",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "product_launch"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-30T15:27:00.000Z",
-      "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
-      "category": "industry-media"
-    },
-    {
-      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
-      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-      "source": "The Verge AI",
-      "tags": [
-        "announcement",
-        "product_launch",
-        "policy",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "product_launch"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-30T14:28:47.000Z",
-      "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 […]",
-      "category": "industry-media"
-    },
-    {
-      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
-      "source": "The Verge AI",
-      "tags": [
-        "announcement",
-        "product_launch",
-        "policy",
-        "industry_move"
-      ],
-      "matching_tags": [
-        "product_launch"
-      ],
-      "importance": 0.35,
-      "date": "2026-12-30T13:00:00.000Z",
-      "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among […]",
       "category": "industry-media"
     }
   ]
